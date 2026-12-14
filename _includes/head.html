@@ -2,10 +2,55 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
-<title>
-    {{ site.title }}{% if page.title and page.url != "/" %} | {{ page.title }}{% endif %}
-</title>
-<meta name="description" content="{{ site.description }}" />
+<!-- Site language toggle (中文 / English). Default 中文. Set before paint to avoid flash. -->
+<script>
+  (function () {
+    try {
+      var l = localStorage.getItem('site-lang');
+      if (l !== 'en' && l !== 'zh') l = 'zh';
+      document.documentElement.setAttribute('data-lang', l);
+    } catch (e) {
+      document.documentElement.setAttribute('data-lang', 'zh');
+    }
+  })();
+</script>
+<style>
+  /* One font across the whole site (Latin + Chinese), minimal sans-serif */
+  :root { --site-font: "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+  body, h1, h2, h3, h4, h5, h6, p, a, span, li, div, button, input, textarea,
+  .post-title, .navbar, .nav-link, .navbar-brand { font-family: var(--site-font) !important; }
+  html[data-lang="zh"] .i18n-en { display: none !important; }
+  html[data-lang="en"] .i18n-zh { display: none !important; }
+  /* Language switcher: globe + current language + dropdown (standard pattern) */
+  .nav-lang { position: relative; margin-left: 0.6rem; }
+  .lang-switch { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+  .lang-switch .fa-globe { font-size: 15px; }
+  .lang-switch .lang-current { font-size: 14px; }
+  .lang-switch .lang-caret { font-size: 12px; opacity: 0.65; transition: transform 0.15s ease; }
+  .nav-lang.open .lang-caret { transform: rotate(180deg); }
+  .lang-menu {
+    position: absolute; right: 0; top: 100%; margin: 8px 0 0; padding: 6px 0;
+    min-width: 132px; list-style: none; background: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.1); border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); display: none; z-index: 1000;
+  }
+  .nav-lang.open .lang-menu { display: block; }
+  .lang-menu .lang-opt {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 7px 14px; font-size: 14px; color: #333; text-decoration: none; white-space: nowrap;
+  }
+  .lang-menu .lang-opt:hover { background: rgba(0, 0, 0, 0.05); }
+  .lang-menu .lang-opt::after { content: "\2713"; opacity: 0; margin-left: 12px; color: var(--global-theme-color, #0076df); font-weight: 700; }
+  html[data-lang="zh"] .lang-opt[data-lang="zh"]::after,
+  html[data-lang="en"] .lang-opt[data-lang="en"]::after { opacity: 1; }
+  /* Transcript collapse/expand button label state (combines with i18n display rules) */
+  .pod-btn .tr-expand { display: none; }
+  .pod-btn.is-collapsed .tr-collapse { display: none; }
+  .pod-btn.is-collapsed .tr-expand { display: inline; }
+</style>
+
+<!-- Title, description, canonical, Open Graph, Twitter and JSON-LD are emitted once
+     by the jekyll-seo-tag in default.html. Do not duplicate them here. -->
 
 <!-- Bootstrap & MDB -->
 <link href="https://stackpath.bootstrapcdn.com/bootstrap/{{ site.bootstrap.version }}/css/bootstrap.min.css" rel="stylesheet" integrity="{{ site.bootstrap.integrity.css }}" crossorigin="anonymous" />
@@ -15,22 +60,11 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/{{ site.fontawesome.version }}/css/all.min.css" integrity="{{ site.fontawesome.integrity }}" crossorigin="anonymous" />
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/{{ site.academicons.version }}/css/academicons.min.css" integrity="{{ site.academicons.integrity }}" crossorigin="anonymous" />
 <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons" />
-<!-- Podcast fonts: Inter + Lora (match /book), Noto Serif SC for Chinese -->
+<!-- Unified site font: Inter (Latin) + Noto Sans SC (Chinese) -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
 <!-- Styles -->
 <link rel="shortcut icon" href="{{ '/assets/img/icon/favicon.ico'  | relative_url }}" />
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}" />
-
-<link rel="canonical" href="{{ page.url | replace:'index.html','' | relative_url }}" />
-
-<!-- Open Graph -->
-{% if site.serve_og_meta %}
-<meta property="og:site_name" content="{{ site.description }}" />
-<meta property="og:type" content="object" />
-<meta property="og:title" content="{{ site.name }}" />
-<meta property="og:url" content="{{ page.url | prepend: site.baseurl | prepend: site.url }}" />
-<meta property="og:description" content="{{ page.title }}" />
-<meta property="og:image" content="{%- if page.og_image -%}{{ page.og_image }}{%- else -%}{{ site.og_image }}{%- endif -%}" /> {% endif %}

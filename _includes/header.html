@@ -33,23 +33,23 @@
           <!-- About -->
           <li class="nav-item {% if page.title == 'about' %}active{% endif %}">
             <a class="nav-link" href="{{ '/' | relative_url }}">
-              about
+              <span class="i18n-zh">关于</span><span class="i18n-en">About</span>
               {% if page.title == "about" %}
                 <span class="sr-only">(current)</span>
               {% endif %}
             </a>
           </li>
           <!-- Podcast -->
-          <li class="nav-item {% if page.title == 'podcast' %}active{% endif %}">
+          <li class="nav-item {% if page.url == '/podcast/' %}active{% endif %}">
             <a class="nav-link" href="{{ '/podcast/' | relative_url }}">
-              podcast
-              {% if page.title == "podcast" %}<span class="sr-only">(current)</span>{% endif %}
+              <span class="i18n-zh">播客</span><span class="i18n-en">Podcast</span>
+              {% if page.url == '/podcast/' %}<span class="sr-only">(current)</span>{% endif %}
             </a>
           </li>
           <!-- Book -->
           <li class="nav-item">
             <a class="nav-link" href="{{ '/book/' | relative_url }}">
-              book
+              <span class="i18n-zh">书单</span><span class="i18n-en">Book</span>
             </a>
           </li>
           {% if site.blog_name %}
@@ -63,9 +63,49 @@
       
           {% endif %}
           {% endfor %}
+          <!-- Language switcher (globe + dropdown) -->
+          <li class="nav-item nav-lang">
+            <a class="nav-link lang-switch" href="#" role="button" id="langMenu" aria-haspopup="true" aria-expanded="false" aria-label="Switch language / 切换语言" title="切换语言 / Switch language">
+              <i class="fas fa-globe"></i>
+              <span class="lang-current"><span class="i18n-zh">中文</span><span class="i18n-en">English</span></span>
+              <i class="fas fa-angle-down lang-caret"></i>
+            </a>
+            <ul class="lang-menu" role="menu" aria-labelledby="langMenu">
+              <li role="none"><a role="menuitem" href="#" class="lang-opt" data-lang="zh">中文</a></li>
+              <li role="none"><a role="menuitem" href="#" class="lang-opt" data-lang="en">English</a></li>
+            </ul>
+          </li>
         </ul>
       </div>
     </div>
   </nav>
 
 </header>
+
+<script>
+  (function () {
+    function setLang(l) {
+      document.documentElement.setAttribute('data-lang', l);
+      try { localStorage.setItem('site-lang', l); } catch (e) {}
+    }
+    document.addEventListener('click', function (e) {
+      var opt = e.target.closest ? e.target.closest('.lang-opt') : null;
+      if (opt) {
+        e.preventDefault();
+        setLang(opt.getAttribute('data-lang') === 'en' ? 'en' : 'zh');
+        var nl = opt.closest('.nav-lang'); if (nl) nl.classList.remove('open');
+        return;
+      }
+      var trig = e.target.closest ? e.target.closest('.lang-switch') : null;
+      if (trig) {
+        e.preventDefault();
+        var nav = trig.closest('.nav-lang');
+        var wasOpen = nav && nav.classList.contains('open');
+        document.querySelectorAll('.nav-lang.open').forEach(function (n) { n.classList.remove('open'); });
+        if (nav && !wasOpen) nav.classList.add('open');
+        return;
+      }
+      document.querySelectorAll('.nav-lang.open').forEach(function (n) { n.classList.remove('open'); });
+    });
+  })();
+</script>

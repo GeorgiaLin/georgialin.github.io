@@ -1,6 +1,6 @@
 {
- "slug": "ep-06",
- "number": 6,
+ "slug": "ep-03",
+ "number": 3,
  "guid": "644b3686-f0ba-4f42-8ea8-f98ba3162862",
  "generated": "2026-09-10",
  "model": "large-v3",
@@ -9,421 +9,505 @@
   {
    "t": 0.0,
    "s": "哈喽大家好，这一期播客呢又和Julia来聊一下一个健身相关的产品，ClassPass。",
+   "s_en": "Hey everyone! This episode I'm again with Julia to talk about a fitness-related product: ClassPass.",
    "spk": "A"
   },
   {
    "t": 5.4,
    "s": "对，我最近也是在朋友的推荐下开始用ClassPass，然后在上面可以预约不同的健身课程，Georgia最近也在用的，对。",
+   "s_en": "Yeah, I recently started using ClassPass on a friend's recommendation. You can book all kinds of fitness classes on it, and Georgia's been using it lately too.",
    "spk": "B"
   },
   {
    "t": 14.3,
    "s": "对，我已经连续订阅大半年了，然后最近还可能要给我的套餐升下级，因为实在是太好用了，不够用。",
+   "s_en": "Right, I've subscribed for over half a year straight, and I might even upgrade my plan soon, because it's just so useful that I keep running out.",
    "spk": "A"
   },
   {
    "t": 21.6,
    "s": "嗯，确实，我们可以给不熟悉ClassPass的朋友介绍一下，它是一个手机APP，然后下载下来之后就可以看到附近有哪一些健身房团课可以预约。",
+   "s_en": "Mhm, true. Let's introduce it for anyone unfamiliar with ClassPass: it's a phone app, and once you download it you can see which nearby gym group classes are available to book.",
    "spk": "B"
   },
   {
    "t": 32.9,
    "s": "你可以在上面购买它的credit套餐，这个credit体质呢有点像我们古早的这种Q币，你是用credit去购买它的健身的课。",
+   "s_en": "You buy credit packages on it. These credits are a bit like the old Q-coins we used to have — you use credits to pay for the fitness classes.",
    "spk": "A"
   },
   {
    "t": 42.1,
    "s": "ClassPass其实是一个很经典的双边市场的模式，一边是它合作这些健身的工作室，然后另外一边呢是想要上这些健身团课的人。",
+   "s_en": "ClassPass is actually a classic two-sided marketplace: on one side are the fitness studios it partners with, and on the other are the people who want to take these group classes.",
    "spk": "B"
   },
   {
    "t": 52.3,
    "s": "上一期我们聊到的Solidcore呢是一个普拉提健身馆嘛，其实ClassPass就是一个你可以在上面约像Solidcore或其他这种健身工作室团课的地方。我第一次上Solidcore的课基本上都是通过ClassPass预约到的，后面才就是慢慢再去买Solidcore自己的会员。 这个转化路径其实非常的经典啊，我们等会还是cue到。",
+   "s_en": "Solidcore, which we talked about last episode, is a Pilates studio. ClassPass is basically a place where you can book classes at studios like Solidcore and others. My first Solidcore classes were almost all booked through ClassPass, and only later did I gradually go buy Solidcore's own membership. That conversion path is actually really classic — we'll come back to it later.",
    "spk": "A"
   },
   {
    "t": 72.2,
    "s": "然后我们现在来简单说一下ClassPass的历史吧。",
+   "s_en": "So now let's briefly go over ClassPass's history.",
    "spk": "B"
   },
   {
    "t": 75.5,
    "s": "ClassPass的创始人呢是Payal Kadakia啊 她是一个印度裔的美国人，她在MIT毕业之后还做过一些咨询相关的工作。她创立的灵感呢是来自10年的一次自己的亲身经历，在纽约下班之后她想去上一节舞蹈课，结果花了三个多小时打电话翻各个工作室的网站，然后对比价格，课表难度等等，这个过程非常非常的繁琐。 结果呢她也没有约成课，就是因为健身团课没有一个统一的平台，这也让她嗅到了一个商机。",
+   "s_en": "ClassPass's founder is Payal Kadakia, an Indian-American. After graduating from MIT she did some consulting work. Her inspiration came from a personal experience in 2010: after work in New York she wanted to take a dance class, but ended up spending over three hours calling around and digging through various studios' websites, comparing prices, schedules, difficulty and so on — an incredibly tedious process. In the end she still didn't manage to book a class, all because there was no unified platform for fitness group classes. That's where she sensed a business opportunity.",
    "spk": "A"
   },
   {
    "t": 103.8,
    "s": "最开始在2011年的时候，其实她创立的不叫做ClassPass，而是叫做一个Classivity的一个团课搜索引擎，很像Open Table的逻辑，就你才可以上面看到有哪些健身团课，如果你通过它预定的话，平台会拿一些抽成，结果上线之后，每个月却只有个位数的预定，这个产品基本就算是失败了。在2013年，是Payal 才重新把这个产品做成了ClassPass，大概就是每个月你去报固定次数的团课，这样的一个套餐的模式，然后后面才一步步演化到今天的这种Credit，就是Q币的模式。",
+   "s_en": "Back at the very beginning in 2011, what she founded wasn't called ClassPass — it was a group-class search engine called Classtivity, a lot like OpenTable's logic: you could see which fitness classes were available, and if you booked through it, the platform took a cut. But after launch it only got single-digit bookings a month, so the product was basically a failure. It wasn't until 2013 that Payal remade it into ClassPass, roughly a package model where each month you sign up for a fixed number of classes — and it gradually evolved into today's Credit model, the Q-coin style.",
    "spk": "A"
   },
   {
    "t": 138.9,
    "s": "所以ClassPass确实是抓到了很多健身小白的用户的痛点，相当于它在今天的形势更加强调交易，而不是信息检索。",
+   "s_en": "So ClassPass really nailed the pain points of a lot of fitness-newbie users — essentially, in its current form it emphasizes transactions rather than information search.",
    "spk": "B"
   },
   {
    "t": 149.1,
    "s": "是的，而且从发展的节点上来看，ClassPass的成长速度相当快，它在2014年拿到A轮和B轮的融资，短短几个月就从7个城市扩张到了20个城市。在2021年，健身软件公司MindBody就以5亿美元的高价收购了ClassPass，发展到今天，ClassPass已经是全球最大的健身健身团课预定平台了，合作场馆超过6万多家，覆盖几十个国家和地区。",
+   "s_en": "Yes, and looking at its milestones, ClassPass grew remarkably fast. It raised Series A and B funding in 2014 and expanded from 7 cities to 20 in just a few months. In 2021, the fitness software company Mindbody acquired ClassPass for a hefty $500 million. Today, ClassPass is the world's largest platform for booking fitness group classes, with over 60,000 partner venues across dozens of countries and regions.",
    "spk": "A"
   },
   {
    "t": 174.1,
    "s": "对，看来ClassPass真的很厉害，而且从用户的角度，我发现自己爱上健身，积极上很多团课之后，基本上也离不开ClassPass。",
+   "s_en": "Yeah, ClassPass really is impressive. And from a user's perspective, once I fell in love with working out and started taking lots of group classes, I basically couldn't do without ClassPass.",
    "spk": "B"
   },
   {
    "t": 184.6,
    "s": "我们今天之所以想要聊它，除了我们本身都是ClassPass的用户之外，也是因为我们觉得它有几个很厉害的点。",
+   "s_en": "The reason we wanted to talk about it today — besides both of us being ClassPass users — is that we think it has a few really impressive aspects.",
    "spk": "A"
   },
   {
    "t": 191.5,
    "s": "第一个点就是ClassPass做成了一件开疆扩土的事情，ClassPass上的用户有94% 第一次去到他们所预约的某一个场所，其中有56%的用户此前从来没有接触过健身团课，所以ClassPass把整个品类的蛋糕做大了。第二个，在团课平台这个赛道里面，ClassPass几乎没有同量级的竞争对手，这其实是一件非常罕见的事情。第三个我觉得超厉害的一点就是，ClassPass它的客单价是相当高，从几十美金到上百美金，但是它却能做到比较好的会员留存和用户的口碑。",
+   "s_en": "First, ClassPass pulled off real market expansion: 94% of users are visiting a given venue they booked for the first time, and 56% had never taken a fitness group class before — so ClassPass grew the whole category's pie. Second, in the group-class platform space, ClassPass has almost no competitor of the same scale, which is actually very rare. Third — something I find super impressive — ClassPass's average spend per customer is quite high, from tens to over a hundred dollars, yet it still achieves pretty good membership retention and word of mouth.",
    "spk": "A"
   },
   {
    "t": 227.1,
    "s": "对，这个确实还是蛮反直觉的一点，所以我们就带着这样的好奇，今天这一期来聊一聊ClassPass到底是如何实现上面这些成就的。",
+   "s_en": "Right, that's genuinely pretty counterintuitive. So with that curiosity, this episode we'll dig into how exactly ClassPass pulled off all these achievements.",
    "spk": "B"
   },
   {
    "t": 236.7,
    "s": "这期播客主要会分三个部分，首先讲一下ClassPass它是一门怎样的生意，这个市场怎么样，用户是谁，商户又是谁。第二部分就会讲一下ClassPass独特的这个credit体系，最后来聊一下它的竞争格局，这门生意看上去人人都能做，但ClassPass却没有对手。",
+   "s_en": "This episode has three parts. First, what kind of business ClassPass is — what the market looks like, who the users are, and who the merchants are. Second, ClassPass's distinctive credit system. And finally, its competitive landscape — a business that looks like anyone could do it, yet ClassPass has no rivals.",
    "spk": "A"
   },
   {
    "t": 252.7,
    "s": "第一部分我们就来聊一下ClassPass是一门怎样的生意。",
+   "s_en": "In part one, let's talk about what kind of business ClassPass is.",
    "spk": "A"
   },
   {
    "t": 257.1,
    "s": "在用户端的ClassPass其实主要瞄准了那些25到45岁有一定可支配收入，同时又非常想尝试各种类型的新品健身课程的人，所以它更适合那种天生就是更有探索欲的人。比如说我今天坐一个普拉提，明天去骑动感单车，后天去试一个别的，比如说拳击之类的。ClassPass瞄准的其实是那些想要尝鲜但是又对价格不那么敏感的人。",
+   "s_en": "On the user side, ClassPass mainly targets people aged 25 to 45 with some disposable income who really want to try all kinds of new fitness classes — so it suits people who are naturally more exploratory. Like, today I do a Pilates class, tomorrow I ride a spin bike, the day after I try something else, say boxing. ClassPass is really aimed at people who want novelty but aren't that price-sensitive.",
    "spk": "B"
   },
   {
    "t": 281.3,
    "s": "对，比如说我。",
+   "s_en": "Right, like me.",
    "spk": "A"
   },
   {
    "t": 282.5,
    "s": "还有我。",
+   "s_en": "And me.",
    "spk": "B"
   },
   {
    "t": 283.9,
    "s": "对价格是蛮敏感的哦。只想尝鲜。 对。",
+   "s_en": "Well, I am pretty price-sensitive. I just want the novelty. Yeah.",
    "spk": "A"
   },
   {
    "t": 288.8,
    "s": "那这样的人通常有什么痛点呢？",
+   "s_en": "So what pain points do people like that usually have?",
    "spk": "B"
   },
   {
    "t": 291.4,
    "s": "最大的痛点他其实可能你不知道周围有什么团课可以上，除了在Google Maps上搜一搜好像没有特别直接的办法知道附近有什么健身房，他每天听过什么样的课。这个信息其实非常的动态，它散落在Instagram或在大家自己的网站上，没有一个集中的地方。所以ClassPass第一个解决的就是搜索和信息整合的问题。",
+   "s_en": "The biggest pain point is that you don't actually know what group classes are available around you. Other than searching on Google Maps, there's no really direct way to find out what gyms are nearby and what classes they run each day. That information is very dynamic — scattered across Instagram or everyone's own websites, with no central place. So the first thing ClassPass solves is search and information aggregation.",
    "spk": "A"
   },
   {
    "t": 311.9,
    "s": "第二个痛点就是刚才提到的多样性嘛。 如果你真的要自己去不同的地方上课，然后去体验。 再去比价啦，然后协调时间等等。它是一个非常非常繁琐的事情。而且很多健身房原本的模式呢，团课都是按五次十次十五次这样子打包售卖的。如果你只想偶尔上一次课，或者就是有更大的自由度，其实并不符合这种传统的健身房套餐的模式。",
+   "s_en": "The second pain point is the variety we just mentioned. If you really want to take classes at different places and try them out, then compare prices, coordinate schedules and so on — it's an extremely tedious thing. And many gyms' original model sells group classes in bundles of five, ten, or fifteen. If you only want to take a class occasionally, or just want more freedom, that really doesn't fit the traditional gym-package model.",
    "spk": "A"
   },
   {
    "t": 334.2,
    "s": "那在ClassPass的双边商业模式另外一边，就是这些本地的商家他们是怎样的一群人？",
+   "s_en": "So on the other side of ClassPass's two-sided business model — these local merchants — what kind of group are they?",
    "spk": "B"
   },
   {
    "t": 340.5,
    "s": "根据ClassPass官网对自己合作商家的画像，其实75%的合作健身商家他们只有一家门店。 60%超过了五年的经营时间。也就是说这些商家更可能是那种在本地开的比较久，小有声誉，但是又没有像那种连锁品牌有这么强的宣传手段的精品健身房店。",
+   "s_en": "According to the profile of partner merchants on ClassPass's official site, 75% of partner fitness merchants have only a single location, and 60% have been operating for more than five years. In other words, these merchants are more likely to be boutique gyms that have been around locally for a while, with a modest reputation, but without the strong marketing muscle of a chain brand.",
    "spk": "A"
   },
   {
    "t": 361.1,
    "s": "那这些店有什么痛点呢？",
+   "s_en": "So what pain points do these shops have?",
    "spk": "B"
   },
   {
    "t": 363.4,
    "s": "最大的一个痛点是每一家健身工作室通常只有37%的产能能被填满。就说明很多非高峰时期的课都是没有人来上的。浪费的产能高达63%。大部分位置都是被白白空掉。这其实就是健身团课最大的一个痛点。因为它的成本是相对固定的。如果来上课的学员不够多，这节课可能都回不了本。而另外一个痛点就是这些本来就比较小规模的本地商家，他没有特别好的宣传渠道。所以对他来讲获得新的客户这件事情来讲比较困难。这两个痛点其实是一体两面。就是正是因为资源有限来的人不够，结果就是挣不到钱。",
+   "s_en": "The biggest pain point is that each fitness studio typically only fills 37% of its capacity — meaning lots of off-peak classes have no one attending. Wasted capacity runs as high as 63%; most spots just sit empty. That's really the single biggest pain point of fitness group classes, because the costs are relatively fixed. If not enough students show up, a class may not even break even. The other pain point is that these already small local merchants don't have great marketing channels, so acquiring new customers is pretty hard for them. These two pain points are really two sides of the same coin: precisely because resources are limited and not enough people come, the result is they can't make money.",
    "spk": "A"
   },
   {
    "t": 402.9,
    "s": "对的，所以ClassPass其实做的就是把这些多余的产能给卖出来。就是一门余量生意，或者我们叫尾货生意。 这样人会联想到零期食品或者降价机票。",
+   "s_en": "Right, so what ClassPass actually does is sell off this excess capacity. It's a surplus business, or what we'd call a leftover-inventory business — which makes you think of near-expiry food or discounted airfare.",
    "spk": "B"
   },
   {
    "t": 414.2,
    "s": "对的，第二部分我们就来讲一下ClassPass自己很有特点的这个credit的体系。",
+   "s_en": "Right. In part two, let's talk about ClassPass's very distinctive credit system.",
    "spk": "A"
   },
   {
    "t": 419.5,
    "s": "首先就是要回答有一个疑问，就是这个credit到底是什么？ 它是一种货币吗？",
+   "s_en": "First we need to answer one question: what exactly is this credit? Is it a kind of currency?",
    "spk": "B"
   },
   {
    "t": 424.2,
    "s": "ClassPass自己在它的官网上用非常非常长的一个篇幅反复强调credit它既不是钱，也不是别的什么。它没有固定价值，不能转让，不能转售，不能兑现，不是储值卡，也不是预付卡。它列了这么长一大串呢，是因为如果credit它被认为是一种储蓄价值的工具的话，在美国很多地方都会触发额外的消费者保护法，比如说强制退款条款等等。所以ClassPass为了绕开这些监管呢，它就特地把credit定义成一种只有使用权限的东西，不带任何形式的财产或者价值的属性。",
+   "s_en": "On its own website, ClassPass goes on at great length, repeatedly stressing that credit is neither money nor anything else. It has no fixed value, can't be transferred, resold, or cashed out; it's not a stored-value card, nor a prepaid card. It lists all of this because if credit were deemed a stored-value instrument, in many places in the US it would trigger extra consumer-protection laws — like mandatory refund clauses. So to sidestep that regulation, ClassPass deliberately defines credit as something that's only a right of use, carrying no property or value attributes of any kind.",
    "spk": "A"
   },
   {
    "t": 458.5,
    "s": "就是在说它为什么要引入这个credit，除了规避监管之外呢，另外一个原因就是为了模糊掉我们这些用户对于钱的观感。就是说最终它的目的是可以更好地掌握一个定价。",
+   "s_en": "So as for why it introduced credit — besides dodging regulation, another reason is to blur our perception, as users, of money. Ultimately the goal is to get better control over pricing.",
    "spk": "B"
   },
   {
    "t": 470.7,
    "s": "对，这里插播一下ClassPass它套餐的定价，比如说我在我手机这边看到的是99美元一个月可以买48credit,139美元可以买68credit，大概一个credit呢值2美元，然后每节课通常是5到14个credit。你是不是已经听晕了，就是一节课它到底值多少credit，一个credit到底就值多少钱呢？这其实就是ClassPass引入credit的一个初衷，就是模糊掉大家对每一节课值多少钱 这么一个观感。",
+   "s_en": "Right. Quick aside on ClassPass's plan pricing: on my phone, for example, I see $99 a month buys 48 credits, and $139 buys 68 credits — so roughly one credit is worth $2, and each class is usually 5 to 14 credits. Are you already dizzy? Like, how many credits is a class actually worth, and how much is one credit worth? That's exactly ClassPass's original intent in introducing credit: to blur everyone's sense of how much each class costs.",
    "spk": "A"
   },
   {
    "t": 498.2,
    "s": "那么接下来问题就来了，既然每一节课都是用credit结账的，那么ClassPass是如何确定每一节课的定价呢？这个定价到底是和商家沟通出来的，还是它自己定的？",
+   "s_en": "So the next question is: since every class is paid for with credits, how does ClassPass decide the price of each class? Is that price worked out with the merchant, or does ClassPass set it itself?",
    "spk": "B"
   },
   {
    "t": 510.2,
    "s": "这是它很精妙的一个做法，它用了一种动态的方式，这里有两个东西是动态的，每一节课值多少credit是动态预测的，第二个动态呢是每一节课有多少个空位会放到ClassPass上来卖，这也是动态决定的。这套动态机制的背后呢，其实用到了一个，一些机器学习的推荐算法，目的呢就是可以根据需求来调节每节课所需要的credit量，这个逻辑特别像Uber，比如说在高峰期打车的时候，Uber的价格就会变得特别贵，它其实本质上就是为了调节需求。",
+   "s_en": "This is a really clever move: it uses a dynamic approach, and two things here are dynamic. How many credits a class is worth is dynamically predicted; the second dynamic piece is how many open spots per class get put up for sale on ClassPass, which is also decided dynamically. Behind this dynamic mechanism are some machine-learning recommendation algorithms, whose purpose is to adjust the credits each class requires based on demand. The logic is a lot like Uber — for instance, during peak hours ride prices get really expensive, which is essentially about regulating demand.",
    "spk": "A"
   },
   {
    "t": 542.4,
    "s": "关于动态放位这个事情，我有一个亲身经历，有一堂比较热门的课，我在ClassPass就是盯了很久都没有位置，但是它在开课前一小时突然告诉我有位置放出来了，我猜呢这是ClassPass可能它自己的一个策略，就是先，把有余位的课优先于商家主要的会员，到最后关头还没约满的话，才动态的把这个名额释放给ClassPass。",
+   "s_en": "On this dynamic spot-release thing, I have a personal experience. There was a pretty popular class I watched on ClassPass for a long time with no spots, but an hour before it started it suddenly told me a spot had opened up. My guess is this is a ClassPass strategy: first prioritize open spots for the merchant's main members, and only at the last moment, if the class still isn't full, dynamically release the spot to ClassPass.",
    "spk": "A"
   },
   {
    "t": 565.7,
    "s": "所以总的来说，就是每一节课的credit其实定价都是由ClassPass来决定的，而不是让商家去自己衡量每一节课到底值多少，真金白银。这也保护了商家对自己原本课程的定价权。除此之外呢，我还留意到，就是当你第一次去上一个新的商家课的时候，通常呢，要支付的credit也会相对低一些，这也是ClassPass在做的另外一层动作，就是通过动态调整credit来鼓励用户尝试不同的新店给这些线下的商家引流。",
+   "s_en": "So overall, the credit price of each class is actually decided by ClassPass, rather than letting merchants gauge in hard cash exactly what each class is worth. This also protects merchants' pricing power over their own original classes. On top of that, I've noticed that the first time you take a class at a new merchant, the credits you pay are usually relatively lower. That's another layer of what ClassPass is doing — using dynamic credit adjustments to encourage users to try different new studios and drive traffic to these offline merchants.",
    "spk": "B"
   },
   {
    "t": 595.4,
    "s": "对，说白了，credit就是让ClassPass得以实现动态定价的一个工具。而第二个credit的作用其实是为ClassPass争取到了最终的一个定价权。所有的这种双边平台，无论是打车还是电商还是ClassPass，掌握到足够大的流量和定价权，它对生态的影响其实就会非常的巨大。所以credit体系，既是ClassPass效率的工具，也是它权力的工具。两面加在一起才是我们觉得它设计如此精妙的一个原因。",
+   "s_en": "Right. Put plainly, credit is a tool that lets ClassPass implement dynamic pricing. And credit's second function is actually that it wins ClassPass the ultimate pricing power. For any two-sided platform — ride-hailing, e-commerce, or ClassPass — once it commands enough traffic and pricing power, its influence over the ecosystem becomes enormous. So the credit system is both a tool of ClassPass's efficiency and a tool of its power. It's the two together that make us feel its design is so ingenious.",
    "spk": "A"
   },
   {
    "t": 624.1,
    "s": "这里再补充一个小点，ClassPass一开始其实并不是动态定价的。它最早最出名的一个套餐是2014年夏天在纽约推出的每一个月99元无限次的上课。 这个套餐火爆到几乎不需要营销自己就卖爆了，也成为了ClassPass早期品牌和增长的基石。",
+   "s_en": "Let me add one more small point: ClassPass wasn't dynamically priced at the start. Its earliest and most famous plan was the $99-a-month unlimited classes launched in New York in the summer of 2014. That plan was so wildly popular it practically sold itself without marketing, and it became the cornerstone of ClassPass's early brand and growth.",
    "spk": "B"
   },
   {
    "t": 643.3,
    "s": "现在听到我都超级心动，可惜它没有了。",
+   "s_en": "Even now, hearing that makes my heart race — too bad it's gone.",
    "spk": "A"
   },
   {
    "t": 646.5,
    "s": "错过了那个时候。",
+   "s_en": "We missed that era.",
    "spk": "B"
   },
   {
    "t": 648.3,
    "s": "对，就很明显它这个无限次上课的模式，但是固定的一个定价有一个根本性的问题。 因为ClassPass的用户每上一节课，ClassPass需要付一笔钱给商家。所以用户上的越多呢，ClassPass反而亏得越快。为了填住这个窟窿，ClassPass一路向涨价止血，从99到涨到200刀。这个价格已经逼近了像Equinox这种顶级健身房的会员价了，但是即便涨到非常高的这个价位，无限套餐还是没有办法持续。 所以最终呢，又变成了按次收费，最最后又变成了今天我们看到的credit收费。",
+   "s_en": "Right, and clearly this unlimited-class model with a fixed price has a fundamental problem: every time a ClassPass user takes a class, ClassPass has to pay the merchant. So the more a user attends, the faster ClassPass loses money. To plug the hole, ClassPass kept raising prices to stop the bleeding, from $99 up to $200. That's already approaching membership prices at top gyms like Equinox, but even at this very high price the unlimited plan still couldn't be sustained. So eventually it turned into pay-per-class, and finally into the credit-based pricing we see today.",
    "spk": "A"
   },
   {
    "t": 683.8,
    "s": "这种固定定价的方式其实也遭到了很多商家的抗议，因为他们也损害了商家利益。动态定价是ClassPass在后来的摸索中才慢慢得出来的结果。觉得这也是必然趋势，因为你没有办法用一套固定不变的价格逻辑去框定用户，需求的本身是在不断变化的。",
+   "s_en": "This fixed-pricing approach actually drew protests from many merchants too, because it hurt their interests. Dynamic pricing was something ClassPass only gradually arrived at through later experimentation. I think it was an inevitable trend, because you can't box users in with one fixed, unchanging pricing logic — demand itself is constantly changing.",
    "spk": "B"
   },
   {
    "t": 701.8,
    "s": "对的，OK，动态定价我可以理解，那我们为什么需要动态放位呢？ 其实如果ClassPass它是一个这么好的一个平台，大家都在用，为什么商家不把所有的课都放到ClassPass上面来卖呢？",
+   "s_en": "Right, okay, dynamic pricing I can understand — but why do we need dynamic spot-release? If ClassPass is such a great platform that everyone uses, why don't merchants just put all their classes up for sale on ClassPass?",
    "spk": "A"
   },
   {
    "t": 713.1,
    "s": "嗯，这是一个很好的问题，因为对于本地的商家来说主要有两种用户，第一种是ClassPass上面的用户，流动性比较大，更多是想来体验和尝鲜。另外一种呢，是他们店里面已经买了membership的忠实老会员。对于商家来说呢，主要的目的还是给自己最忠实的长期会员更好的一个体验。除此之外，有多余的课再放到ClassPass上面来卖。因为ClassPass本质就是解决余量的问题，也就是说它没有办法去伤害主要会员的利益 比如说卖廉价机票，可能权益就没有增价机票的多。",
+   "s_en": "Mhm, that's a great question. For local merchants there are mainly two kinds of users. The first is ClassPass users, who are more transient and mostly want to try things out. The other is loyal long-time members who've already bought a membership at the studio. For the merchant, the main goal is still to give their most loyal long-term members a better experience, and only put surplus classes up for sale on ClassPass. Because ClassPass is essentially about solving the surplus problem, it can't be allowed to harm the core members' interests — like how a cheap plane ticket might come with fewer perks than a full-fare one.",
    "spk": "B"
   },
   {
    "t": 747.2,
    "s": "这样听来的话，ClassPass和普通的一些电商平台是有区别的，因为电商平台的商家并不建议所有的货都从平台上面卖出去，但ClassPass要和做这些线下商家同时要平衡自己的会员和ClassPass用户这两种群体。",
+   "s_en": "Put that way, ClassPass differs from ordinary e-commerce platforms. On an e-commerce platform a merchant doesn't really need to hold goods back from the platform, but ClassPass, working with these offline merchants, has to balance the two groups at the same time: their own members and ClassPass users.",
    "spk": "A"
   },
   {
    "t": 762.1,
    "s": "我觉得ClassPass有点像健身团课里面的奥特莱斯。",
+   "s_en": "I think ClassPass is a bit like the outlet mall of fitness group classes.",
    "spk": "B"
   },
   {
    "t": 766.5,
    "s": "健身奥莱店。",
+   "s_en": "A fitness outlet store.",
    "spk": "A"
   },
   {
    "t": 768.8,
    "s": "对，零售行业里面的奥莱或者伪货折扣店的经典逻辑就是品牌把卖不掉的过季库存或者超额生产的商品以折扣价放到一个独立渠道去清仓，同时保住正价店的品牌形象和定价体系不受影响。 这一类渠道折扣的幅度普遍在六折到一折之间，跟ClassPass给用户的折扣力度在数量级上面也是接近的。ClassPass帮商家清的库存。就是那些卖不掉的空客位， 逻辑上面和奥莱清库存其实是一回事。但是这个类比也有个不完全对等的地方。比如说传统奥莱清的是已经生产出来，卖不掉的，就是沉没成本的实体商品。比如说去年款的鞋子，今天卖不掉还能留到明天卖。而ClassPass清的是说一节课的空位。过了那个时间点就彻底归零，所以没有办法像实体库存那样先囤着慢慢卖，紧迫性更高。正因为如此呢。 ClassPass才需要机器学习这种分钟级的实时算法去动态的决定要不要放出这个位置。而奥莱不需要这么高频的动态决策。",
+   "s_en": "Right. In retail, the classic logic of an outlet or an overstock discount store is that a brand takes its unsellable off-season inventory or overproduced goods and clears them at a discount through a separate channel, while keeping its full-price stores' brand image and pricing system unaffected. The discounts in this kind of channel generally run between 40% and 90% off, which is in the same ballpark as the discounts ClassPass gives users. The inventory ClassPass helps merchants clear — the empty class spots that can't be sold — is logically the same thing as an outlet clearing stock. But this analogy isn't a perfect match. For instance, a traditional outlet clears physical goods that have already been produced and can't be sold — sunk-cost items. Like last year's shoes: if they don't sell today, you can still keep them to sell tomorrow. But what ClassPass clears is an open spot in a class. Once that time passes it goes completely to zero, so you can't stockpile it and sell it slowly like physical inventory — the urgency is higher. That's exactly why ClassPass needs minute-level real-time machine-learning algorithms to dynamically decide whether to release a spot, whereas an outlet doesn't need such high-frequency dynamic decisions.",
    "spk": "B"
   },
   {
    "t": 834.5,
    "s": "我觉得这个比喻好有道理哦。我知道像奥莱它有一些品牌，它在奥莱上放了很多货之后，大家就觉得这个品牌越来越low了嘛。所以就同样的一个问题，比如说ClassPass会不会对商家原有的这个会员体验造成冲击。",
+   "s_en": "I think that metaphor makes so much sense. I know that with outlets, some brands put a lot of goods in outlets and then people start to feel the brand is getting more and more low-end. So, same question: could ClassPass hurt the experience of a merchant's existing members?",
    "spk": "A"
   },
   {
    "t": 850.6,
    "s": "对，这也是本地商家在当时选择要不要上ClassPass的时候这是一个大顾虑。 ClassPass官方给出的数据是线下门店和他们合作可能会导致100个付费会员里面有两个流失到ClassPass的渠道。但是呢，同时因为ClassPass帮商家揽到了更多的新客源，这些新客源中大约有4个会从ClassPass转成这个本地商家的直接会员。所以呢，总体对商家来说，它的会员数是上升的而不是下降的。",
+   "s_en": "Right, and that was a big concern for local merchants deciding whether to join ClassPass back then. The official figure ClassPass gives is that an offline store partnering with them might cause 2 out of every 100 paying members to leak away to the ClassPass channel. But at the same time, because ClassPass brings merchants more new customers, about 4 of those new customers convert from ClassPass into direct members of the local merchant. So overall, for the merchant, membership count goes up, not down.",
    "spk": "B"
   },
   {
    "t": 880.5,
    "s": "当然这是ClassPass自己的说法，它肯定是王婆卖瓜自卖自夸嘛。在实际操作中，可能也有一些商家会因此，会因为和ClassPass合作而流失自己的主要用户。但无论如何，对商家来讲，进入ClassPass应该是一个比较好的选择。ClassPass自己声称，接生门店和他们合作的留存高达96%，几乎所有店都会持续合作。我觉得这其中其实有几个原因啊。第一个是因为这样的合作非常非常的轻资产，商家不需要提前去支付任何前期的费用。最差的情况就是从ClassPass平台上没有赚到钱。第二个原因呢就是，作为本地的一些小型的健身门店，商家本身自己做推广也没有特别多资源。 ClassPass的营销有点像是帮这种小商家去做广告，自己承担了货客和留存的成本，然后把流量导给了这些中小的健身门店。",
+   "s_en": "Of course this is ClassPass's own claim — surely a bit of self-serving 'every peddler praises his own wares.' In practice, some merchants might indeed lose their core users because of partnering with ClassPass. But either way, for merchants, joining ClassPass should be a fairly good choice. ClassPass claims that retention among partner stores is as high as 96% — almost all stores keep working with them. I think there are a few reasons. First, this kind of partnership is extremely asset-light: merchants don't need to pay any upfront fees in advance; worst case, they just don't make money off the ClassPass platform. The second reason is that as small local fitness studios, merchants don't have many resources to do their own promotion. ClassPass's marketing is a bit like advertising for these small merchants — bearing the customer-acquisition and retention costs itself, and then funneling traffic to these small and mid-sized fitness studios.",
    "spk": "A"
   },
   {
    "t": 930.1,
    "s": "所以ClassPass和这些商家之间的合作关系某种程度上就像你说的是一门广告生意。",
+   "s_en": "So the partnership between ClassPass and these merchants is, to some degree, like you said, an advertising business.",
    "spk": "B"
   },
   {
    "t": 935.8,
    "s": "我们讲完了Credit对于这种健身门店意味着什么。现在来讲一下Credit对于用户端，就是我们作为消费者。我们是如何通过Credit来精准收割的呢？",
+   "s_en": "We've covered what credit means for these fitness studios. Now let's talk about credit on the user side — us, as consumers. How exactly are we precisely harvested through credit?",
    "spk": "A"
   },
   {
    "t": 946.6,
    "s": "对，我们就是被精准收割的那两位。",
+   "s_en": "Right, we're exactly the two people getting precisely harvested.",
    "spk": "B"
   },
   {
    "t": 949.7,
    "s": "是的，就是抱着这个薅羊毛的心态然后就被收割了。 这就是聊到我们第一点，它的用户激励是非常非常慷慨的。 第一月给了超级多免费Credit。那不用不就亏了吗？所以我就赶紧的把我周围的这个健身房全都用了一下。",
+   "s_en": "Yep — we went in with a 'score some freebies' mindset and ended up getting harvested. Which brings us to the first point: its user incentives are extremely generous. The first month gives you a ton of free credits. And if you don't use them, aren't you losing out? So I rushed to try out all the gyms around me.",
    "spk": "A"
   },
   {
    "t": 965.6,
    "s": "是这样的，其实我也有点记不清第一次能拿到多少免费的Credit。转换成美金的价值应该在大约50到100多美金。其实这个设计很精妙，因为这四五家不同的健身房或者门店逛下来呢，你总会有那么一两个是比较喜欢想要继续坚持下去的。",
+   "s_en": "That's right. I can't quite remember how many free credits I got the first time — converted to dollars, probably around $50 to over $100 in value. The design is actually clever, because after making the rounds of four or five different gyms or studios, you'll always end up with one or two you like enough to want to stick with.",
    "spk": "B"
   },
   {
    "t": 984.1,
    "s": "买了会员之后就发现ClassPass套路非常非常非常的深。这里分享几个ClassPass是如何套路深的点。 其中一个点的就是，它所有的Credit它是可以roll over的，就是上一个月积攒的Credit可以留到下一个月用。除非你取消会员。 一旦你要就是取消订阅的话，它会把你当前的Credit，立刻清零。记住是当前，就包括你前几个月的Credit以及这个月还没有用完的一些Credit。 就比如说如果你已经积攒到100个Credit的话，你想现在立马取消它的会员订阅，你的成本就变得非常的高。这也就是它留住你的一个小心思。对，我有一次想这样取消，然后没有忍心。",
+   "s_en": "After buying a membership, you discover ClassPass's tricks run really, really deep. Here are a few of them. One is that all your credits can roll over — credits accumulated last month carry into the next month. Unless you cancel your membership. The moment you cancel your subscription, it immediately zeroes out your current credits. Note: current — including credits from your previous months plus any you haven't used up this month. So, say you've already built up 100 credits and you want to cancel your membership right now; your cost of doing so becomes very high. That's one of its little schemes to keep you. Yeah, I once wanted to cancel like this and couldn't bring myself to.",
    "spk": "A"
   },
   {
    "t": 1022.0,
    "s": "看吧，它把你留住了。",
+   "s_en": "See? It kept you.",
    "spk": "B"
   },
   {
    "t": 1025.3,
    "s": "对，又付了一些钱。",
+   "s_en": "Yep, and I paid some more money.",
    "spk": "A"
   },
   {
    "t": 1026.6,
    "s": "对，还有一个机制就是如果你在ClassPass上面预约一节未来的课，扣的其实是未来那个周期的Credit。 也就是说上课时间可能在一周之后，但是你本月的Subscription这个星期之内就要到期了。 那系统其实默认沿用了下一个周期的Subscription。在默认你会继续续费的前提下，让你和这个Subscription体系越来越捆绑。",
+   "s_en": "Right. Another mechanism: if you book a future class on ClassPass, what's deducted is actually credits from that future cycle. In other words, the class might be a week out, but your subscription for this month expires within this week — so the system defaults to carrying over into the next cycle's subscription. On the assumption that you'll keep renewing, it binds you more and more tightly to the subscription system.",
    "spk": "B"
   },
   {
    "t": 1051.2,
    "s": "对，作为用户，我理解到它这个机制的时候，我觉得有点离谱。它怎么可以这么做，这不就是漫天要价吗？",
+   "s_en": "Right. As a user, when I understood this mechanism I found it a bit outrageous. How can they do this — isn't it just gouging?",
    "spk": "A"
   },
   {
    "t": 1058.9,
    "s": "其实就要call back到我们之前讲的，ClassPass自己声称它的Credit不是任何有储蓄价值的，这样一来呢，我们提到它已经规避了法律的监管。 所以它在制定Credit规则的时候就更加灵活，可以用这种看起来有点不太公平的手段去倒逼用户都在平台上。",
+   "s_en": "This actually calls back to what we said earlier: ClassPass claims its credits have no stored value, which, as we mentioned, lets it sidestep legal regulation. So when it sets the rules for credits it has more freedom, and can use these somewhat unfair-looking tactics to push users to stay on the platform.",
    "spk": "B"
   },
   {
    "t": 1076.6,
    "s": "是的，已经被狠狠收割了。另外一个想讲到的有趣的机制是，如果你很长一段时间没有用ClassPass，或者取消之后又想续订的话，它会给你一个非常非常慷慨的Incentive，比如说第一个月免费啊。 这个其实和Linkedin的策略特别像。",
+   "s_en": "Yes — we've been thoroughly harvested. Another interesting mechanism worth mentioning: if you haven't used ClassPass for a long time, or you cancelled and then want to resubscribe, it gives you a very, very generous incentive — like the first month free. This is actually a lot like LinkedIn's strategy.",
    "spk": "A"
   },
   {
    "t": 1094.5,
    "s": "ClassPass和Linkedin其实有个共同点,两者都是高定价的订阅服务。用户对这个价格一定会敏感，也一定会有大量人想取消。 所以两者都发出了相似的挽留策略。在你要走的时候，会用更大的折扣，更慷慨的优惠，想办法把你留在里面。",
+   "s_en": "ClassPass and LinkedIn actually share something: both are high-priced subscription services. Users are bound to be sensitive to the price, and lots of people are bound to want to cancel. So both deploy similar retention tactics — when you're about to leave, they use bigger discounts and more generous deals to find a way to keep you in.",
    "spk": "B"
   },
   {
    "t": 1109.2,
    "s": "我觉得ClassPass和Linkedin有像和不像的地方，它们底层逻辑是有点不一样。 Linkedin的付费用户流失呢，主要是因为用户通常在找到工作之后，对于Linkedin那些你可以发私信啊，然后求职检索这种功能的需求就会大幅下降。所以大家通常都会考虑说要么就取消这个会员。 但ClassPass的底层逻辑不太一样。它没有像找工作这样有一个非常明确的时间节点。 但它面对其实是一个更难的事情。它需要让用户养成长时间的健身习惯，才会让用户更加频繁的来预定。另外呢就是在ClassPass它在给你incentive的时候，它要承担的成本要比Linkedin大很多。你每上一节课，它就要给商家付一笔钱。 但对于Linkedin来讲，多给你一个月的会员，它的边际成本其实少得很多。",
+   "s_en": "I think ClassPass and LinkedIn are alike in some ways and not in others — their underlying logic differs a bit. LinkedIn's paid-user churn is mainly because once users find a job, their need for features like sending DMs and job searching drops sharply, so people usually consider just cancelling the membership. But ClassPass's underlying logic is different. It doesn't have a very clear time trigger like finding a job. What it faces is actually harder: it needs users to build a long-term fitness habit before they'll book more frequently. Also, when ClassPass gives you an incentive, the cost it bears is much larger than LinkedIn's — every class you take, it has to pay the merchant. But for LinkedIn, giving you an extra month of membership has a much smaller marginal cost.",
    "spk": "A"
   },
   {
    "t": 1152.5,
    "s": "简单来讲呢，Linkedin可能比ClassPass有更强的刚需。但如果ClassPass能让用户养成健身习惯，那它的用户付费周期反而会更长。我们再说回ClassPass的credit条款，它其实还有一个隐藏机制，就是会把用户平时取消的行为记录下来，作为一种评估，纳入对每个用户的价值判断里。",
+   "s_en": "Simply put, LinkedIn may have stronger must-have demand than ClassPass. But if ClassPass can get users to build a fitness habit, then its users' paying lifecycle is actually longer. Coming back to ClassPass's credit terms — it actually has another hidden mechanism: it records users' cancellation behavior over time and factors it, as a kind of assessment, into its value judgment of each user.",
    "spk": "B"
   },
   {
    "t": 1174.6,
    "s": "对，这个逻辑跟Uber又很像了。比如说Uber对于那种信用等级比较低的用户是有一个处理分层的。就比如说低分用户可能会被司机拒绝接单啊，等待时间会变长啊等等。其实ClassPass对这种频繁取消的用户也会做一些类似的处理，让这个服务 降级。",
+   "s_en": "Right, and that logic is again a lot like Uber. For example, Uber tiers its handling of lower-credit-rating users — low-score users might get their ride requests declined by drivers, face longer wait times, and so on. ClassPass actually does something similar with these frequent-cancellation users, downgrading their service.",
    "spk": "A"
   },
   {
    "t": 1192.5,
    "s": "最后进入到我们的第3部分，就是ClassPass的竞争格局。前面我们说到ClassPass很厉害的一点，就是在团课平台这个赛道里面，它几乎没有竞争对手。",
+   "s_en": "Finally we get to part three: ClassPass's competitive landscape. Earlier we mentioned one impressive thing about ClassPass — in the group-class platform space, it has almost no competitors.",
    "spk": "A"
   },
   {
    "t": 1204.8,
    "s": "这件事情其实值得单独说一说，就是它真的没有竞争对手吗？难道没有其他人做过类似的事吗？",
+   "s_en": "This actually deserves its own discussion: does it really have no competitors? Has no one else done something similar?",
    "spk": "B"
   },
   {
    "t": 1210.9,
    "s": "其实是有的，而且不止一个。但是呢，他们最后一步要么被收购，要么就被迫换了赛道。",
+   "s_en": "There actually have been — and more than one. But in the end they either got acquired or were forced to switch lanes.",
    "spk": "A"
   },
   {
    "t": 1216.6,
    "s": "第一个是GuavaPass它在2015年成立，几乎是ClassPass的翻版，但是选择了一条不同的路。攻的是亚洲和中东市场，比如说新加坡，试图在ClassPass还没有进入的地方强先卡位。 这乍一听呢，是一个聪明的错位竞争策略，但是问题在于呢，它铺得太开，所以每一个市场都做得不够深。而GuavaPass把有限的资源放在了太多的国家上面，所以这个正循环使用始终没能真正的转起来。到18年底呢，它已经出现了拖欠商家货款的问题，资金链非常紧张。到19年1月呢，ClassPass就以420万美元把它收购了。",
+   "s_en": "The first is GuavaPass, founded in 2015 — almost a copy of ClassPass, but it chose a different path. It went after Asian and Middle Eastern markets, like Singapore, trying to grab position early in places ClassPass hadn't yet entered. At first that sounds like a clever differentiated-competition strategy, but the problem is it spread too thin, so it didn't go deep enough in any one market. GuavaPass put its limited resources across too many countries, so the virtuous cycle never really got spinning. By the end of 2018 it was already running into problems paying merchants, and its cash flow was very tight. In January 2019, ClassPass acquired it for $4.2 million.",
    "spk": "B"
   },
   {
    "t": 1255.0,
    "s": "另外一个类似的公司叫做GymPass，现在已经叫做WellHub了。很多小伙伴可能会在公司的一些福利的链接上面见过他。 他一开始也是ClassPass的直接行政对手，做的是几乎一样的这种C端订阅的模式。 但是他发现C端正面硬钢ClassPass打不过呀，就做了一个关键的战略转头，就去做B2B市场，不直接卖给个人用户而是卖给企业，作为员工 健康福利的一部分。结果就是WellHub做成了另外一个巨头，在B2B企业健康这个细分市场占了35%的份额，是这个赛道的领头羊。",
+   "s_en": "Another similar company is called GymPass, now renamed WellHub. A lot of folks may have seen it in the benefits links at their companies. It also started as a direct competitor to ClassPass, doing an almost identical consumer-subscription model. But it found it couldn't beat ClassPass head-on on the consumer side, so it made a key strategic pivot into the B2B market — not selling directly to individual users, but to companies, as part of employee health benefits. The result is that WellHub became another giant, holding 35% of the B2B corporate-wellness niche, the leader of that space.",
    "spk": "B"
   },
   {
    "t": 1290.9,
    "s": "所以说双边市场最核心的一个规律就是赢家通吃。",
+   "s_en": "So the most core rule of two-sided markets is winner-take-all.",
    "spk": "B"
   },
   {
    "t": 1295.0,
    "s": "又说回Uber了，Uber和Lyft都是美国的两个打车平台，模式也非常的相似。 但是Uber的规模其实比Lyft比较大，非常非常多。因为双边市场有个特点，市场越大，供应端和需求端他能获得的利益又越大。比如说对Uber司机来讲，那个平台乘客多，他就更愿意在哪个平台上面接单。而对于普通的乘客来讲，哪个平台上面司机多，他等的就快，他就更愿意用哪个。",
+   "s_en": "Back to Uber again. Uber and Lyft are both US ride-hailing platforms with very similar models. But Uber's scale is actually much, much larger than Lyft's. Because two-sided markets have a trait: the bigger the market, the more both the supply and demand sides gain. For Uber drivers, for example, whichever platform has more riders is the one they're more willing to take orders on. And for ordinary riders, whichever platform has more drivers means shorter waits, so they're more willing to use that one.",
    "spk": "A"
   },
   {
    "t": 1321.4,
    "s": "对，这个规律在很多双边市场的案例里面都反复出现，比如说Airbnb房源越多就能够吸引更多的房客，而房客越多反而又吸引更多的房东把房子挂到Airbnb上面。",
+   "s_en": "Right, and this rule shows up over and over in many two-sided-market cases. For example, the more listings Airbnb has, the more guests it attracts, and the more guests there are, the more it in turn attracts hosts to list their places on Airbnb.",
    "spk": "B"
   },
   {
    "t": 1336.3,
    "s": "所以ClassPass就相当于在团课这个赛道里面做到了资源整合的头部，然后成为了通吃的赢家。",
+   "s_en": "So ClassPass essentially became the top resource-aggregator in the group-class space, and thus the winner that takes all.",
    "spk": "A"
   },
   {
    "t": 1343.5,
    "s": "最后呢我们就来小结一下ClassPass有几个做得特别好的点。 第一个是他把用户市场的蛋糕做大了，很多用户在接触ClassPass之前没有上过健身团课。这是因为有ClassPass一部分用户被转化了过来。第二是他把这种双边市场的价值体系用动态定价的方式平衡得非常好，既满足了用户的探索欲，又不会伤害到商家和新的会员的利益。",
+   "s_en": "Finally, let's sum up a few things ClassPass does especially well. First, it grew the user market's pie — many users had never taken a fitness group class before ClassPass; it's thanks to ClassPass that a portion of them were converted over. Second, it balances this two-sided market's value system very well through dynamic pricing, satisfying users' desire to explore while not harming the interests of merchants and their new members.",
    "spk": "A"
   },
   {
    "t": 1366.6,
    "s": "像SoulCycle这种比较早期的大牌健身门店呢，其实一开始并没有和ClassPass合作，但是近几年也陆续加入了，就有一点打不过就加入的一位。",
+   "s_en": "A big-name early fitness brand like SoulCycle actually didn't partner with ClassPass at first, but in recent years it's gradually joined too — a bit of an 'if you can't beat them, join them' situation.",
    "spk": "B"
   },
   {
    "t": 1376.6,
    "s": "另外呢我还留意到最近ClassPass上面出现了很多什么美甲呀按摩美容啊这样的品类，感觉他在寻找自己的第二增长曲线。其实我就很想问为什么现在他们会尝试往这个方向走。",
+   "s_en": "I've also noticed that recently a lot of categories like nail salons, massage, and beauty have shown up on ClassPass — it feels like it's looking for its second growth curve. I really want to ask why they're trying to move in this direction now.",
    "spk": "A"
   },
   {
    "t": 1390.4,
    "s": "我也注意到了但是目前还没有尝试过。 我觉得大概率是因为他遇到增长的瓶颈，像核心的健身团课的业务增速开始变缓慢，而他原本一直筹备的IPO也最终搁置了。原本24年还在说要上市，但是到25 26年就转向了品牌重组和被并购。在这样的时间节点上他可能需要向资本市场讲一个故事。 但这些品类也可能会遇到不同的挑战。一方面的餐饮美容这些领域已经有比较成熟的独立搜索预定的平台，比如说OpenTable等等。 ClassPass在这些品类上，进入的比较晚，未必有优势。另外一方面呢，这些品类的复购频率和粘性也不像健身那么强。",
+   "s_en": "I've noticed too, though I haven't tried it yet. I think it's most likely because it hit a growth ceiling — growth in the core fitness group-class business started to slow, and the IPO it had long been preparing was ultimately shelved. Back in 2024 they were still talking about going public, but by 2025–2026 they shifted toward brand restructuring and being acquired. At a juncture like this, it may need to tell the capital markets a story. But these categories may also run into different challenges. For one, fields like dining and beauty already have fairly mature standalone search-and-booking platforms, like OpenTable — ClassPass entered these categories relatively late and may not have an edge. For another, these categories' repurchase frequency and stickiness aren't as strong as fitness.",
    "spk": "B"
   },
   {
    "t": 1432.5,
    "s": "最后总结一句，ClassPass他成功的把余量生意做出了订阅值，并且用动态的调价系统，很好的协调了双边市场的资源分配。市场上卖余量的生意其实不少，比如说卖零期食品的Too good to go，但这些生意他们往往更多是纯粹的交易属性，用户想起来了才购买一单。而ClassPass他们更聪明的一点是把这个余量的生意套进了一个订阅的体制里面，并且用这个健身，非常绿色健康的生活理念包装了起来，让用户一步步养成健身习惯。这也就是为什么他的生意能越做越大的原因。",
+   "s_en": "To sum up in one line: ClassPass successfully turned a surplus business into subscription value, and used a dynamic-pricing system to coordinate the two-sided market's resource allocation very well. There are actually quite a few surplus-selling businesses out there — like Too Good To Go, which sells near-expiry food — but those businesses tend to be more purely transactional: users only buy when they happen to think of it. What's smarter about ClassPass is that it fit this surplus business into a subscription framework, and wrapped it in the very green, healthy lifestyle idea of fitness, getting users to build a workout habit step by step. That's exactly why its business can keep growing bigger and bigger.",
    "spk": "A"
   }
  ]

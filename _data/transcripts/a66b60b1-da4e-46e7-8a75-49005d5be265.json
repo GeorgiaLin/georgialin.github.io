@@ -1,0 +1,850 @@
+{
+ "slug": "ep-06",
+ "number": 6,
+ "guid": "a66b60b1-da4e-46e7-8a75-49005d5be265",
+ "generated": "2026-12-08",
+ "model": "large-v3",
+ "speakers_method": "inferred",
+ "segments": [
+  {
+   "t": 0,
+   "s": "有一家公司，它是美国最大的二手奢侈品上市公司，它的毛利率高达70%，但连续12年却不赚钱。它的GMV一直在涨，股价却曾经一路狂跌90%。你平时会买奢侈品吗？如果买奢侈品的话，你会考虑二手的奢侈品吗？",
+   "s_en": "There's a company that's the largest publicly-traded secondhand luxury company in the US. Its gross margin runs as high as 70%, yet it hasn't turned a profit for 12 straight years. Its GMV keeps climbing, but its stock once crashed all the way down 90%. Do you usually buy luxury goods? And if you do, would you ever consider buying them secondhand?",
+   "spk": "A"
+  },
+  {
+   "t": 18,
+   "s": "大家好，欢迎收听一门生意播客，我是Georgia。一门生意播客呢，想和大家来聊一下海外的品牌和商业，带着好奇心去讨论，诶，这是一门怎样的生意。今天我们要讲的公司就是The RealReal，邀请的还是我们的老朋友Julia同学。",
+   "s_en": "Hi everyone, welcome to A Kind of Business. I'm Georgia. On this show we like to explore overseas brands and businesses with a bit of curiosity — huh, what kind of business is this? Today's company is The RealReal, and we've got our old friend Julia joining us again.",
+   "spk": "A"
+  },
+  {
+   "t": 37,
+   "s": "感谢Georgia邀请，老朋友再次做客。",
+   "s_en": "Thanks for having me, Georgia — happy to be back.",
+   "spk": "B"
+  },
+  {
+   "t": 41,
+   "s": "The RealReal是一个线上二手奢侈品平台，你可以在上面寄卖自己的奢侈品，也可以卖别人挂出来的奢侈品。Julia也是The RealReal的用户。",
+   "s_en": "The RealReal is an online secondhand luxury platform. You can consign your own luxury items on it, and you can also buy items other people have listed. Julia is a The RealReal user too.",
+   "spk": "A"
+  },
+  {
+   "t": 51,
+   "s": "是的，既买过也卖过。",
+   "s_en": "Yes — I've both bought and sold on it.",
+   "spk": "B"
+  },
+  {
+   "t": 54,
+   "s": "二奢有非常大的鉴定和估价的成本。The RealReal之所以可以做成全国性的平台并且上市，它其中一定有它的门道，所以今天就想来聊一下。那我们就从The RealReal的创业故事开始吧。创始人在创立一家公司的时候，你猜她已经多大了？",
+   "s_en": "Secondhand luxury carries huge authentication and appraisal costs. For The RealReal to have become a nationwide platform and gone public, there must be something clever behind it, so that's what we want to get into today. Let's start with The RealReal's founding story. When the founder started the company, guess how old she already was?",
+   "spk": "A"
+  },
+  {
+   "t": 74,
+   "s": "中年。",
+   "s_en": "Middle-aged.",
+   "spk": "B"
+  },
+  {
+   "t": 74,
+   "s": "她已经52岁了。",
+   "s_en": "She was already 52.",
+   "spk": "A"
+  },
+  {
+   "t": 76,
+   "s": "哇，算中老年。",
+   "s_en": "Wow, that's more like late-middle-aged.",
+   "spk": "B"
+  },
+  {
+   "t": 78,
+   "s": "她叫做Julie Wainwright，是一个女生。有一天朋友逛街，逛到了Palo Alto附近，看到了一家非常非常漂亮的consignment store，也就是那种二手商品寄卖店。这种店呢一般装潢比较复古、比较高端，她通常卖的都是设计师的品牌，比较有自己的调性。这位朋友呢身价不菲，就算这是一家二手店，她还是在店里挑了不少东西，这就让Julie发现了一个商机。",
+   "s_en": "Her name is Julie Wainwright, a woman. One day a friend of hers was out shopping near Palo Alto and came across a really, really beautiful consignment store — the kind of shop that sells secondhand goods on consignment. These stores usually have a vintage, upscale feel and mostly carry designer brands, with their own distinct taste. This friend was quite wealthy, and even though it was a secondhand store, she still picked out quite a lot of things — and that's when Julie spotted a business opportunity.",
+   "spk": "A"
+  },
+  {
+   "t": 106,
+   "s": "是什么商机呢？",
+   "s_en": "What was the opportunity?",
+   "spk": "B"
+  },
+  {
+   "t": 107,
+   "s": "第一，是这家店卖的是二手，但它的装扮很漂亮，它不是那种什么二手拖拉机店。",
+   "s_en": "First, the store sold secondhand goods, but it was beautifully done — it wasn't some junky, run-down secondhand shop.",
+   "spk": "A"
+  },
+  {
+   "t": 113,
+   "s": "你就说店内设计，就是比较有格调。",
+   "s_en": "You mean the interior design — it had a certain style to it.",
+   "spk": "B"
+  },
+  {
+   "t": 116,
+   "s": "对，让你会有购买欲。",
+   "s_en": "Right, it made you actually want to buy.",
+   "spk": "A"
+  },
+  {
+   "t": 118,
+   "s": "对，你虽然买的是二手，但它还有一手的精致感，又有二手的复古调性。",
+   "s_en": "Right — even though you're buying secondhand, it still has that first-hand sense of refinement, plus the vintage charm of secondhand.",
+   "spk": "B"
+  },
+  {
+   "t": 123,
+   "s": "第二，是当时美国已经有eBay了，eBay就是美国非常大的一个二手平台，有点像国内的闲鱼。它并不帮你鉴定，没有保证、没有办法信任，而且格调也相对比较大众化，不符合奢侈品的调调。所以Julie就想，把这种线下的、高端的consignment store搬到线上，诶，它能不能搬到线上呢？这就是Julie创业的契机。",
+   "s_en": "Second, at the time the US already had eBay — eBay is a huge secondhand platform in the US, a bit like Xianyu back in China. But it doesn't authenticate anything for you, there's no guarantee, no real way to trust it, and the vibe is fairly mass-market, which doesn't fit luxury. So Julie thought: what if you took this offline, high-end consignment store and moved it online — hey, could that work? That was the spark for Julie's startup.",
+   "spk": "A"
+  },
+  {
+   "t": 145,
+   "s": "一开始创业的时候，她虽然做得很高端，但其实开了一辆U-Haul，用接地气的方式去别人家里收他们闲置的一些二手奢侈品，然后在自己家里那个餐桌上让他们打包一下、做处理，再挂到网上卖出来。这就是The RealReal起家的故事。",
+   "s_en": "When she first started out, even though the brand was high-end, she actually rented a U-Haul and went to people's homes in a very down-to-earth way to collect the secondhand luxury items they weren't using, then had them packed and processed on her own dining table at home, and listed them online to sell. That's the story of how The RealReal got started.",
+   "spk": "A"
+  },
+  {
+   "t": 164,
+   "s": "又是这种白手起家的感觉。",
+   "s_en": "Another one of those bootstrapped-from-nothing stories.",
+   "spk": "B"
+  },
+  {
+   "t": 166,
+   "s": "这是白手起家呀，她也是经历了一个职业的低谷。",
+   "s_en": "It really was bootstrapped — and she'd been through a career low point too.",
+   "spk": "A"
+  },
+  {
+   "t": 170,
+   "s": "中老年事业第二春。",
+   "s_en": "A second career spring in her later years.",
+   "spk": "B"
+  },
+  {
+   "t": 172,
+   "s": "对。我们还想稍微聊一下在美国二手店的一些主要的形式。像我们刚才聊到的consignment store，关键在于你是寄卖的——就是你把东西给他们的时候，那个时候是不形成交易的，等它真的卖给用户的时候，那个才是形成交易，所以它是代替你去卖。The RealReal就是做线上的consignment store。",
+   "s_en": "Right. We also want to talk a bit about the main formats of secondhand stores in the US. Like the consignment store we just mentioned — the key is that you're consigning: when you hand the item over, no transaction happens yet; the transaction only happens when it actually sells to a customer. So the store sells on your behalf. The RealReal is basically an online consignment store.",
+   "spk": "A"
+  },
+  {
+   "t": 196,
+   "s": "consignment store这种形式呢，最早可以追溯到1897年、19世纪。那个时候救世军就会派人推着车在街上收旧衣服，主要是以慈善的形式，走的是捐赠模式。像我们刚才聊到的consignment store，比较精致的这种专门卖二手的店，这种模式大概是在1950年的时候就成型，那个时候有一批中高端的消费者，希望以更实惠的价格买到品质非常好的衣物，就催生了这种二手精品店的业态。",
+   "s_en": "The consignment store format goes all the way back to 1897, the 19th century. Back then the Salvation Army would send people pushing carts down the street to collect old clothes, mainly as charity — a donation model. The more refined consignment stores we just talked about, the ones specializing in secondhand, that model took shape around 1950, when a group of mid-to-high-end consumers wanted to buy really good-quality clothing at more affordable prices, which gave rise to this secondhand boutique format.",
+   "spk": "A"
+  },
+  {
+   "t": 227,
+   "s": "不过我其实觉得consignment挺被动的。比如我以前有个经历，如果它卖不出去的话，它会给你估一个价嘛，但它就会不断地帮你降价，所以你最后拿到的钱可能会更少。",
+   "s_en": "But honestly I find consignment pretty passive. For example, I've had the experience where, if it doesn't sell, they give you an estimated price, but then they keep marking it down, so the money you end up with can be even less.",
+   "spk": "B"
+  },
+  {
+   "t": 239,
+   "s": "是的。有一个没有那么被动的机制就是买断，这个其实就是C to B to C——就是你作为customer把东西卖给B端的这个商家，然后商家买断了之后再出售、再卖给C端。这是一般电子行业，比如说你要买二手iPhone，其实都是C2B2C。",
+   "s_en": "Yes. One less passive mechanism is buyout, which is basically C-to-B-to-C — you as the customer sell the item to the B-side merchant, and once the merchant buys it outright, they resell it to the C-side. This is common in the electronics industry — for example, when you buy a secondhand iPhone, it's usually C2B2C.",
+   "spk": "A"
+  },
+  {
+   "t": 258,
+   "s": "所以总结一下，有consignment这种寄卖制、buyout买断制，另外有捐赠制——就是你不拿钱，纯粹做慈善。为了这个播客做作业，也为了我们自己逛街，我们在线下逛了三家二手店，然后我觉得这三家店很好地回答了一个问题，就是人们为什么要买二手。",
+   "s_en": "So to sum up: there's the consignment model, the buyout model, and also the donation model — where you don't take any money, it's purely charity. To do homework for this podcast, and also just for our own shopping, we visited three secondhand stores in person, and I think these three stores nicely answer one question: why do people buy secondhand?",
+   "spk": "A"
+  },
+  {
+   "t": 276,
+   "s": "首先第一家店是The RealReal在Palo Alto的店，很精致、很高级，它摆出了很多奢侈品的包包、好看的衣服、珠宝手表等等，在Palo Alto downtown的主街上，旁边也有一些其他风格比较好、比较高端的门店。所以为什么人们要买这样的二手呢？因为它很desirable，它是奢侈品级别的。如果你要原价购买它，比如说像爱马仕，你可能没有办法一下子买到，或者说它的价格又比较高。The RealReal或者这种价格高的二手店，就给你提供了一个相对划算、但同时品质和调性比较高的一个场所，仍然用更便宜的方式去买到二手。",
+   "s_en": "The first store was The RealReal's shop in Palo Alto — very refined, very upscale. It had lots of luxury handbags, nice clothes, jewelry, watches and so on, on the main street in downtown Palo Alto, with other stylish, high-end shops nearby. So why do people buy this kind of secondhand? Because it's very desirable — it's luxury-grade. If you wanted to buy it at full price, say a Hermès, you might not be able to get it right away, or the price is just too high. The RealReal, or these higher-priced secondhand stores, give you a relatively good-value place that still has high quality and taste, where you can get it secondhand in a cheaper way.",
+   "spk": "A"
+  },
+  {
+   "t": 316,
+   "s": "我们逛的第二家店是一个比较vintage、有自己风格的店。我觉得它回答的一个原因是，在二手店你可以买到一些复古的、有年代风格、有特殊设计的产品。同样，比如说我就买过那种不知道什么年代的皮衣，其实就是你也有一种淘货的乐趣，就寻找和你有缘的衣服。它卖的也是稀缺性，因为现在你没有办法在一个百货商店买到那种有年代感的衣服了。",
+   "s_en": "The second store we visited was a more vintage shop with its own style. The reason I think it answers is that at a secondhand store you can find retro, period-style, specially-designed pieces. For instance, I once bought a leather jacket from who-knows-what era — there's a treasure-hunting joy to it, searching for the piece that's meant for you. What it sells is scarcity, because these days you can't find that kind of period-feel clothing in a department store anymore.",
+   "spk": "B"
+  },
+  {
+   "t": 346,
+   "s": "我们还跟那个店家聊了一下，然后他说大部分他就是直接买断的——就是你把衣服，或者你家里囤了很久的一些小饰品、上个世纪的牛皮包包给他的时候，他会现场给你一个估价，直接买断。",
+   "s_en": "We also chatted with the shopkeeper, and he said most of what he does is buyout — so when you bring in clothes, or some little accessories or old leather bags your family has hoarded for ages, he gives you an on-the-spot appraisal and buys them outright.",
+   "spk": "B"
+  },
+  {
+   "t": 358,
+   "s": "然后我们去的第三家店呢，给出了第三个原因，那就是非常便宜。那店超级大，走进去，它有个收货的平台，就感觉你可以拎着一麻袋的衣服，然后给它，它给你收货。它有个价目表，不管是按斤卖还是按件卖——有点忘了——反正就是明码标价。你不用管你的衣服是什么牌子、值多少钱，它有个非常清晰的算价方式，你拎给它，它给你卖出来。",
+   "s_en": "Then the third store we went to gave the third reason: it's super cheap. The store was huge; you walk in and there's an intake counter — it feels like you can lug in a whole sack of clothes and hand it over, and they take it in. They have a price list — whether they sell by the pound or by the piece, I kind of forget — but anyway it's clearly priced. You don't need to care what brand your clothes are or what they're worth; they have a very clear way of pricing, you hand it over and they sell it for you.",
+   "spk": "A"
+  },
+  {
+   "t": 385,
+   "s": "当然它收的衣服，我感觉也是稍微质量比较好的、有品牌的衣服。它卖出去的价格可能就是二三十美金，甚至十到二十块美金，非常低廉，其实我觉得是很划算的，因为这衣服的原价可能要一两百美金。然后它是一个大卖场，感觉非常非常大、非常多选择的一个店。",
+   "s_en": "Of course the clothes they take in are also the slightly better-quality, branded ones, I feel. The price they sell at might be twenty or thirty dollars, even ten to twenty — super cheap, which I actually think is a great deal, because the original price of these clothes might be one or two hundred dollars. And it's a big warehouse-style store, a really huge place with tons of choices.",
+   "spk": "B"
+  },
+  {
+   "t": 405,
+   "s": "就总结一下，大家为什么要买二手：一个是它要么很便宜，要么可以让你买到你本来买不起的东西，要么是它有自己的风格、稀缺性。",
+   "s_en": "So to sum up why people buy secondhand: either it's really cheap, or it lets you buy something you couldn't otherwise afford, or it has its own style and scarcity.",
+   "spk": "A"
+  },
+  {
+   "t": 415,
+   "s": "稀缺性，是的。",
+   "s_en": "Scarcity, yes.",
+   "spk": "B"
+  },
+  {
+   "t": 416,
+   "s": "这期播客我会分两个大部分。第一个部分呢，就会讲一下The RealReal是一门怎样的生意，它的买卖双方的体验到底是怎样的；然后第二个部分呢，我们就会聊一下The RealReal的三个争议点。现在呢就和大家来分享一下The RealReal是一个怎样的产品，毕竟你如果是买家或者卖家的话，体验是怎么样。",
+   "s_en": "I'll split this episode into two big parts. The first is about what kind of business The RealReal actually is, and what the experience is really like for both buyers and sellers. The second is about three points of controversy around The RealReal. So for now let's share what kind of product The RealReal is — after all, if you're a buyer or a seller, what's the experience like?",
+   "spk": "A"
+  },
+  {
+   "t": 443,
+   "s": "卖家，我会按照它那个平台的要求，就是把想要卖的商品拍照——就是你要拍很多照片。",
+   "s_en": "As a seller, I follow the platform's requirements — I photograph the items I want to sell. You have to take a lot of photos.",
+   "spk": "B"
+  },
+  {
+   "t": 451,
+   "s": "前后左右都要拍吗？",
+   "s_en": "Front, back, left, right — all of it?",
+   "spk": "A"
+  },
+  {
+   "t": 453,
+   "s": "对，前后左右，然后配饰，然后如果有包装袋、小票，我一开始会对一下小票，就所有全部都拍好。然后你会等它给你生成一个quote，就是报价单，然后一般会同时问好几家，看谁报价报得比较优惠。",
+   "s_en": "Yes, front, back, left, right, then accessories, and if there's a dust bag or receipt — at first I'd check it against the receipt — you photograph absolutely everything. Then you wait for it to generate a quote for you, and generally you ask several platforms at the same time to see who gives the better offer.",
+   "spk": "B"
+  },
+  {
+   "t": 468,
+   "s": "除了The RealReal，你还会问哪些平台报价？",
+   "s_en": "Besides The RealReal, which other platforms do you get quotes from?",
+   "spk": "A"
+  },
+  {
+   "t": 471,
+   "s": "如果是卖包的话，就是Fashionphile或者Rebag，就这几个比较大的。",
+   "s_en": "If it's a bag, it'd be Fashionphile or Rebag — those are the bigger ones.",
+   "spk": "B"
+  },
+  {
+   "t": 477,
+   "s": "所以你卖的包里面，就谁的报价比较高、谁报的比较低？",
+   "s_en": "So among the bags you've sold, who quotes higher and who quotes lower?",
+   "spk": "A"
+  },
+  {
+   "t": 481,
+   "s": "我觉得这个会取决于你卖的包的情况，比如说它是什么品牌，然后它的成色什么的，就是有时候会比较随机。",
+   "s_en": "I think it depends on the condition of the bag you're selling — what brand it is, the condition and so on. Sometimes it's kind of random.",
+   "spk": "B"
+  },
+  {
+   "t": 490,
+   "s": "这个其实跟卖车很像。如果你想卖车卖到一个好价格的话，操作应该是你可以跟dealer打电话，附近也会有一些二手车的local店，然后你还有像CarMax那种专门做二手车的地方，他们就会给你一个quote，然后你可以货比三家压价。这个跟买车有点像，就说A给我一个quote，B给另外一个quote，你再argue一下，又会多一些价格。",
+   "s_en": "This is actually a lot like selling a car. If you want to sell your car for a good price, the move is to call dealers, and there are local used-car shops nearby, and places like CarMax that specialize in used cars — they'll give you a quote, and you can shop around and bargain the price down. It's a bit like buying a car: A gives you one quote, B gives another, you argue a bit and squeeze out a little more.",
+   "spk": "A"
+  },
+  {
+   "t": 516,
+   "s": "对，我觉得这肯定要——卖的时候要货比三家，然后看谁的价格好。",
+   "s_en": "Yeah, I think you definitely have to shop around when selling, and see who gives the best price.",
+   "spk": "B"
+  },
+  {
+   "t": 520,
+   "s": "如果你在The RealReal上卖东西的话，你要么可以申请它来上面取货，或者去它的门店drop off，你也可以把货品直接邮寄给平台，然后邮费是由The RealReal承担的。",
+   "s_en": "If you're selling on The RealReal, you can either request that they come pick it up, or drop it off at one of their stores, or you can just mail the items directly to the platform — and the shipping is covered by The RealReal.",
+   "spk": "B"
+  },
+  {
+   "t": 533,
+   "s": "对的。如果你卖得足够多的话，它会给你分配一个跟你对接的sales、或者是收你货的人，然后它时不时会来跟你联络一下，说你最近有没有东西要卖，说“我们最近爱马仕的包包给的价格都比较好，你有没有爱马仕的东西要卖”，它会想要跟你维护好一个客户关系。",
+   "s_en": "Right. And if you sell enough, they'll assign you a dedicated salesperson or intake contact, and they'll reach out from time to time asking whether you have anything to sell lately — 'our Hermès prices have been pretty good recently, do you have any Hermès items to sell?' They want to keep up a good customer relationship with you.",
+   "spk": "B"
+  },
+  {
+   "t": 554,
+   "s": "这个好像那个奢侈品门店的店员，他那个销售也会时不时来问“我们有新包了，你要不要入一个”。",
+   "s_en": "That's like a luxury boutique's sales associate who also checks in from time to time — 'we've got new bags in, want to grab one?'",
+   "spk": "A"
+  },
+  {
+   "t": 560,
+   "s": "对，还是反过来——是收包的人。",
+   "s_en": "Right, except it's the reverse — it's the person buying bags from you.",
+   "spk": "B"
+  },
+  {
+   "t": 563,
+   "s": "然后接着回到The RealReal的收货。The RealReal拿到你寄卖的东西之后，就会进行品项的评级，比如说拍照、写文案、定价啊等等。从它的收货到上架，The RealReal大约要花14天的时间。他们最近呢又引进了一个AI系统，目标呢是把这个拍照、写文案、评估的时间压缩到7天。The RealReal自己有个目标，希望在30天之内就把你的东西卖出去；如果30天没卖出去呢，平台就会给这个商品打折，我就刷到过一些8折、7折一直往下打的商品。其中要注意一点的是，如果The RealReal给你的商品打折，或者推出一个什么新人discount，这些折扣的成本都是由卖家承担的。也就是说你的包包本来可以卖1000块钱，但它打完折之后只能卖800块钱了。",
+   "s_en": "Then back to The RealReal's intake. Once The RealReal receives your consigned item, they grade the condition — photographing, writing copy, pricing and so on. From intake to listing, The RealReal takes about 14 days. Recently they introduced an AI system, aiming to cut that photographing, copywriting, and evaluation time down to 7 days. The RealReal has a goal of selling your item within 30 days; if it doesn't sell in 30 days, the platform marks it down — I've come across items being discounted to 80%, 70%, and on down. One thing to note is that if The RealReal discounts your item, or rolls out some new-customer discount, the cost of those discounts is all borne by the seller. In other words, your bag could've sold for 1,000, but after the discount it only sells for 800.",
+   "spk": "A"
+  },
+  {
+   "t": 609,
+   "s": "我最近都经历过这种情况，就是我给它寄了，我当时没有选buyout、就consignment，然后再等，它价格就不断往下降，最后就觉得好亏。",
+   "s_en": "I've been through exactly this recently — I shipped it in, and I didn't choose buyout, I chose consignment, and then I waited, and the price kept dropping, and in the end it felt like such a loss.",
+   "spk": "B"
+  },
+  {
+   "t": 619,
+   "s": "就是consignment的价格一开始会比buyout的要高吗？就它估价的时候。",
+   "s_en": "So is the consignment price initially higher than the buyout price — I mean when they appraise it?",
+   "spk": "A"
+  },
+  {
+   "t": 623,
+   "s": "对，一般buyout价格会比consignment要低，但是你最后卖出去的价格，其实比它一开始buyout的估价还要低。",
+   "s_en": "Yes, generally the buyout price is lower than consignment, but the price you actually sell at in the end can end up even lower than the initial buyout appraisal.",
+   "spk": "B"
+  },
+  {
+   "t": 630,
+   "s": "那不就亏了吗？这么亏。",
+   "s_en": "Then isn't that a loss? That's such a loss.",
+   "spk": "A"
+  },
+  {
+   "t": 633,
+   "s": "然后The RealReal自己还说，如果365天、也就是整整一年都没有卖出去的话，平台就会免费把东西寄回给你。",
+   "s_en": "And The RealReal also says that if it hasn't sold in 365 days — a full year — the platform will ship the item back to you for free.",
+   "spk": "B"
+  },
+  {
+   "t": 640,
+   "s": "亏上加亏。",
+   "s_en": "Loss on top of loss.",
+   "spk": "A"
+  },
+  {
+   "t": 641,
+   "s": "但如果你并不着急卖掉的话，在这个等待的过程中以及上架的过程中，你好像不需要花特别大的成本寄给它东西，是这样吗？",
+   "s_en": "But if you're not in a hurry to sell, during this waiting and listing process, it seems you don't have to spend much to send them the item — is that right?",
+   "spk": "A"
+  },
+  {
+   "t": 650,
+   "s": "其实我觉得可能更像机会成本吧，就是如果你真的想快点出手的话，你可以寄给别的平台，这个时候你可能已经把它卖掉、已经拿到付款了。",
+   "s_en": "Actually I think it's more like opportunity cost — if you really wanted to offload it quickly, you could've shipped it to another platform, and by now you might have already sold it and gotten paid.",
+   "spk": "B"
+  },
+  {
+   "t": 660,
+   "s": "有道理。",
+   "s_en": "That makes sense.",
+   "spk": "A"
+  },
+  {
+   "t": 661,
+   "s": "而且你自己也不能背了，它只能吃灰。",
+   "s_en": "And you can't carry it yourself either — it just sits there collecting dust.",
+   "spk": "B"
+  },
+  {
+   "t": 662,
+   "s": "确实，对。",
+   "s_en": "True, right.",
+   "spk": "A"
+  },
+  {
+   "t": 664,
+   "s": "如果这个包包或者你卖的这个商品最后被卖出去了，假设成交是1000块钱，那平台可能会拿35%到38%，有350到380左右的价钱，然后剩下的钱就留给卖家，这就是你真正能赚到的钱，大概是它卖出去价格的六七十。",
+   "s_en": "If the bag, or whatever item you're selling, does sell — say it closes at 1,000 — the platform might take 35% to 38%, around 350 to 380, and the rest goes to the seller. That's what you actually earn, roughly 60-70% of the sale price.",
+   "spk": "A"
+  },
+  {
+   "t": 683,
+   "s": "这个其实对于卖家来说是非常不透明的。我一般会在我的商品挂到它网上之后，自己来倒算一下，所以它一般付给我的钱大概是70%左右，其实你是不知道它卖了多少钱的。",
+   "s_en": "This is actually really opaque for the seller. I usually back-calculate it myself once my item is listed on their site — so what they pay me is usually around 70%, but you don't actually know how much it sold for.",
+   "spk": "B"
+  },
+  {
+   "t": 698,
+   "s": "对，是不透明的。",
+   "s_en": "Right, it's opaque.",
+   "spk": "A"
+  },
+  {
+   "t": 698,
+   "s": "就是我只能看到它准备付给我多少钱。",
+   "s_en": "I can only see how much they're about to pay me.",
+   "spk": "B"
+  },
+  {
+   "t": 701,
+   "s": "说完卖家，我们现在可以聊一下买家。如果你在The RealReal的网站上买商品，这是一个怎样的体验呢？",
+   "s_en": "Having covered the seller, let's now talk about the buyer. If you buy something on The RealReal's website, what's that experience like?",
+   "spk": "A"
+  },
+  {
+   "t": 707,
+   "s": "先说它的网站风格吧。我自己看上去觉得它特别像Nordstrom的风格，就是黑白简约风，没有特别多复杂的设计，整个质感呢还是要比亚马逊强不少的。虽然是二手，但我们也是奢侈品。然后我觉得它的筛选和搜索还是比较详细的，你可以完全根据品牌、品类，甚至还可以选颜色、布料、材质等等。然后每个商品呢，它都会标注品项，大概有百分百新、九九新，类似这样的品项，并且会全方位拍照。我留意到它卖鞋子的时候连鞋底都会拍照，也算是比较尽全力地为消费者在线上展示这个商品到底是怎样的。它总体还是算比较客观真实，尤其是买包的话，因为它会特意把瑕疵拍出来，就是以防到时候可能会有一些纠纷，它还是蛮清晰的。包括买衣服这种很新；但如果你是买什么珠宝或者手表的话，它可能就是在平面的图片上面能展示出来的细节还是蛮有限的，所以可能最好能去线下看。",
+   "s_en": "Let me start with the site's style. To me it looks a lot like Nordstrom's — black-and-white and minimal, without a lot of complicated design, and the overall quality feels a good bit better than Amazon. It's secondhand, but we're luxury too. I also think its filtering and search are pretty detailed — you can go entirely by brand, category, even color, fabric, material and so on. And for each item they label the condition, roughly 'brand new,' 'like new,' that kind of grading, with photos from every angle. I noticed that when they sell shoes, they even photograph the soles — they really do their best to show you online exactly what the item is like. Overall it's fairly objective and honest, especially for buying bags, because they deliberately photograph the flaws — in case there's a dispute later, it's pretty clear. Same for clothing, which is quite new; but if you're buying jewelry or a watch, the detail you can show in a flat photo is pretty limited, so it might be best to go see it in person.",
+   "spk": "B"
+  },
+  {
+   "t": 768,
+   "s": "线下看。",
+   "s_en": "See it in person.",
+   "spk": "A"
+  },
+  {
+   "t": 769,
+   "s": "我对它印象比较深刻的一个是，你把一个东西加入购物车之后，它就20分钟倒计时，亚马逊就从来没有倒计时。但是我在国内买东西、用唯品会这个平台的时候，它也有一个倒计时。后来我想一下，它这个逻辑有点相似，因为唯品会也是一个“大牌打折”这么一个定位，所以买到就是赚到。",
+   "s_en": "One thing that really stuck with me is that after you add something to your cart, there's a 20-minute countdown — Amazon never has a countdown. But when I shopped back in China on VIP.com, it also had a countdown. Later I realized the logic is similar, because VIP.com is also positioned as 'big brands on discount,' so if you grab it, you win.",
+   "spk": "B"
+  },
+  {
+   "t": 790,
+   "s": "买到就是赚到，所以你赶紧下单。",
+   "s_en": "If you grab it, you win — so hurry up and order.",
+   "spk": "A"
+  },
+  {
+   "t": 794,
+   "s": "甚至我记得The RealReal还会标记说有多少个人喜欢过这个商品，就会有一种急切感——那么多人喜欢过，我是不是要赶紧下单。",
+   "s_en": "I even remember The RealReal would mark how many people had liked an item, which creates a sense of urgency — so many people have liked it, should I hurry and order?",
+   "spk": "B"
+  },
+  {
+   "t": 802,
+   "s": "正是因为无论是唯品会还是The RealReal，它卖的都不是常规品，都是有一些打折或者说二手的产品，它希望刺激你的消费欲，告诉你有很多人同时在竞争这个产品、它的库存是有限的，所以买定离手、赶紧下单。",
+   "s_en": "It's precisely because both VIP.com and The RealReal sell non-standard goods — discounted or secondhand products — that they want to stimulate your urge to buy, telling you lots of people are competing for this item at the same time and the stock is limited, so make up your mind and order fast.",
+   "spk": "A"
+  },
+  {
+   "t": 818,
+   "s": "我之前确实遇到过那种，就是它说很多人同时把它加到购物车里面，然后最后就确实真的没有了，我有一定的印象，也说明它没有在骗人。",
+   "s_en": "I actually did run into that — it said lots of people added it to their cart at the same time, and in the end it really was gone. I remember that pretty clearly, which also shows they weren't lying.",
+   "spk": "B"
+  },
+  {
+   "t": 829,
+   "s": "你把商品加入购物车之后，最后就走到付费的这一步。买家除了付货款之外，还需要付一笔运费，这个在海外的购物、或在独立站购物里面还是比较常见的。",
+   "s_en": "After you add the item to your cart, you finally get to the payment step. Besides the cost of goods, the buyer also has to pay a shipping fee, which is fairly common in overseas shopping or on direct-to-consumer sites.",
+   "spk": "A"
+  },
+  {
+   "t": 842,
+   "s": "这我觉得它好抠啊，就是你买一个几千块的包包，然后它是让你自己付运费。",
+   "s_en": "I think that's so stingy — you buy a bag worth a few thousand, and they make you pay the shipping yourself.",
+   "spk": "B"
+  },
+  {
+   "t": 847,
+   "s": "刚才我们就讲了线上的买卖体验，其实还可以稍微聊一下线下的体验。刚才也分享了我们逛的那个Palo Alto的门店。其实The RealReal在线下大约有17到18家左右的门店，数量相对较少，相比它的总用户数。它的门店分布在纽约的布鲁克林、Madison Avenue、Soho、Miami的Design District，包括我们刚才说的加州Palo Alto、LA的Melrose。其实这些地方如果你对美国有了解的话，都一定去过、或者听说过、旅游过，因为它们都是比较著名的购物街，贵妇感比较强，都是有很多奢侈品牌或者高端品牌聚集的地方。",
+   "s_en": "We just talked about the online buying and selling experience; we can also talk a bit about the in-person experience. I mentioned the Palo Alto store we visited. The RealReal actually has about 17 to 18 physical stores — relatively few, compared to its total user base. Its stores are in Brooklyn and on Madison Avenue and in Soho in New York, in Miami's Design District, including Palo Alto in California as we mentioned, and Melrose in LA. If you know the US, you've definitely been to, heard of, or traveled to these places, because they're all fairly famous shopping streets — very 'rich-lady' — where lots of luxury and high-end brands are clustered.",
+   "spk": "A"
+  },
+  {
+   "t": 887,
+   "s": "买买买圣地。",
+   "s_en": "Shopping holy land.",
+   "spk": "B"
+  },
+  {
+   "t": 889,
+   "s": "是的。The RealReal线下店的装潢、风格也非常接近高奢，比如说它挑高很高、灯光明亮，每个展品都是独立精心地摆放的。它虽然卖的是二手，但不会让你觉得掉价，我觉得它陈列还是很讲究的，然后还有它打的那个灯光，就是让你很有购买欲。",
+   "s_en": "Yes. The decor and style of The RealReal's physical stores are also very close to high luxury — very high ceilings, bright lighting, each item displayed individually and carefully. Even though it sells secondhand, it doesn't make you feel it's cheap; I think the merchandising is very considered, and the lighting really makes you want to buy.",
+   "spk": "A"
+  },
+  {
+   "t": 906,
+   "s": "就很贵。",
+   "s_en": "Looks expensive.",
+   "spk": "B"
+  },
+  {
+   "t": 907,
+   "s": "是的。",
+   "s_en": "Yes.",
+   "spk": "A"
+  },
+  {
+   "t": 907,
+   "s": "这里想稍微延伸一点。对于高端品牌来讲，它在货架上的陈列环境是很重要的。有一个品牌叫做Kanebo，它是日本花王集团旗下的一个奢侈护肤品牌。有一家德国的超市——这个超市相当于是德国版的沃尔玛，叫做real，跟本期的The RealReal没有任何关系——real在自己的实体店里面和网站上都卖了这个日本奢侈品牌Kanebo的真品，没有任何篡改。但是2018年的时候，法院判决real不可以这么做。",
+   "s_en": "I want to expand on this a bit. For high-end brands, the display environment on the shelf is really important. There's a brand called Kanebo, a luxury skincare brand under Japan's Kao Group. A German supermarket — basically the German version of Walmart, called real, which has nothing to do with this episode's The RealReal — real sold genuine products of this Japanese luxury brand Kanebo, both in its physical stores and on its website, with no tampering at all. But in 2018, a court ruled that real couldn't do this.",
+   "spk": "A"
+  },
+  {
+   "t": 944,
+   "s": "那是为什么？",
+   "s_en": "Why's that?",
+   "spk": "B"
+  },
+  {
+   "t": 945,
+   "s": "因为real比较low，（Kanebo觉得）你轻视我的品牌、掉价了。",
+   "s_en": "Because real is a bit low-end — Kanebo felt you were cheapening its brand, dragging it down.",
+   "spk": "A"
+  },
+  {
+   "t": 949,
+   "s": "是的，违法了。",
+   "s_en": "Right, it was ruled unlawful.",
+   "spk": "B"
+  },
+  {
+   "t": 950,
+   "s": "是的。在real德国科隆的那家店呢，给Kanebo这个高贵的产品已经开了一个专门的柜台，但是法院仍然判定侵权，理由是因为这个柜台周围还是日常用品、食品和家居用品。",
+   "s_en": "Yes. At real's store in Cologne, Germany, they'd even set up a dedicated counter for this prestigious Kanebo product, but the court still ruled it an infringement, on the grounds that the counter was still surrounded by daily necessities, food, and household goods.",
+   "spk": "A"
+  },
+  {
+   "t": 963,
+   "s": "简直离谱。理由不是因为你卖的是假货，而是因为你卖商品的时候环境不对。",
+   "s_en": "That's just absurd. The reason isn't that you're selling fakes, but that the environment you're selling them in is wrong.",
+   "spk": "B"
+  },
+  {
+   "t": 970,
+   "s": "其实这个让我想到，就是在美国Costco里面，它也会上一些奢侈护肤品。",
+   "s_en": "This actually reminds me that in Costco in the US, they also stock some luxury skincare.",
+   "spk": "A"
+  },
+  {
+   "t": 976,
+   "s": "就比如说……对，海蓝之谜啊。",
+   "s_en": "Like… yeah, La Mer.",
+   "spk": "B"
+  },
+  {
+   "t": 979,
+   "s": "然后SK-II。",
+   "s_en": "And SK-II.",
+   "spk": "A"
+  },
+  {
+   "t": 980,
+   "s": "SK-II，对对对。",
+   "s_en": "SK-II, yes exactly.",
+   "spk": "B"
+  },
+  {
+   "t": 981,
+   "s": "就是在美国这个事情，它们竟然没有起诉Costco。",
+   "s_en": "In the US, interestingly, they never sued Costco over this.",
+   "spk": "A"
+  },
+  {
+   "t": 984,
+   "s": "因为这个禁令是全欧洲范围。",
+   "s_en": "Because that injunction was Europe-wide.",
+   "spk": "B"
+  },
+  {
+   "t": 987,
+   "s": "对，这是欧洲法律、德国法律。",
+   "s_en": "Right, it's European law, German law.",
+   "spk": "A"
+  },
+  {
+   "t": 990,
+   "s": "对。",
+   "s_en": "Right.",
+   "spk": "B"
+  },
+  {
+   "t": 991,
+   "s": "欧洲是世界文明之都。所以这个案子的结论就是：一个货真价实的奢侈品，摆在一个菜市场环境里面去卖，就可以判定为侵权。也就是说，奢侈品为你营造的那种环境、对高品质生活的想象，也是商品本身的一部分。",
+   "s_en": "Europe is the world capital of civilization. So the conclusion of this case is: a genuine luxury product, placed in a wet-market-like environment to be sold, can be ruled an infringement. In other words, the environment a luxury brand creates for you, the imagination of a high-quality life, is also part of the product itself.",
+   "spk": "A"
+  },
+  {
+   "t": 1008,
+   "s": "刚才和大家介绍完The RealReal的购物体验，但是它还存在一些争议，那我们就进入到播客的第二部分：到底争议在哪里。争议的第一点，The RealReal到底卖的是真品吗？它的鉴定是否保真？这是一个很好的问题。它的名字叫做The RealReal，中文翻译过来就是“真真”，这也是我们起这个播客标题的原因——真真还是假假。",
+   "s_en": "Having introduced The RealReal's shopping experience, there are still some controversies, so let's move into the second part of the podcast: where exactly the controversies lie. The first point of controversy: does The RealReal actually sell authentic goods? Is its authentication reliable? That's a great question. Its name is The RealReal, which in Chinese translates to 'real-real' — which is also why we titled this episode 'Real-Real or Fake-Fake.'",
+   "spk": "A"
+  },
+  {
+   "t": 1037,
+   "s": "真真假假。",
+   "s_en": "Real-real, fake-fake.",
+   "spk": "B"
+  },
+  {
+   "t": 1038,
+   "s": "真真假假、假假假真真。它曾经自己在Facebook的页面上写过“我们卖100%的真品”，并且在19年、就是它上市当天，在CNBC（美国的一个主要媒体）的直播里面，就宣称每一件商品放到平台之前都被鉴定和检查过了。",
+   "s_en": "Real-real, fake-fake, fake-fake-fake-real-real. It once wrote on its own Facebook page that 'we sell 100% authentic goods,' and in 2019, on the day it went public, in a live segment on CNBC (a major US media outlet) it claimed every item was authenticated and inspected before going on the platform.",
+   "spk": "A"
+  },
+  {
+   "t": 1055,
+   "s": "你觉得你会介意你买到假货吗？",
+   "s_en": "Do you think you'd mind if you got a fake?",
+   "spk": "A"
+  },
+  {
+   "t": 1058,
+   "s": "当然会介意。我在The RealReal上买东西，首先我会看它是不是能退货的；第二点是我买到的东西，我会再找一个第三方鉴定，确认应该是没有问题的，然后这个时候我才会放心。",
+   "s_en": "Of course I'd mind. When I buy on The RealReal, first I check whether it's returnable; second, for whatever I receive, I'll get a third-party authentication to confirm it's fine, and only then do I feel at ease.",
+   "spk": "B"
+  },
+  {
+   "t": 1072,
+   "s": "首先，鉴定保真是做奢侈品、其实二奢非常重要的一个点。The RealReal后面——大家可能已经知道的是——它发生过一系列的鉴定丑闻。它其实很早期的时候就被Chanel起诉，说它在卖假货；同时有一个做高端鞋子的设计师在Instagram曾经公开表示，The RealReal在卖一款他从来没有设计过的鞋子，但是贴的是他的名字。它营销上面说提供100%的正品，奢侈品这个事情，它不可能在现实生活中实现这个100%。",
+   "s_en": "First of all, authentication is a really important point for luxury, and especially for secondhand luxury. The RealReal later — as you may already know — went through a series of authentication scandals. Quite early on it was sued by Chanel for selling fakes; at the same time, a high-end shoe designer publicly stated on Instagram that The RealReal was selling a shoe he'd never designed but that carried his name. In its marketing it claims to offer 100% authentic goods, but with luxury you simply can't achieve that 100% in the real world.",
+   "spk": "A"
+  },
+  {
+   "t": 1105,
+   "s": "很多二奢可能会专注一个品类，比如说做包包、做手表，这些的鉴定是有比较成熟的工艺和技能去做的。",
+   "s_en": "A lot of secondhand luxury players might focus on one category, like bags or watches, where authentication has relatively mature craft and skill behind it.",
+   "spk": "B"
+  },
+  {
+   "t": 1115,
+   "s": "对，就判定的方法。",
+   "s_en": "Right, the authentication methods.",
+   "spk": "A"
+  },
+  {
+   "t": 1117,
+   "s": "但是The RealReal它同时要卖衣服、卖童装、还卖家具，就它涉猎很广，这本身是一个难度很大的事情。",
+   "s_en": "But The RealReal sells clothing, kids' clothing, and furniture all at the same time — it covers a really wide range, which is inherently very difficult.",
+   "spk": "B"
+  },
+  {
+   "t": 1125,
+   "s": "对。那它备受争议的不仅仅是因为它的鉴定不一定保真，还因为它做鉴定的态度其实也不好。很多前员工出来爆料，说它很多鉴定其实是copywriter在做——copywriter就是写文案的那些人，每个商品它网站上有个小简介，由这些人来写。CNBC拿到的一份18年的内部文件显示，这些copywriter他们每天是有KPI的，就你一定要为这么多的产品去做鉴定，然后平均下来每件他们只能花不到四分钟的时间。这四分钟你不仅要鉴定，还要认定它的品项，并为这个品项写文案；在没有AI的时代，可能把文案的文字敲完，这四分钟就已经过去了。所以舆论就一片哗然——原来The RealReal不一定是保真的，那它只能叫“假假”，不能叫“真真”。",
+   "s_en": "Right. And it's not just controversial because its authentication isn't necessarily reliable, but also because its attitude toward authentication wasn't great either. Many former employees came out and revealed that a lot of their authentication was actually done by copywriters — the people writing the copy, the little blurb each item has on the site. An internal document from 2018 obtained by CNBC showed these copywriters had daily KPIs — you had to authenticate a certain number of products, and on average they could only spend under four minutes on each. In those four minutes you not only had to authenticate it but also assign its condition grade and write copy for it; in the pre-AI era, just typing out the copy might eat up those four minutes. So public opinion was in an uproar — it turns out The RealReal isn't necessarily authentic, so it can only be called 'fake-fake,' not 'real-real.'",
+   "spk": "A"
+  },
+  {
+   "t": 1174,
+   "s": "真真假假、假假假真真，鱼龙混杂。",
+   "s_en": "Real-real, fake-fake, fake-fake-fake-real-real — all mixed together.",
+   "spk": "B"
+  },
+  {
+   "t": 1178,
+   "s": "是的。",
+   "s_en": "Yes.",
+   "spk": "A"
+  },
+  {
+   "t": 1178,
+   "s": "同样是做二手，我觉得可以对比一下做高端电子产品。",
+   "s_en": "Also on selling secondhand — I think you can compare it to selling high-end electronics.",
+   "spk": "B"
+  },
+  {
+   "t": 1182,
+   "s": "怎么说？",
+   "s_en": "How so?",
+   "spk": "A"
+  },
+  {
+   "t": 1182,
+   "s": "比如说iPhone、手机、电脑、游戏机等等，它跟奢侈品很像，价格也是比较高的。但是它的好处是：首先它是标品，iPhone就那么几个型号，如何鉴定iPhone这个工艺一定在华强北有统一的标准；电子产品它可能有序列号，可以联网查询，电子品的鉴定是相对简单的，甚至官方会直接下场做官翻机，就是官方翻新的机型，大家的可信度会比较高，因为这个流程就非常标准化。",
+   "s_en": "Like iPhones, phones, computers, game consoles and so on — they're a lot like luxury goods, also fairly high-priced. But the advantage is: first, they're standardized products. There are only so many iPhone models, and the craft of how to authenticate an iPhone definitely has a unified standard in Huaqiangbei; electronics may have serial numbers you can look up online, so authenticating electronics is relatively simple. The manufacturer may even step in directly to make certified refurbished units, which people trust more because the process is so standardized.",
+   "spk": "B"
+  },
+  {
+   "t": 1212,
+   "s": "我们开头讲到了，就是为什么The RealReal能上市呢？The RealReal本质上就是做电商嘛，电商它的想象空间到底能有多大？就我们上期讲Target的时候也讲到，电商的想象力和天花板是比较有限、比较难走出来的，沃尔玛是逐渐转型、做平台或者做广告之后，大家对沃尔玛的期待才变大。那The RealReal为什么之所以能上市，也是因为它在上市之初宣称自己拥有完善的鉴定技术，然后投资者对它们非常信任，所以它的估值是按科技公司估值、而不是按照电商公司估值的。就是它做一个二奢平台，科技公司和电商平台之间的界限在哪里？",
+   "s_en": "At the start we mentioned why The RealReal was able to go public. The RealReal is essentially e-commerce, so how big can e-commerce's imagination really be? As we discussed last episode with Target, e-commerce's imagination and ceiling are fairly limited and hard to break out of; it was only after Walmart gradually transformed — building a platform, doing advertising — that expectations for Walmart grew. The reason The RealReal was able to go public is also that at its IPO it claimed to possess a complete authentication technology, and investors trusted them a lot, so it was valued like a tech company rather than an e-commerce company. For a secondhand-luxury platform, where's the line between a tech company and an e-commerce platform?",
+   "spk": "A"
+  },
+  {
+   "t": 1254,
+   "s": "你问得非常好。它所谓的技术就是它的鉴定，它可以低成本地快速鉴定大量货品，如果这个是成立的话其实很值钱。但是大家发现它其实就是一个劳动密集型的公司，本质上就是一个电商，中间你可能会买到假货，之前的估值存在很大的溢价和不真实。并且美联储在2022年的时候加息，以及公司一直亏损，它的股价就一落千里，开盘是20美元，但最低跌到不到三美元，跌幅约90%。录制的时候The RealReal的股价是10块8毛4，也就是对比刚上市的时候腰斩了。",
+   "s_en": "Great question. Its so-called technology is its authentication — being able to quickly authenticate large volumes of goods at low cost. If that holds up, it's actually very valuable. But people realized it's really a labor-intensive company, essentially e-commerce, where in the middle you might buy a fake, and its earlier valuation carried a big premium and wasn't real. And when the Fed hiked rates in 2022, plus the company kept losing money, its stock plunged — it opened at $20 but dropped to under $3 at the low, a decline of about 90%. At the time of recording, The RealReal's stock was $10.84 — still cut in half compared to when it IPO'd.",
+   "spk": "B"
+  },
+  {
+   "t": 1300,
+   "s": "这令人难过。",
+   "s_en": "That's sad.",
+   "spk": "A"
+  },
+  {
+   "t": 1301,
+   "s": "The RealReal为了解决自己这个鉴定的问题以及鉴定的成本，还引入过AI，给这个商品出一个假货风险评分。但是如果你真的买一个高价值的商品的话，我觉得你是不会相信只有AI看过它就行，暂时还做不到完全相信AI的判断。",
+   "s_en": "To solve its authentication problem and authentication costs, The RealReal also brought in AI to produce a fake-risk score for an item. But if you're really buying a high-value item, I don't think you'd trust that only AI has looked at it — for now you can't fully trust AI's judgment.",
+   "spk": "B"
+  },
+  {
+   "t": 1320,
+   "s": "对。这也是大家对The RealReal的一个诟病：鉴定的这个容错率进入到一个可以财务量化的模型，比如说99%它是准的，那1%我可以在定价里考虑进去，如果要给你赔款或者怎么样——它的成本是可以算的，就失误率、以及失误率产生的成本和损失，可能是可以被计算的。那The RealReal就变成了一个并不是100%保真的公司，而是说在这个流程里面我确保大部分保真，但这个可能会引发一些商业伦理的问题。",
+   "s_en": "Right. This is also one of the criticisms of The RealReal: its authentication error tolerance enters a model that can be financially quantified — say it's 99% accurate, then that 1% I can factor into the pricing; if I have to pay you back or whatever, the cost can be calculated. The error rate, and the cost and losses from that error rate, can perhaps be computed. So The RealReal becomes a company that isn't 100% authentic, but rather one that ensures most of it is authentic within the process — which can raise some business-ethics questions.",
+   "spk": "A"
+  },
+  {
+   "t": 1351,
+   "s": "比如说有一个非常经典的案例，就Ford Pinto案。1970年的时候，福特公司推出了一款叫做Pinto的小型车，在碰撞测试的时候，工程师其实就已经留意到了一个严重的缺陷——它的油箱位置有问题，被追尾的话非常容易起火。但是福特内部自己分析了成本：如果修复这个设计的话，成本高达1.3亿美元；但是如果不修，估计会有180人的死亡。这其实挺像保险公司的估计，但保险公司比较人道的是，它是在事故发生之后的估计。这个最让人争议的地方，就是它明明知道有人会死——是已知风险——并且是180人的死亡。按照当时的法律，每人赔20万美元赔偿金额，不到5000万美元，只是它算的那个总成本的一半不到，所以赔钱比修车更便宜。福特公司并没有向大众召回这一款车型，所以就相当离谱。后面确实有车着火了，人也确实死了，这份内部文件在诉讼中被曝光，福特公司成为美国历史上第一家以过失杀人罪被起诉的公司。",
+   "s_en": "For example, there's a very classic case — the Ford Pinto case. In 1970, Ford launched a small car called the Pinto, and during crash testing the engineers had already noticed a serious flaw — there was a problem with the fuel tank's location, and if rear-ended it easily caught fire. But Ford internally analyzed the costs: fixing the design would cost as much as $130 million, but not fixing it was estimated to lead to about 180 deaths. This is a bit like an insurance company's estimate, except insurers are more humane in that they estimate after an accident happens. The most controversial part is that it clearly knew people would die — a known risk — and 180 deaths at that. Under the law at the time, $200,000 in compensation per person came to under $50 million, less than half of its calculated total cost, so paying out was cheaper than fixing the cars. Ford did not recall this model to the public, which is pretty outrageous. Later cars really did catch fire, people really did die, this internal document was exposed in litigation, and Ford became the first company in US history to be prosecuted for manslaughter.",
+   "spk": "A"
+  },
+  {
+   "t": 1418,
+   "s": "我想感慨一下，资本无情，就是完全很冷血地在算这个经济账，真的资本无情。The RealReal它其实没有那么大的风险，福特公司这个是用人命在开玩笑。",
+   "s_en": "I just want to vent — capital is heartless, coldly doing the economic math. Truly heartless. The RealReal's risk isn't that big; Ford was gambling with human lives.",
+   "spk": "B"
+  },
+  {
+   "t": 1432,
+   "s": "对。所以做商业的话，你的伦理的界限到底在哪里？消费者的损失是否可以被一个数学模型估价？这个其实是要打问号的事情。",
+   "s_en": "Right. So when you're doing business, where exactly is your ethical line? Can a consumer's loss be priced by a mathematical model? That's really something worth questioning.",
+   "spk": "A"
+  },
+  {
+   "t": 1442,
+   "s": "刚才讲完了The RealReal鉴定的争议，真假难辨，我们现在就讲第二个争议：为什么The RealReal不赚钱？确实很反直觉。它的GMV在上市以来一直是往上走的，平台是在稳定增长的状态，它的GMV从2019年的7.1亿涨到了2025年的21.3亿，翻了约三倍，活跃用户在增长，平均客单价也在增长——之前大概是400美元一单，现在已经慢慢涨到600美元。从一个成长型的电商角度，The RealReal的增长其实很健康。那它为什么不赚钱呢？",
+   "s_en": "Having finished The RealReal's authentication controversy — real vs. fake hard to tell — let's now get into the second controversy: why doesn't The RealReal make money? It really is counterintuitive. Its GMV has been climbing ever since the IPO; the platform is steadily growing. Its GMV grew from $710 million in 2019 to $2.13 billion in 2025, roughly tripling; active users are growing, and the average order value is growing too — it used to be about $400 per order, and now it's slowly risen to $600. From a growth-stage e-commerce perspective, The RealReal's growth is actually quite healthy. So why doesn't it make money?",
+   "spk": "A"
+  },
+  {
+   "t": 1479,
+   "s": "是因为它的成本太高了。把它和普通电商做对比的话，普通电商是我卖得越多我一定越赚钱；对于The RealReal来讲，它承诺了一套完整的鉴定流程，它每一个货品都做处理、拍照、鉴定、写评价，这一套的成本会随着它货品的增加而线性增长。就它GMV在增长的过程中，它每一件商品处理的成本其实没有特别大的变化。根据它的财报，我们大概可以估算这么一个数据：它现在的客单价是600美元，你可能可以买一个中奢的包包，这个包包抽成——抽37%左右——那The RealReal首先可以拿到手200多美元，但是你要再算上退货率等等因素，它最终拿到手可能是170美元；这170美元要扣处理的成本，也就是鉴定、摄影、入库等等，约78美元，那它就只剩90美元了；90美元还要扣除它营收的成本、管理的成本，所剩无几。最糟糕的是2021年，它的净利润达到负50%，相当于卖100块钱的东西，自己倒亏50。",
+   "s_en": "It's because its costs are too high. Comparing it to ordinary e-commerce — ordinary e-commerce means the more I sell, the more I definitely make; for The RealReal, it promised a complete authentication process, handling, photographing, authenticating, and reviewing every single item, and that whole cost grows linearly as its goods increase. So as its GMV grows, the cost of processing each item doesn't change much. Based on its financials, we can roughly estimate this: its average order value is now $600 — you might buy a mid-luxury bag; on this bag it takes a commission of around 37%, so The RealReal first gets over $200, but once you factor in return rates and such, it might net $170; from this $170 you subtract processing costs — authentication, photography, intake and so on — about $78, leaving only $90; and from that $90 you still have to subtract revenue costs and admin costs, leaving almost nothing. The worst was 2021, when its net margin hit negative 50% — meaning for every $100 of goods it sold, it lost $50 itself.",
+   "spk": "A"
+  },
+  {
+   "t": 1547,
+   "s": "所以其实它这样卖更高客单价的商品，对它来说会更有利吗？",
+   "s_en": "So does selling higher-order-value items actually work better for it?",
+   "spk": "B"
+  },
+  {
+   "t": 1553,
+   "s": "其实是的。",
+   "s_en": "It does, actually.",
+   "spk": "A"
+  },
+  {
+   "t": 1553,
+   "s": "它就是发现自己不赚钱了嘛。我确实觉得The RealReal算是二奢里面收得比较杂的。",
+   "s_en": "It realized it wasn't making money. I do think The RealReal takes in a pretty mixed bag compared to other secondhand-luxury players.",
+   "spk": "B"
+  },
+  {
+   "t": 1559,
+   "s": "其实是比较杂。",
+   "s_en": "It is pretty mixed.",
+   "spk": "A"
+  },
+  {
+   "t": 1561,
+   "s": "它应该是最杂的一个了。因为它也发现自己不赚钱了，现在也想慢慢赚更多钱。它做的其中一个方式呢，就是减少品类的扩张。因为从2016年起，它就进入了家居、艺术品、童装领域。",
+   "s_en": "It's probably the most mixed of them all. Because it realized it wasn't making money and now wants to gradually make more. One of the ways it's doing that is reducing category expansion — because starting in 2016 it got into home goods, art, and kids' clothing.",
+   "spk": "B"
+  },
+  {
+   "t": 1574,
+   "s": "童装有点离谱，这为什么？",
+   "s_en": "Kids' clothing is kind of absurd — why that?",
+   "spk": "A"
+  },
+  {
+   "t": 1577,
+   "s": "他们CEO自己说，当时的想法是——反正我都来你家收东西了，为什么不把能拿的都拿走。很显然这笔账他们没有好好算：像童装，一个是价值太低了，它几乎赚不到钱；第二个像家居、艺术品，大件运输是非常贵的。他们现在已经意识到了这个问题，在慢慢减少它的品类。",
+   "s_en": "Their CEO said the thinking at the time was — I'm already at your house collecting stuff, so why not take everything I can. Clearly they didn't do the math well: kids' clothing, for one, is too low-value, it barely makes any money; and second, home goods and art are very expensive to ship as large items. They've now realized this problem and are slowly reducing those categories.",
+   "spk": "B"
+  },
+  {
+   "t": 1595,
+   "s": "除了刚才说的减少品类，它还做了一些其他事情来解决不赚钱的问题。其中一个是刚才说到的引入AI，把一些高价值商品的处理时间从30分钟压缩到了5到6分钟；第二个呢是主动推高客单价，就像你说的，它的客单价越高、每一单赚得越多，所以它主动降低了100美元以下商品上卖家的分成，相当于用一些经济的手段去劝退低价的商品。还有一些其他的方案，一个是砍掉不那么赚钱的buyout，更加鼓励大家去consignment、而不是buyout。",
+   "s_en": "Besides reducing categories as we just said, it's done some other things to tackle the not-making-money problem. One is the AI we mentioned, which cut processing time for some high-value items from 30 minutes to 5-6 minutes; the second is actively pushing up the average order value — like you said, the higher the order value, the more it makes per order, so it actively lowered the seller's cut on items under $100, basically using economic means to discourage low-priced items. There are some other measures too — one is cutting the less profitable buyout and encouraging people to consign rather than buy out.",
+   "spk": "A"
+  },
+  {
+   "t": 1628,
+   "s": "这我也可以理解，就是consignment对它自己的现金流应该会比较好，因为buyout就相当于这个包如果砸在它手上，它也提前把那个钱支付出去了。",
+   "s_en": "I can understand that too — consignment is better for its own cash flow, because with buyout, if the bag gets stuck in its hands, it's already paid out that money upfront.",
+   "spk": "B"
+  },
+  {
+   "t": 1635,
+   "s": "对。",
+   "s_en": "Right.",
+   "spk": "A"
+  },
+  {
+   "t": 1635,
+   "s": "但是我看那种小红书上面，比如那种二手情景喜剧，那种二手老板会现场收包，那种其实应该就是buyout，它会现场给一笔钱。",
+   "s_en": "But I see on Xiaohongshu those kinds of secondhand sitcoms, where a secondhand-shop owner buys a bag on the spot — that's basically buyout, they hand you the money right there.",
+   "spk": "B"
+  },
+  {
+   "t": 1647,
+   "s": "对对对。",
+   "s_en": "Right, right.",
+   "spk": "A"
+  },
+  {
+   "t": 1648,
+   "s": "但它的风险就在于，如果市场对于奢侈品的需求急剧下降，或者说估值比你收包的时候下降很多的话，它就会有很多货砸在手里，而且它现金流很不好。一开始如果它是一个高价值的包，你就花十万、几十万出去了，然后你不知道什么时候能卖回来。",
+   "s_en": "But the risk is that if market demand for luxury drops sharply, or the valuation drops a lot from when they bought the bag, they'll have a lot of goods stuck in hand, and their cash flow is really bad. If at the start it's a high-value bag, you've spent a hundred thousand or several hundred thousand, and then you don't know when you'll sell it back.",
+   "spk": "B"
+  },
+  {
+   "t": 1664,
+   "s": "对，没错，有这个风险。",
+   "s_en": "Right, exactly, there's that risk.",
+   "spk": "A"
+  },
+  {
+   "t": 1666,
+   "s": "感觉二手好难做。",
+   "s_en": "Secondhand feels so hard to do.",
+   "spk": "A"
+  },
+  {
+   "t": 1667,
+   "s": "对啊，二手很难做。",
+   "s_en": "Yeah, secondhand is really hard.",
+   "spk": "B"
+  },
+  {
+   "t": 1669,
+   "s": "The RealReal也不容易。追根溯源，为什么The RealReal会有一些奇怪的设定？都是因为它们的创始人比较执着。很多改革是创始人离开之后，接任的CEO才开始慢慢往那个方向走的，这也可能是近期它的股价在慢慢回升的一个原因。其实早期的执着是创始人本身的一些执念，个人偏好无可厚非，但是如果要让一个企业成为长期的企业、甚至是一个上市公司、要对股民有交代的话，那你就需要更多地去权衡风险和收入的关系了。",
+   "s_en": "The RealReal doesn't have it easy either. Tracing it back, why does The RealReal have some odd setups? It's all because their founder was fairly stubborn. A lot of the reforms only started heading in that direction after the founder left and the succeeding CEO took over, which may also be a reason its stock has slowly recovered recently. The early stubbornness came from the founder's own fixations — personal preferences are understandable, but if you want a company to be a long-term business, even a public company that has to answer to shareholders, then you need to weigh risk against revenue a lot more.",
+   "spk": "A"
+  },
+  {
+   "t": 1701,
+   "s": "讲完赚不赚钱的争议，接下来的争议就是The RealReal真的很高端吗？它定位高端，比如说它在Soho开店啊，门店的装潢接近奢侈品的店面，对外宣称“我们卖的都是铂金包和劳力士”。但是你去看数据的话，就发现它的品类构成和这个叙事之间是有一些落差的——它卖了很多东西、很多很杂，并且单价没有那么高，甚至接近中奢、甚至是大众的一些品牌。",
+   "s_en": "Having covered the money controversy, the next controversy is: is The RealReal really high-end? It positions itself as high-end — opening a store in Soho, with store decor close to a luxury boutique, publicly claiming 'we sell Birkins and Rolexes.' But if you look at the data, you find there's a gap between its category makeup and this narrative — it sells lots of stuff, lots of mixed stuff, and the unit prices aren't that high, even approaching mid-luxury or even mass-market brands.",
+   "spk": "A"
+  },
+  {
+   "t": 1729,
+   "s": "我作为一个买家也有这种感觉。尤其你刚刚说它还卖中奢，这和二手确实没有半毛钱关系。",
+   "s_en": "As a buyer I feel this too. Especially what you just said about it also selling mid-luxury — that really has nothing to do with secondhand luxury.",
+   "spk": "B"
+  },
+  {
+   "t": 1736,
+   "s": "是的。我去扒了一下它包包呀、衣服呀各种的价格，其实在价格分布上，它的包包价位主力区间是300到900美元左右，这个价格算是中奢到轻奢的一个价格带。但是看一下它定位更加高端的一个竞争对手Fashionphile，他们专门做二手包，Fashionphile上77%的包包都是在1000美元以上的，但是The RealReal 1000美元以上的包包只有不到30%。这两个平台都自称是二手奢侈品，但是定位的光谱其实完全不在一个区间。既然它的价格不高，那为什么它要坚持这一套高端叙事呢？其实就是因为它需要这样的叙事来支撑它的定价，就像我们刚才说的Kanebo案一样，如果你的门店和拍照风格都是大众超市或者eBay风，那你的包就只能卖这个超市的价格。",
+   "s_en": "Right. I went and dug into the prices of its bags, clothes and all sorts of things, and actually, in terms of price distribution, the main range for its bags is around $300 to $900, which counts as a mid-luxury to entry-luxury price band. But look at a competitor positioned more high-end, Fashionphile — they specialize in secondhand bags, and 77% of the bags on Fashionphile are over $1,000, while fewer than 30% of The RealReal's bags are over $1,000. Both platforms call themselves secondhand luxury, but their positioning spectrums really aren't in the same range. Since its prices aren't high, why does it insist on this whole high-end narrative? It's exactly because it needs that narrative to support its pricing — just like the Kanebo case we talked about: if your stores and photo style are all mass-market-supermarket or eBay-style, then your bag can only sell at that supermarket price.",
+   "spk": "A"
+  },
+  {
+   "t": 1785,
+   "s": "The RealReal一开始想做的事情看上去很简单，但其实极其复杂。它想让闲置的奢侈品找到新的主人，它要平衡给消费者承诺的100%保真的鉴定以及它规模化之间的矛盾；它要平衡用户体验以及盈利之间的压力；同时它还要平衡它想讲的高端故事和实际品类的落差。",
+   "s_en": "What The RealReal set out to do looked simple but is actually extremely complex. It wants idle luxury goods to find new owners; it has to balance the contradiction between the 100%-authentic authentication it promises consumers and its scale; it has to balance the pressure between user experience and profitability; and at the same time it has to balance the gap between the high-end story it wants to tell and its actual categories.",
+   "spk": "A"
+  },
+  {
+   "t": 1810,
+   "s": "另外从环保的角度，我们是非常支持这件事情的，因为我觉得这也是为什么我会愿意去买二手很大一个原因之一。我觉得这是一个很好的事情，有一些质量很好的东西就应该更多地被利用，让它的生命延长、这个价值被延续。就有一个国家——加纳，它是大量二手衣服的垃圾处理厂。这个商业模式是怎样的呢？就是一些来自欧美国家的二手衣服、旧衣服会打包成一个大麻袋，然后大货船成吨成吨地把它们运往加纳。而加纳拥有全世界最大的二手衣服处理市场，他们会将这些旧衣服清理、修补、改造之后再转卖。但是因为大量的衣服涌入加纳，导致有40%的衣服直接成为了垃圾，他们现在遍地都是没人要的旧衣服，对当地而言已经造成了一个巨大的环保问题。",
+   "s_en": "Also, from an environmental angle, we really support this, because I think that's a big part of why I'm willing to buy secondhand. I think it's a great thing — good-quality items should be used more, extending their life and continuing their value. There's a country — Ghana — that's a massive dumping ground for secondhand clothes. How does the business model work? Secondhand and old clothes from Europe and America get packed into big sacks, and cargo ships haul them to Ghana by the ton. Ghana has the world's largest secondhand-clothing processing market, where they clean, repair, and remake these old clothes before reselling them. But because so many clothes pour into Ghana, 40% of them become garbage outright — the place is now covered in unwanted old clothes, which has already caused a huge environmental problem locally.",
+   "spk": "B"
+  },
+  {
+   "t": 1861,
+   "s": "所以回到The RealReal，无论如何，它还是为可持续经济提供了一个非常值得参考的样本。一门好的生意，不仅要考虑自己怎么赚钱，也要考虑给这个社会带来了什么。Anyways，这就是一门生意播客，感谢大家。",
+   "s_en": "So back to The RealReal — in any case, it still offers a sample well worth referencing for a sustainable economy. A good business should consider not only how it makes money for itself, but also what it brings to society. Anyways, this has been A Kind of Business — thanks everyone.",
+   "spk": "A"
+  }
+ ]
+}

@@ -1,0 +1,1918 @@
+{
+ "slug": "ep-05",
+ "number": 5,
+ "guid": "4ee7594f-9065-41fa-baa7-52a9709abbb0",
+ "generated": "2026-12-08",
+ "model": "large-v3",
+ "speakers_method": "inferred",
+ "segments": [
+  {
+   "t": 0.96,
+   "s": "大家好，欢迎收听一门生意播客，我是Georgia，一门生意播客呢，想和大家来聊一下海外的品牌和商业，带着好奇心去讨论，诶，这是一门怎样的生意。",
+   "s_en": "Hi everyone, welcome to the Yì Mén Shēngyì ('A Kind of Business') podcast. I'm Georgia. On this show we like to talk about overseas brands and businesses, approaching them with curiosity — huh, what kind of business is this?",
+   "spk": "A"
+  },
+  {
+   "t": 13.6,
+   "s": "这期播客就和我的朋友家睿来聊一下，Target到底是谁在买，你的Target的印象是什么？",
+   "s_en": "This episode I'm talking with my friend Jiarui about: who exactly shops at Target? What's your impression of Target?",
+   "spk": "A"
+  },
+  {
+   "t": 23.24,
+   "s": "我觉得Target就是一个在湾区蛮多店，每次吃完饭，有一点好逛的超市，但只有一点好逛，对啊就一点，因为每次逛都没有买什么东西。",
+   "s_en": "I think Target is one of those stores — there are quite a few in the Bay Area — that's kind of fun to browse after a meal, but only kind of fun. Yeah, just a little, because every time I browse I don't actually buy anything.",
+   "spk": "B"
+  },
+  {
+   "t": 34.26,
+   "s": "我在刚来美国的时候。",
+   "s_en": "When I first came to the US,",
+   "spk": "B"
+  },
+  {
+   "t": 36.36,
+   "s": "在留学嘛，在Target买了很多小家具，当时我觉得Target是一个比较高端，然后有比较舒适的这个购物体验。",
+   "s_en": "while studying abroad, I bought a lot of small furniture at Target. Back then I felt Target was fairly upscale, with a pretty comfortable shopping experience.",
+   "spk": "A"
+  },
+  {
+   "t": 43.38,
+   "s": "就像你说有一点好逛嘛，就逃到一些很有趣的小东西，所以我对Target印象是很不错的，然后近几年我发现。",
+   "s_en": "Like you said, it's a bit fun to browse — you stumble onto interesting little things — so my impression of Target was really good. But in recent years I've noticed",
+   "spk": "A"
+  },
+  {
+   "t": 49.82,
+   "s": "我越来越没有主动地去过Target了，如果我要买菜，买食物品的话，可能会去Costco啊，Whole Foods啊。",
+   "s_en": "I go to Target on my own less and less. If I need groceries or food, I'll probably go to Costco or Whole Foods,",
+   "spk": "A"
+  },
+  {
+   "t": 56.42,
+   "s": "Trader Joe's啊这些，如果要去买家具，买小商品，要么在Amazon上买，或者去IKEA，或者线下的一些。",
+   "s_en": "Trader Joe's, places like that. If I need furniture or small goods, I either buy on Amazon, or go to IKEA, or some offline",
+   "spk": "A"
+  },
+  {
+   "t": 62.76,
+   "s": "local的小店，我发现越来越，没有一个理由，让我去逛Target，所以就产生了一个疑问，Target到底是。",
+   "s_en": "local shops. I've found there's less and less reason for me to go browse Target, which raised a question: who exactly",
+   "spk": "A"
+  },
+  {
+   "t": 69.9,
+   "s": "谁在买，谁在逛，它的定位是怎么样的，在现在，就零售超市的战争里面，Target在美国，是属于一个怎样的位置。",
+   "s_en": "shops at Target, who browses it, what's its positioning now? In today's retail-supermarket wars, where does Target stand in the US?",
+   "spk": "A"
+  },
+  {
+   "t": 78.16,
+   "s": "我觉得很好的问题，因为我每次逛Target的时候，有同样的感慨，说你店好大呀，对它好大，一定觉得它一直。",
+   "s_en": "Great question, because every time I browse Target I have the same feeling — wow, your store is huge. Yeah, it's huge, so you'd assume it's",
+   "spk": "B"
+  },
+  {
+   "t": 84.74,
+   "s": "该很牛逼的店吧，是的，然后顾客也没有那么多，对，其实办了一下来就发现。",
+   "s_en": "a really impressive store, right? But then there aren't that many customers. Yeah, and once you dig in a bit you realize...",
+   "spk": "B"
+  },
+  {
+   "t": 90.84,
+   "s": "在2021年的时候，Target达到了自己股价的巅峰，大概是250多块美金，随后呢就一路下跌，直到2025年腰斩了60%。",
+   "s_en": "In 2021 Target hit its peak stock price, around $250, and then it fell all the way down — by 2025 it had been cut by 60%.",
+   "spk": "A"
+  },
+  {
+   "t": 102.04,
+   "s": "就是它的股价跌到了，只有90美金左右，作为一个零售超市，它比较重要的一个指标呢，是它的净利润，也就是说它所有的总收入。",
+   "s_en": "Its stock dropped to only about $90. For a retail supermarket, one important metric is net profit — that is, after taking total revenue",
+   "spk": "A"
+  },
+  {
+   "t": 112.1,
+   "s": "然后扣去做了成本之后，最终的那个盈利金额，到底有多少，然后根据他的财报显示，2021年最高峰的时候，大概是70亿美金。",
+   "s_en": "and subtracting all the costs, how much profit is actually left. According to its financials, at the 2021 peak it was about $7 billion.",
+   "spk": "A"
+  },
+  {
+   "t": 122.56,
+   "s": "然后2022年，应该是他重创的一年，只有不到30亿美金，一直恢复到2025年，现在大概是40亿美金，就是去年财年的状况。",
+   "s_en": "Then 2022 was probably its hardest-hit year, with less than $3 billion; it recovered to about $4 billion by 2025 — that's last fiscal year's situation.",
+   "spk": "A"
+  },
+  {
+   "t": 134.16,
+   "s": "也就是说他跌掉了，接近一半，所以我就很好奇，这么大这么fancy，这么漂亮的一个超市，为什么在最近的五年里面。",
+   "s_en": "So it dropped by nearly half. I got really curious: such a big, fancy, beautiful supermarket — why, over the past five years,",
+   "spk": "A"
+  },
+  {
+   "t": 141.88,
+   "s": "越来越不挣钱了，连连衰败，到底是大环境的不好，还是说Target自己有一些，战略上或产品定位上的失误。",
+   "s_en": "has it made less and less money, declining year after year? Is it the bad macro environment, or did Target itself make some strategic or product-positioning mistakes?",
+   "spk": "A"
+  },
+  {
+   "t": 149.9,
+   "s": "由此呢我们就稍微对比了一下，像沃尔玛这样的超市，发现沃尔玛一路高歌猛进，股价在过去的五年翻了两三番，沃尔玛的股价大概涨了两三倍。",
+   "s_en": "So we compared it a bit with a supermarket like Walmart, and found Walmart marching ahead — its stock has risen two or three fold over the past five years.",
+   "spk": "A"
+  },
+  {
+   "t": 160.88,
+   "s": "并且沃尔玛成为了全世界，第一个挤进万亿美元市值，俱乐部的传统零售商，第一个成为万亿美元的公司，大家应该都记得是英伟达。",
+   "s_en": "And Walmart became the first traditional retailer to squeeze into the trillion-dollar market-cap club. The first company to hit a trillion dollars, as everyone probably remembers, was Nvidia.",
+   "spk": "A"
+  },
+  {
+   "t": 171.34,
+   "s": "所以在竞争对手一路高歌，无限扩张的情况下，为什么Target节节衰败，这就是我们这一期，播客想探讨的问题。",
+   "s_en": "So while its competitor surges ahead and expands endlessly, why is Target declining step by step? That's the question we want to explore this episode.",
+   "spk": "A"
+  },
+  {
+   "t": 180.88,
+   "s": "在讲Target之前，我觉得可以和大家分享一下，Target的创业的故事，Target在1962年诞生。",
+   "s_en": "Before we get into Target, I think we can share Target's founding story. Target was born in 1962.",
+   "spk": "A"
+  },
+  {
+   "t": 192.5,
+   "s": "其实非常神奇的是，沃尔玛当时也是同一年，正式开始营业，1962年我们可以称为，折扣零售店的元年，算一下到现在已经有七八十年的历史了。",
+   "s_en": "What's amazing is that Walmart also officially opened for business that same year. We can call 1962 the first year of the discount retail store. Counting to today, that's seventy or eighty years of history.",
+   "spk": "A"
+  },
+  {
+   "t": 203.12,
+   "s": "其实是非常老牌的一个超市企业，Target本身它的出身其实挺有意思的，它是在明尼苏达的Minneapolis。",
+   "s_en": "It's actually a very old-school supermarket company. Target's origins are pretty interesting — it started in Minneapolis, Minnesota,",
+   "spk": "A"
+  },
+  {
+   "t": 211.52,
+   "s": "一家老牌的百货公司，之前有个员工叫John，然后他当时就设想说，我能不能开一种折扣店，价格像折扣店一样便宜。",
+   "s_en": "at an old department store. There was an employee named John, and he imagined: could I open a kind of discount store, with prices as cheap as a discount store,",
+   "spk": "A"
+  },
+  {
+   "t": 222.02,
+   "s": "但是购物体验，商品品质和时尚感都像一家百货公司，所以Target当初诞生的时候定位就是，高端零售折扣店。",
+   "s_en": "but with a shopping experience, product quality, and sense of fashion all like a department store? So when Target was born, its positioning was: an upscale retail discount store.",
+   "spk": "A"
+  },
+  {
+   "t": 231.46,
+   "s": "当时第一家开在明苏达，那一年开了四家，其实第一年并没有很赚钱，那后来这个折扣店这个品牌，越做越大，然后直至吞并了。",
+   "s_en": "The first store opened in Minnesota; four opened that year. The first year it didn't actually make much money, but later this discount-store brand grew bigger and bigger, until it eventually swallowed",
+   "spk": "A"
+  },
+  {
+   "t": 242.3,
+   "s": "他们的母公司那家百货，所以其实它是，当初就是一家百货公司，做出来的折扣店，当时的百货公司，在大众的认知里面。",
+   "s_en": "its parent department-store company. So it was really a discount store created by a department store. Back then, in the public's mind, department stores",
+   "spk": "A"
+  },
+  {
+   "t": 252.14,
+   "s": "其实还是做相对高端的生意的，而Target一开始，它的定位就是折扣店，也就是说它主打的，就是一个便宜。",
+   "s_en": "still did relatively upscale business, whereas Target's positioning from the start was a discount store — meaning what it led with was cheapness.",
+   "spk": "A"
+  },
+  {
+   "t": 260.04,
+   "s": "低价实惠，但是随着和沃尔玛的竞争越来越激烈，他发现在价格战方面打不过沃尔玛，那他就要有差异化，差异化。",
+   "s_en": "Low prices and good value. But as competition with Walmart grew fiercer, it found it couldn't beat Walmart on price wars, so it needed differentiation. Differentiation —",
+   "spk": "A"
+  },
+  {
+   "t": 270.38,
+   "s": "差在什么地方呢，就是差在他更有设计感，让便宜也变得更加体面，Target有一任的CEO说过，只看价格的人往往都去沃尔玛。",
+   "s_en": "differentiated how? By being more design-driven, making cheap also feel more respectable. One Target CEO once said: people who only look at price always go to Walmart.",
+   "spk": "A"
+  },
+  {
+   "t": 281.6,
+   "s": "所以对Target来讲，他这种就很良好的一个体验，然后现代化的一些装饰，包括和顶级的设计师联名合作，一直是他风格的一部分。",
+   "s_en": "So for Target, that nice experience, those modern décor touches, including collaborations with top designers, have always been part of its style.",
+   "spk": "A"
+  },
+  {
+   "t": 292.36,
+   "s": "所以大家为什么，road trip的时候，喜欢Target的购物，而不是Walmart，还是有原因的。",
+   "s_en": "So there's a reason people like shopping at Target rather than Walmart on a road trip.",
+   "spk": "B"
+  },
+  {
+   "t": 298.42,
+   "s": "对，我觉得他很像星巴克，就是把这种高端或者标准化，可以铺到到处都是，所以在你到了一个不熟悉地方的时候。",
+   "s_en": "Yeah, I think it's a lot like Starbucks — it takes this upscale, standardized thing and spreads it everywhere. So when you arrive somewhere unfamiliar,",
+   "spk": "B"
+  },
+  {
+   "t": 306.56,
+   "s": "你知道你去Target，还可以有比较好的购物体验，没错，对，如果你去一种本地的小超市的话，他可能有时候没有那么多的品类。",
+   "s_en": "you know that going to Target still gets you a fairly good shopping experience. Exactly. If you go to a local small supermarket, sometimes it doesn't have as many categories,",
+   "spk": "B"
+  },
+  {
+   "t": 315.02,
+   "s": "然后购物体验会比较差，所以总结一下。",
+   "s_en": "and the shopping experience is worse. So to sum up,",
+   "spk": "B"
+  },
+  {
+   "t": 317.82,
+   "s": "Target它整体的定位是，便宜，但是体验好，大家管这个叫做，cheap chic，就是便宜的时髦，Target自己有一个。",
+   "s_en": "Target's overall positioning is: cheap, but a good experience. People call this 'cheap chic' — affordable trendiness. Target has a",
+   "spk": "A"
+  },
+  {
+   "t": 326.24,
+   "s": "非常著名的slogan，叫做expect more pay less，就是我给你超乎预期的体验，但是你真正的价格呢，又非常的实惠。",
+   "s_en": "very famous slogan: 'Expect More, Pay Less' — I'll give you an experience beyond expectations, but the actual price is very affordable.",
+   "spk": "A"
+  },
+  {
+   "t": 333.64,
+   "s": "但我好奇。",
+   "s_en": "But I'm curious.",
+   "spk": "A"
+  },
+  {
+   "t": 334.58,
+   "s": "你说沃尔玛是不是，目标也是一样的，我觉得沃尔玛，它只有实惠这一点，就是我这东西便宜，但是质量也就那样。",
+   "s_en": "You'd ask whether Walmart's goal is the same. I think Walmart only has the 'affordable' part — my stuff is cheap, but the quality is just so-so.",
+   "spk": "B"
+  },
+  {
+   "t": 342.04,
+   "s": "对，它不仅质量也就那样，它的体验也很一般，就有人提出一个。",
+   "s_en": "Yeah, not only is the quality so-so, the experience is pretty mediocre too. Someone proposed a",
+   "spk": "B"
+  },
+  {
+   "t": 346.46,
+   "s": "超市或者这种零售商的，不可能三角，质量价格体验，Good point。",
+   "s_en": "retailer's impossible triangle: quality, price, experience. Good point.",
+   "spk": "A"
+  },
+  {
+   "t": 351.76,
+   "s": "像沃尔玛，它可能就是非常的低价，但是它的质量和体验，就是一般般，对，就我想到沃尔玛，会觉得它灯光有点昏暗。",
+   "s_en": "Like Walmart — it can be super low-price, but its quality and experience are mediocre. Yeah, when I think of Walmart I feel the lighting is kind of dim,",
+   "spk": "B"
+  },
+  {
+   "t": 359.66,
+   "s": "然后它的货价有点混乱，没错，然后它买一些东西，不知道是什么品牌的，它虽然很低价，但是觉得质量一般般，添加剂可能有点多。",
+   "s_en": "the shelves are a bit chaotic. Right, and you buy something and don't even know what brand it is. It's very low-price, but the quality feels so-so, maybe with a few too many additives.",
+   "spk": "B"
+  },
+  {
+   "t": 367.38,
+   "s": "对，我在沃尔玛买一个面包，保质期居然有一个月，让我有点，有点担心，对，但是如果你想到，质量和体验都很好的话。",
+   "s_en": "Yeah, I bought a loaf of bread at Walmart and the shelf life was actually a whole month, which made me a little worried. But if you want both good quality and a good experience,",
+   "spk": "B"
+  },
+  {
+   "t": 377.6,
+   "s": "你可能会想到Whole Foods，是的Whole Foods，比如它有机的一些食品，然后你比如说牛奶进货。",
+   "s_en": "you'd probably think of Whole Foods. Right, Whole Foods — its organic foods, and for example its milk sourcing",
+   "spk": "B"
+  },
+  {
+   "t": 383.64,
+   "s": "跟其他超市标准会不一样，所以Target它的，它其实非常雄心勃勃，它想做一个不可能的三角，它价格要低。",
+   "s_en": "follows different standards than other supermarkets. So Target is actually very ambitious — it wants to pull off an impossible triangle: its prices have to be low,",
+   "spk": "B"
+  },
+  {
+   "t": 392.2,
+   "s": "但是体验要足够好，质量同时还不错，听着其实非常吸引人，是，但听起来蛮辛苦的，对，这也为它后面的很多struggle。",
+   "s_en": "but the experience has to be good enough, and the quality decent at the same time. It sounds really appealing. Yeah, but it also sounds pretty exhausting. Right, and this set up a lot of its later struggles.",
+   "spk": "B"
+  },
+  {
+   "t": 401.9,
+   "s": "埋下了伏笔，所以总结一下。",
+   "s_en": "It planted the seeds. So to sum up,",
+   "spk": "B"
+  },
+  {
+   "t": 403.88,
+   "s": "Target的关键是，是便宜加上体验好，Target如何让你产生，这个东西很便宜的感觉呢，它有一个trick。",
+   "s_en": "the key to Target is: cheap plus a good experience. How does Target make you feel something is cheap? It has a trick.",
+   "spk": "A"
+  },
+  {
+   "t": 414.96,
+   "s": "就是比如说在进店的时候，离收银台非常近的地方，它通常有一个寻宝专区，卖那种一到五美元的低价的东西，是的。",
+   "s_en": "For example, right when you enter the store, very close to the checkout, it usually has a treasure-hunt zone selling cheap one-to-five-dollar items. Yeah.",
+   "spk": "A"
+  },
+  {
+   "t": 424.62,
+   "s": "你有摆放过吗？",
+   "s_en": "Have you ever picked from there?",
+   "spk": "A"
+  },
+  {
+   "t": 425.6,
+   "s": "我见过那边的他们的小鸟，就是Target摆件小鸟，大概就是一个手掌这么高，然后舞刀，很便宜，然后每个季节还会出新款。",
+   "s_en": "I've seen their little birds over there — the Target bird figurines, about palm-height, and so cheap, and they release new styles each season.",
+   "spk": "B"
+  },
+  {
+   "t": 438.46,
+   "s": "限量款，它就是想让你一进门的时候，就让你觉得赚到了，就是寻到宝了，买到了非常便宜的东西，而且它都很好看。",
+   "s_en": "Limited editions. It wants to make you feel, the moment you walk in, that you scored — that you found treasure, bought something super cheap, and it all looks nice.",
+   "spk": "B"
+  },
+  {
+   "t": 448.04,
+   "s": "它其实有一定的设计感的，你不会觉得买到超级廉价，然后质量很差的东西，是的，除此之外呢？",
+   "s_en": "It actually has a certain design sense; you won't feel you bought something super cheap and poor-quality. Right. Besides that?",
+   "spk": "B"
+  },
+  {
+   "t": 454.14,
+   "s": "Target它的纸巾 牛奶 尿布，这些它的价格，其实对标沃尔玛，因为这些商品，它通常会让大家，就非常的有价格意识。",
+   "s_en": "Target's paper towels, milk, and diapers — their prices are actually benchmarked against Walmart, because for these goods people are usually very price-conscious.",
+   "spk": "A"
+  },
+  {
+   "t": 463.86,
+   "s": "如果他牛奶突然卖的特别贵，每天买牛奶的人，大家是心里有数的，所以他在做这种基础商品，或者是必需品的时候。",
+   "s_en": "If its milk suddenly got really expensive, people who buy milk every day would notice. So when it comes to these basic goods or necessities,",
+   "spk": "A"
+  },
+  {
+   "t": 471.42,
+   "s": "他的价格要打的跟沃尔玛差不多，他真正赚你钱的地方呢，是那种不经意逛一下，然后价格有一点点偏高，但又不至于付不起。",
+   "s_en": "its prices have to be about the same as Walmart's. Where it really makes money off you is those items you browse casually — priced a touch high, but not so high you can't afford them,",
+   "spk": "A"
+  },
+  {
+   "t": 482.1,
+   "s": "人家有点精致的小商品，那就是他赚钱，或者说他毛利率比较高的地方，有些品类的例子，比如说抱枕啊香薰啊衣服啊。",
+   "s_en": "somewhat refined little goods. That's where it makes money, or where its margins are higher. Some category examples: throw pillows, scented candles, clothing...",
+   "spk": "A"
+  },
+  {
+   "t": 490.34,
+   "s": "这些是他在不经意中赚钱的，他就是通过你一进门，就找到就那个非常便宜的那个角落，让你进入一个寻宝的状态。",
+   "s_en": "Those are where it makes money without you noticing. By getting you, the moment you walk in, to find that super-cheap corner, it puts you into a treasure-hunting state.",
+   "spk": "A"
+  },
+  {
+   "t": 497.86,
+   "s": "然后你可能进去只是为了买牛奶，但是你出来的时候就拎着很多便宜的小东西，因为他给还有一个小心思，我们说到牛奶是他可能没有那么赚钱的东西。",
+   "s_en": "Then you may have gone in just to buy milk, but you come out carrying lots of cheap little things. Because it has another little scheme — we said milk may not be where it makes much money,",
+   "spk": "A"
+  },
+  {
+   "t": 507.36,
+   "s": "但可能比较刚需嘛，他通常都会放在最里面的角落，哦真的每次去都是这样。",
+   "s_en": "but it's a necessity, so they usually put it in the farthest back corner. Oh, it really is like that every time.",
+   "spk": "A"
+  },
+  {
+   "t": 513.08,
+   "s": "对现在是在最里面，对如果你要去买一个牛奶的话，你就要穿过他巨大的寻宝池，跟宜家一样讨厌，所以就很有可能就会被收割一下。",
+   "s_en": "Yeah, now it's all the way in the back. If you want to buy milk, you have to pass through its giant treasure-hunt pool — annoying, just like IKEA — so you'll very likely get fleeced a bit.",
+   "spk": "B"
+  },
+  {
+   "t": 522.46,
+   "s": "买一下他那些服装呀，或者说decoration啊，各种小东西，我觉得像Target里面卖的衣服，其实还是定位挺独特的。",
+   "s_en": "Buy some of their clothing, or decorations, all kinds of little things. I think the clothes Target sells are actually positioned pretty uniquely.",
+   "spk": "B"
+  },
+  {
+   "t": 532.74,
+   "s": "因为如果你也看到说，他的衣服的设计感和质量，应该就是比Ross那些稍微好一些，设计感好蛮多，质量一般。",
+   "s_en": "Because if you look, the design and quality of its clothes are a bit better than Ross and the like — much better design, with average quality.",
+   "spk": "B"
+  },
+  {
+   "t": 543.18,
+   "s": "但是其实你想在市面上，买到类似的产品还有点困难，因为如果你去那种品牌的服装店的话，他们整体定位都要高一档。",
+   "s_en": "But it's actually a bit hard to buy similar products on the market, because if you go to those branded clothing stores, they're all positioned a tier higher,",
+   "spk": "B"
+  },
+  {
+   "t": 551.26,
+   "s": "然后更便宜的大卖场的质量，又会低一些，所以确实是一个，它的定位就是在这种中产，是蛮有设计感的品类里，是的。",
+   "s_en": "while cheaper big-box stores have lower quality. So it really is a middle-class positioning, in a category with a lot of design sense. Yeah.",
+   "spk": "B"
+  },
+  {
+   "t": 559.76,
+   "s": "这就是我想讲的第二点，它不仅便宜，它让你觉得它很时髦，并且质量不错，我记得你可以买到，Levis的牛仔裤。",
+   "s_en": "That's my second point: it's not only cheap, it makes you feel it's trendy and decent quality. I remember you can buy Levi's jeans there.",
+   "spk": "A"
+  },
+  {
+   "t": 567.48,
+   "s": "它应该也算是比较，就是中端，或者说质量不错的一个定位，在Target，你就能找到价格，比较划算的一些款式。",
+   "s_en": "Those probably count as mid-range, or a decent-quality positioning. At Target you can find some fairly good-value styles,",
+   "spk": "A"
+  },
+  {
+   "t": 576.14,
+   "s": "然后也深受Target的用户喜欢，所以在Target，是可以寻到宝的，并且你觉得很时髦，另外一个让你产生时髦。",
+   "s_en": "which Target's users love. So at Target you can find treasure, and you feel it's trendy. Another thing that makes you feel trendy",
+   "spk": "A"
+  },
+  {
+   "t": 584.78,
+   "s": "或者说高端的感觉是，它会和一些高端的设计师合作，对，然后这些设计师，比如说有个品牌叫做Missoni。",
+   "s_en": "or upscale is that it collaborates with some high-end designers. Right, and these designers — for example there's a brand called Missoni.",
+   "spk": "A"
+  },
+  {
+   "t": 592.16,
+   "s": "你平时要买一种这样，Missoni的设计，可能需要600块美金，但是Target的联名款，平均只要40块美金。",
+   "s_en": "Normally buying a Missoni design might cost $600, but Target's collaboration pieces average only about $40.",
+   "spk": "A"
+  },
+  {
+   "t": 599.6,
+   "s": "哇 好便宜啊，所以当有这种就是联名的时候，通常就会受到大家的追捧，其实它有点像优衣库这个模式，就算我卖的是平价。",
+   "s_en": "Wow, so cheap. So when there's one of these collaborations, it usually gets snapped up. It's a bit like the Uniqlo model — even though I sell at affordable prices,",
+   "spk": "A"
+  },
+  {
+   "t": 608.98,
+   "s": "但是因为我和这样的，高端的品牌合作，把更加affordable的产品，带给了大众，那大众非常愿意为它付费。",
+   "s_en": "because I partner with high-end brands, I bring more affordable products to the masses, and the masses are very willing to pay for it.",
+   "spk": "A"
+  },
+  {
+   "t": 616.22,
+   "s": "Target给我一种就是。",
+   "s_en": "Target gives me a feeling of...",
+   "spk": "A"
+  },
+  {
+   "t": 617.74,
+   "s": "当初做留学生的时候，还是有一种蛮安心的感觉的，对，就是说句实话还是蛮便宜的，然后又不像沃尔玛离你那么远。",
+   "s_en": "Back when I was a student, it did give a kind of reassuring feeling. Yeah, honestly it's pretty cheap, and it's not as far away as Walmart.",
+   "spk": "B"
+  },
+  {
+   "t": 625.06,
+   "s": "其实这是另外一个Target的，差异化或者定位吧，沃尔玛经常会选只选在那种，偏远的小镇，这些地方留学生可能不经常去。",
+   "s_en": "Actually that's another of Target's differentiators, or positioning. Walmart often picks only remote small towns — places international students may not go to often.",
+   "spk": "A"
+  },
+  {
+   "t": 636.42,
+   "s": "但Target可能更多是在郊区，或者他就是选在学校附近，因为他东西很便宜，包括早年来的时候，经常买他一个子品牌的东西。",
+   "s_en": "But Target is more often in the suburbs, or it picks spots near schools, because its stuff is cheap. In my early days I often bought from one of its sub-brands,",
+   "spk": "A"
+  },
+  {
+   "t": 645.58,
+   "s": "叫Room Essentials，就是便宜的家具，Essentials这个名字，就显示他应该不贵，对。",
+   "s_en": "called Room Essentials — cheap furniture. The name 'Essentials' signals it shouldn't be expensive. Right.",
+   "spk": "A"
+  },
+  {
+   "t": 651.94,
+   "s": "所以你就可以买到，很多便宜的装扮家里的东西，就非常适合留学生，然后他有一个小小的心思，就是希望你在，上学的时候购买。",
+   "s_en": "So you could buy lots of cheap things to decorate your home — perfect for international students. And it has a little scheme: it hopes you buy while you're in school,",
+   "spk": "A"
+  },
+  {
+   "t": 660.68,
+   "s": "然后毕业之后，也接着成为我们的客户，是的。",
+   "s_en": "and then after you graduate you keep being its customer. Yeah.",
+   "spk": "A"
+  },
+  {
+   "t": 663.46,
+   "s": "在Berkeley Downtown，就有一家，开在大学旁边的Target，然后经常会有流浪汉在里面。",
+   "s_en": "In downtown Berkeley there's a Target right next to the university, and there are often homeless people inside",
+   "spk": "B"
+  },
+  {
+   "t": 669.74,
+   "s": "大闹四方，你看他的体验不就又下账了，是那我觉得蛮难的，就是你在Downtown那个地方，像我们Berkeley。",
+   "s_en": "causing a ruckus. See, that drags the experience down again. Yeah, I think it's pretty tough — in a downtown area like our Berkeley,",
+   "spk": "B"
+  },
+  {
+   "t": 676.6,
+   "s": "有很多流浪汉的地方，开商场就是会遇到这种困难，我们刚才提到Target的体验。",
+   "s_en": "with lots of homeless people, opening a store runs into this kind of difficulty. We just mentioned Target's experience —",
+   "spk": "B"
+  },
+  {
+   "t": 686.38,
+   "s": "其实都是线下购物的体验，另外一层呢，其实就是他的线上体验，我之所以很难愿意去Target，我觉得就是他。",
+   "s_en": "that's all the in-store shopping experience. Another layer is its online experience. The reason I'm reluctant to go to Target... actually I think it's that",
+   "spk": "A"
+  },
+  {
+   "t": 694.2,
+   "s": "他其实线上下单提货挺方便的，我觉得其实在美国，线上购物是一个很painful的事情，尤其是说你想线上购物。",
+   "s_en": "its online-order pickup is pretty convenient. I think in the US online shopping is a painful thing, especially if you want to shop online",
+   "spk": "A"
+  },
+  {
+   "t": 702.96,
+   "s": "然后线下在传统商场取货的话，我觉得做的比较好的是Target，因为Target这里，你线上下单，然后你就可以开车过去提货。",
+   "s_en": "and pick up offline at a traditional store. I think Target does this pretty well, because here you order online and then you can drive over to pick it up.",
+   "spk": "A"
+  },
+  {
+   "t": 710.78,
+   "s": "这样过程还是蛮快的，Target的这个模式叫做Drive Up，就是有点像我们买快餐的时候Drive Through。",
+   "s_en": "The process is pretty fast. Target calls this model 'Drive Up' — a bit like Drive-Through when we get fast food.",
+   "spk": "A"
+  },
+  {
+   "t": 718.22,
+   "s": "有数据显示Target的订单，大约有一半以上都是来自于Drive Up的，其实Drive Up还是挺受欢迎的。",
+   "s_en": "Data shows that over half of Target's orders come from Drive Up — so Drive Up is actually quite popular.",
+   "spk": "A"
+  },
+  {
+   "t": 725.16,
+   "s": "但是在这么准的一个电商零售，或者说超市的竞争环境下面，Target当然不是唯一一家，做这个到店取货，或者说送货上门服务的零售了。",
+   "s_en": "But in such a competitive e-commerce retail or supermarket environment, Target is of course not the only one doing store pickup or home delivery.",
+   "spk": "A"
+  },
+  {
+   "t": 735.58,
+   "s": "我们家是沃尔玛买菜送上门。",
+   "s_en": "My household gets groceries delivered from Walmart.",
+   "spk": "A"
+  },
+  {
+   "t": 738.68,
+   "s": "哦very nice，越过取货这一步了，但是你在线上买菜你体验如何，因为线上买菜的核心的条件就是，你不知道买的东西是否新鲜。",
+   "s_en": "Oh, very nice, skipping the pickup step. But how's your experience buying groceries online? Because the core concern with online groceries is you don't know whether what you bought is fresh.",
+   "spk": "B"
+  },
+  {
+   "t": 746.14,
+   "s": "对对对，所以我就是买标基础的，就是稳定的一些什么牛奶啊，青菜之类的，你会担心牛奶的保质期吗，不会吧，因为我在Costco就有这个问题，Costco份量太大。",
+   "s_en": "Right, right, so I buy the standard basics — stable stuff like milk, greens, and so on. Do you worry about the milk's shelf life? No — because I have that problem at Costco; Costco portions are too big.",
+   "spk": "B"
+  },
+  {
+   "t": 757.54,
+   "s": "你要不挑保质期比较好的商品的话，你拿回家就坏，Costco的这个线上下单系统做，我自己不是很满意，我对另一方面，它跟Instacart合作。",
+   "s_en": "If you don't pick items with a good shelf life, it spoils by the time you get home. I'm not very satisfied with Costco's online ordering system. On another note, it partners with Instacart,",
+   "spk": "B"
+  },
+  {
+   "t": 770.18,
+   "s": "首先是有加价，你在线上买的东西比线下的要贵，其次是像说生鲜类的产品，它没有办法保证说你的新鲜度，当然这也是业内一直存在的难点。",
+   "s_en": "first, there's a markup — what you buy online is pricier than in store; second, for fresh produce it can't guarantee freshness. Of course that's a pain point that has always existed in the industry.",
+   "spk": "B"
+  },
+  {
+   "t": 779.72,
+   "s": "所以其实理想的情况下是如果能有人帮它从库房里拿到我车上，这是最美妙的安排，但我想Costco并没有。",
+   "s_en": "So ideally, if someone could bring it from the warehouse to my car, that'd be the most wonderful arrangement — but I don't think Costco has",
+   "spk": "B"
+  },
+  {
+   "t": 787.42,
+   "s": "这个这方面的意愿，因为它现在其实，门店流量都挺多的，它其实收入也蛮好的，应该没有空再去，承接这部分的订单。",
+   "s_en": "the willingness for this, because right now its store traffic is plenty high and its revenue is pretty good, so it probably has no spare capacity to take on these orders.",
+   "spk": "B"
+  },
+  {
+   "t": 796.28,
+   "s": "其实很有意思的是。",
+   "s_en": "What's interesting is...",
+   "spk": "B"
+  },
+  {
+   "t": 797.58,
+   "s": "我几乎没有在沃尔玛，逛过它的线下店，我只是把它当成一个，可以买一些基础菜的东西，我觉得沃尔玛，是不是不太好逛。",
+   "s_en": "I've almost never browsed Walmart's physical stores. I just treat it as a place to buy some basic groceries. I feel Walmart isn't very fun to browse.",
+   "spk": "A"
+  },
+  {
+   "t": 805.38,
+   "s": "体验确实是不太好，对它其实做电商，就是为什么它股价，涨了又涨了，就是跟电商有点关系，大家觉得它跨过了。",
+   "s_en": "The experience really isn't great. Right, but it does e-commerce — that's part of why its stock has risen and risen, it's somewhat related to e-commerce — people feel it has gotten past",
+   "spk": "A"
+  },
+  {
+   "t": 813.18,
+   "s": "这个线下体验不好的这一部分，那对于一些山上的用户，你可以直接下单吗，其实你买蔬菜买鸡蛋，你也不是那么介意。",
+   "s_en": "the part where the offline experience is bad. So for some of those suburban users, you can just order directly, right? When you buy vegetables and eggs, you don't mind that much",
+   "spk": "A"
+  },
+  {
+   "t": 820.28,
+   "s": "他的体验怎么样，他只要是中等的食量就可以了，是的。",
+   "s_en": "what the experience is like — as long as it's medium quality it's fine. Yeah.",
+   "spk": "A"
+  },
+  {
+   "t": 823.92,
+   "s": "对如果我买一些，就是特殊的食材，或者我就想吃牛排，我肯定还是会去Whole Foods，然后然后沃尔玛。",
+   "s_en": "Right, if I'm buying some special ingredients, or I just want to eat steak, I'll definitely still go to Whole Foods. And then Walmart,",
+   "spk": "B"
+  },
+  {
+   "t": 829.48,
+   "s": "在这个delivery这边的体验，做得还挺好的，那可以，因为我们有那个Amex的信用卡，他就不收你的。",
+   "s_en": "on the delivery side, actually does a pretty good job. That works, because we have that Amex credit card, so it doesn't charge you the",
+   "spk": "B"
+  },
+  {
+   "t": 835.68,
+   "s": "我觉得我认识的，每一个有会员的人，都是这么来的，都是信用卡赠送，要送个会员，对我觉得他可能，拿捏了他的用户吧。",
+   "s_en": "— I think everyone I know who has the membership got it this way: given free with a credit card. I think it's really got its users figured out.",
+   "spk": "B"
+  },
+  {
+   "t": 842.24,
+   "s": "就是如果他没有免费送货上门的话，我也不会选择沃尔玛，其实这个非常有意思。",
+   "s_en": "Like, if it didn't offer free home delivery, I wouldn't choose Walmart either. This is actually very interesting.",
+   "spk": "B"
+  },
+  {
+   "t": 846.64,
+   "s": "就是American Express，像白金卡传统意义上的用户，是中产，Upper Middle Class。",
+   "s_en": "That's American Express — like the Platinum card, whose traditional users are middle class, upper middle class.",
+   "spk": "A"
+  },
+  {
+   "t": 852.96,
+   "s": "700刀的年费，所以对很多人来说，他家原本可能不会想到，要去沃尔玛买东西，我觉得这也是沃尔玛财报里。",
+   "s_en": "A $700 annual fee. So for a lot of people, their household might not originally have thought to shop at Walmart. I think this is in Walmart's financials too,",
+   "spk": "A"
+  },
+  {
+   "t": 859.02,
+   "s": "他们其实单独点出来说，我们现在有越来越多客户，来自于年收入10万美元以上的家庭，他其实就是，他的目标客户。",
+   "s_en": "where they specifically point out that we now have more and more customers from households earning over $100,000 a year — that's actually its target customer.",
+   "spk": "A"
+  },
+  {
+   "t": 867.28,
+   "s": "之所以沃尔玛的股价在上涨，也是因为大家对于它可以穿越周期，或者说无论是高收入家庭，还是低收入家庭，它都可以有它的方式。",
+   "s_en": "The reason Walmart's stock is rising is also that people are confident it can ride through cycles — whether high-income or low-income households, it has ways",
+   "spk": "A"
+  },
+  {
+   "t": 878.12,
+   "s": "稳住市场的一种能力的肯定，所以它越来越有可能，做成一个真正的全民化的零售商，我觉得另一方面也是。",
+   "s_en": "to hold onto the market. So it's increasingly likely to become a truly universal retailer. I think another aspect is...",
+   "spk": "A"
+  },
+  {
+   "t": 885.0,
+   "s": "做平台还是蛮好占钱的，如果你打开一看，应该看亚马逊的财报，把它零售关系拉出来的话，其他零售的人就没有Target。",
+   "s_en": "Running a platform is actually pretty lucrative. If you pull up Amazon's financials and separate out the retail part, other retailers can't touch it.",
+   "spk": "B"
+  },
+  {
+   "t": 891.82,
+   "s": "而且经常赔钱还亏损，但这个需要区分一下，因为它自己最大的业务不是卖货，他只是赚手续费。",
+   "s_en": "And it often loses money and runs deficits — but we need to distinguish here, because its own biggest business isn't selling goods; it just earns commission fees.",
+   "spk": "B"
+  },
+  {
+   "t": 900.56,
+   "s": "如果你只看他平台上，流转的商品价格的话，他肯定还是比沃尔玛要高的，你说亚马逊去吧，亚马逊要比沃尔玛要高。",
+   "s_en": "If you only look at the value of goods flowing through its platform, it's definitely higher than Walmart. You mean Amazon — Amazon is higher than Walmart.",
+   "spk": "B"
+  },
+  {
+   "t": 908.2,
+   "s": "那也肯定米塔尔也要高，但是如果你看他的就是收入，就是零售的收入而言，他应该还比沃尔玛稍微低一点，就亚马逊的大头还是AWS。",
+   "s_en": "Then its [GMV] would certainly be higher too. But if you look at its revenue — retail revenue specifically — it's probably a bit lower than Walmart; Amazon's big chunk is still AWS.",
+   "spk": "B"
+  },
+  {
+   "t": 917.12,
+   "s": "就最赚钱的部分，就其实这两个业务，有点不太一样，因为他算做抽成，做平台和沃尔玛这种，真正自己卖货，就主营业务。",
+   "s_en": "That's the most profitable part. These two businesses are a bit different, because it counts as taking commissions — running a platform — versus Walmart actually selling its own goods, which is its core business.",
+   "spk": "B"
+  },
+  {
+   "t": 924.8,
+   "s": "还是自己卖货不太一样，对我做中国卖家，在拼命地卷，然后呢，亚马逊只要坐享其成，收广告费，但是沃尔玛也很有可能。",
+   "s_en": "Selling your own goods is different. Right, Chinese sellers are competing like crazy, while Amazon just sits back and collects, taking ad fees. But Walmart is also very likely",
+   "spk": "B"
+  },
+  {
+   "t": 936.06,
+   "s": "要加入这个业务了，比如说他最近的广告收入，也翻了几番，是的 我能感受到，其实中国卖家，面对这些平台，除了做一件代发。",
+   "s_en": "to get into this business — for instance its ad revenue recently also multiplied several-fold. Yeah, I can feel it. Actually Chinese sellers, facing these platforms — besides dropshipping",
+   "spk": "B"
+  },
+  {
+   "t": 945.24,
+   "s": "交广告费之外，他们也会想额外的很多办法，所以他们想到的一个办法，就是叫免费测评，也即我把这个东西发给你。",
+   "s_en": "and paying ad fees — also think of many extra tricks. One trick they came up with is called free reviews: I send you the item,",
+   "spk": "B"
+  },
+  {
+   "t": 953.48,
+   "s": "然后呢你给我写个好评，把这个东西，比如80%的价钱，然后PayPal打款，到你账上，比如说我加入了，这样一个评测群。",
+   "s_en": "and then you write me a good review, and the item's cost — say 80% of the price — gets paid to your account via PayPal. For example, I joined one of these reviewer groups.",
+   "spk": "B"
+  },
+  {
+   "t": 961.36,
+   "s": "后来我渐渐发现，他们这些上线的购物平台，从亚马逊慢慢转移到。",
+   "s_en": "Later I gradually noticed these sellers' shopping platforms slowly shifting from Amazon to...",
+   "spk": "B"
+  },
+  {
+   "t": 966.08,
+   "s": "沃尔玛，沃尔玛，以及说是TikTok上，所以我觉得蛮有意思，你看到这些店家，在亚马逊真的转了，所以他们真的在。",
+   "s_en": "Walmart, Walmart — and also onto TikTok. So I find it interesting: you see these sellers really pivoting away from Amazon, really",
+   "spk": "A"
+  },
+  {
+   "t": 973.62,
+   "s": "向沃尔玛或新的平台，去做转移，寻找更多利润率，这也体现出来像你说的，就是沃尔玛真的，在线上这部分的扩张。",
+   "s_en": "migrating toward Walmart or new platforms, seeking more profit margin. This also reflects, like you said, that Walmart's online expansion",
+   "spk": "A"
+  },
+  {
+   "t": 981.78,
+   "s": "还是挺引人注目的，沃尔玛给了市场，很大的想象空间，但是我要说一句，我们Target也有线上购物，也有第三方卖家。",
+   "s_en": "is pretty eye-catching. Walmart has given the market a lot of room to imagine. But let me add: we, Target, also have online shopping and third-party sellers.",
+   "spk": "A"
+  },
+  {
+   "t": 990.84,
+   "s": "那它为什么没有这么多好的想象空间，我觉得首先平台生意不是谁都能做的，它只能大玩家能做，Target还没有上牌桌呢，这里可以补充一下。",
+   "s_en": "So why doesn't it have so much good room to imagine? First, the platform business isn't something anyone can do — only big players can. Target hasn't even gotten to the table yet. I can add here:",
+   "spk": "A"
+  },
+  {
+   "t": 1000.78,
+   "s": "我们Target其实现在年收入，大概是沃尔玛的十分之一左右，对Target的体量跟沃尔玛根本就不是一个量级的。",
+   "s_en": "Target's annual revenue is now roughly one-tenth of Walmart's. Target's scale and Walmart's just aren't in the same league.",
+   "spk": "A"
+  },
+  {
+   "t": 1006.8,
+   "s": "像一开始讲的，Target它自己定位就是有差异化的便宜，它天然的就只能Target一部分小众的人群，或者说大部分人群中的小众需求。",
+   "s_en": "As we said at the start, Target positioned itself as differentiated cheapness, so it can naturally only target a niche group, or the niche needs within the broader population.",
+   "spk": "A"
+  },
+  {
+   "t": 1016.72,
+   "s": "它不是你每天都去的地方，这也是它薄弱的地方，这对平台来说，可以说是致命，如果你只能做一个，细分领域的平台。",
+   "s_en": "It's not somewhere you go every day, and that's its weakness. For a platform, you could say that's fatal: if you can only be a niche-category platform,",
+   "spk": "A"
+  },
+  {
+   "t": 1024.22,
+   "s": "那你就是没有办法，面对通用平台的竞争，因为你的这个获客成本，你的用户召回，都会比这种，大领域的平台难很多。",
+   "s_en": "you have no way to compete with general-purpose platforms, because your customer-acquisition cost and your user re-engagement are both much harder than for a broad-category platform.",
+   "spk": "A"
+  },
+  {
+   "t": 1035.0,
+   "s": "对Target就是四面楚歌，它在一个很unique的位置上，有它的价值，但是谁都是它的竞争对手，你说。",
+   "s_en": "So Target is besieged on all sides. It's in a very unique position with its own value, but everyone is its competitor. You said...",
+   "spk": "A"
+  },
+  {
+   "t": 1041.34,
+   "s": "宜家也是它的竞争对手，Temu也是它的竞争，拼多多都要跟它竞争了，然后卖菜也跟他竞争，所有东西都跟他竞争。",
+   "s_en": "IKEA is its competitor too, Temu is its competitor, even Pinduoduo wants to compete with it, grocery sellers compete with it — everything competes with it.",
+   "spk": "B"
+  },
+  {
+   "t": 1049.28,
+   "s": "那Target就是，他其实在一个，很薄弱的生态位上，然后又加上自己的问题，我觉得都不是一个，薄弱的生态位。",
+   "s_en": "So Target is really in a very weak ecological niche, plus its own problems. Actually I don't think it's a weak niche.",
+   "spk": "B"
+  },
+  {
+   "t": 1055.42,
+   "s": "我觉得是一个，很独特的定位，毕竟他追求这种，低成本的中产消费体，购物体验，还是很有利，只不过我觉得，目前当下大环境里。",
+   "s_en": "I think it's a very unique positioning. After all, it pursues this low-cost, middle-class shopping experience, which is still quite favorable. It's just that in the current macro environment,",
+   "spk": "B"
+  },
+  {
+   "t": 1065.46,
+   "s": "他的压力全是很大的，对 是的。",
+   "s_en": "the pressure on it is enormous. Yeah, exactly.",
+   "spk": "B"
+  },
+  {
+   "t": 1067.46,
+   "s": "所以回到我们的这个，播客的标题，Target到底是谁在买呢，相比起Walmart，Target的用户。",
+   "s_en": "So back to our podcast title, who exactly shops at Target? Compared with Walmart, Target's users",
+   "spk": "A"
+  },
+  {
+   "t": 1074.46,
+   "s": "更可能是受过高等教育的用户，它的族裔分布也相对的均匀，并且更可能是城市家庭，或者说郊区的家庭，而沃尔玛呢，可能更加深入美国的内部。",
+   "s_en": "are more likely to be college-educated, with a relatively even ethnic distribution, and more likely to be urban or suburban households. Walmart, meanwhile, reaches deeper into America's interior —",
+   "spk": "A"
+  },
+  {
+   "t": 1087.28,
+   "s": "就偏远的小镇农村，都能找到沃尔玛，讲完Target定位，我们下一个部分，就可以讲一下Target的危机。",
+   "s_en": "you can find a Walmart in remote small towns and rural areas. Having covered Target's positioning, in the next part we can talk about Target's crisis.",
+   "spk": "A"
+  },
+  {
+   "t": 1098.56,
+   "s": "是什么让Target的股价一跌再跌，营业额一降再降，并且要被一些后起之秀超越，可以从两个角度讨论一下。",
+   "s_en": "What made Target's stock keep falling, its revenue keep dropping, and let some up-and-comers overtake it? We can discuss it from two angles —",
+   "spk": "A"
+  },
+  {
+   "t": 1106.98,
+   "s": "Target下的原因吧，一些是直接的原因，就有什么直接的原因，造成了Target可能在短期内，它卖得不是很好。",
+   "s_en": "the reasons for Target's decline. Some are direct reasons — what direct reasons caused Target to maybe not sell well in the short term,",
+   "spk": "A"
+  },
+  {
+   "t": 1114.36,
+   "s": "或者说在跌，然后第二个更深层的原因，直接原因的话，其中有一个可能是关税的打击，首先Target它卖的食品。",
+   "s_en": "or to be falling. Then a second, deeper reason. As for direct reasons, one may be the hit from tariffs. First, the food Target sells",
+   "spk": "A"
+  },
+  {
+   "t": 1122.92,
+   "s": "这种更可能来自于本地，其实只占了它不到四分之一的份额，更多其他的小商品，它真正的采购，可能是来自于国外。",
+   "s_en": "is more likely to come from local sources — that's actually less than a quarter of its mix; the many other small goods, its real procurement, probably come from abroad.",
+   "spk": "A"
+  },
+  {
+   "t": 1133.08,
+   "s": "关税的打压，对Target其实是蛮大的，在2025年4月底的时候，2025年也是Target，股价跌到谷底的一年。",
+   "s_en": "The tariff crackdown was actually pretty big for Target. In late April 2025 — 2025 was also the year Target's stock hit rock bottom —",
+   "spk": "A"
+  },
+  {
+   "t": 1141.0,
+   "s": "2025年4月，美国对大多数国家的关税，是10%，对中国是145%，那是在最高的时候吧，对在最高的时候。",
+   "s_en": "in April 2025, US tariffs on most countries were 10%, and on China 145% — that was at the peak, right? Yeah, at the peak.",
+   "spk": "A"
+  },
+  {
+   "t": 1148.86,
+   "s": "不得不承认，通常川普政府的这个关税，是非常难track，因为它变化太快，是的，不过确实是，我觉得这些零售商。",
+   "s_en": "I have to admit, the Trump administration's tariffs are usually very hard to track, because they change too fast. Right. But indeed, I think these retailers",
+   "spk": "A"
+  },
+  {
+   "t": 1156.56,
+   "s": "受到蛮大的，Target它大概有一半的商品，是从海外采购的，当时从中国进口的比例，是60%，你说100分之关税145。",
+   "s_en": "took a pretty big hit. About half of Target's goods are sourced overseas, and at the time the share imported from China was 60%. With a 145% tariff on top,",
+   "spk": "A"
+  },
+  {
+   "t": 1165.06,
+   "s": "那对于他来讲，是地震式的一个影响，我们中国留子，还要多支持一下Target，因为他都是从中国买的，我们的广东福建。",
+   "s_en": "for it that's an earthquake-level impact. We Chinese students abroad should support Target a bit more, because it all comes from China — our Guangdong, Fujian,",
+   "spk": "A"
+  },
+  {
+   "t": 1172.48,
+   "s": "广东的商场，广东的工厂们，都需要他们的支持，就是因为Target这样进货结构，它更多的依赖于国外进口。",
+   "s_en": "the malls of Guangdong, the factories of Guangdong, all need our support. Precisely because of this sourcing structure,",
+   "spk": "A"
+  },
+  {
+   "t": 1181.34,
+   "s": "它比沃尔玛更加怕关税，在2026年，也是今年年初的时候，最高法院裁定，这个IEEPA不授权总统征收关税。",
+   "s_en": "Target is more afraid of tariffs than Walmart. In 2026 — also early this year — the Supreme Court ruled that IEEPA does not authorize the president to impose these tariffs.",
+   "spk": "A"
+  },
+  {
+   "t": 1192.04,
+   "s": "最后这个关税是退款了的，Target在2025年Q2，确认了9.4亿美元的一个税前退款，然后给他今年的股价有一点点的虚高。",
+   "s_en": "In the end these tariffs were refunded. In Q2 2025 Target recognized a $940 million pre-tax refund, which gave this year's stock price a little bit of inflated bump,",
+   "spk": "A"
+  },
+  {
+   "t": 1203.94,
+   "s": "是因为这个关税最终被退回来了，但实际上对他的整体的冲击还是蛮大的，因为他自身的商业模式就有这样的脆弱。",
+   "s_en": "because the tariff was ultimately refunded. But actually the overall impact on it was still pretty big, because its own business model has this kind of fragility.",
+   "spk": "A"
+  },
+  {
+   "t": 1211.78,
+   "s": "除了关税的跳楼机一样的影响，对于Target而言，他还有就政治舆论的影响，他之前有一段时间上架了很多。",
+   "s_en": "Besides the roller-coaster impact of tariffs, Target also has the impact of political public opinion. For a while it stocked a lot of",
+   "spk": "A"
+  },
+  {
+   "t": 1221.12,
+   "s": "支持LGBT群体的一些商品，后面因为舆论的原因，又撤掉了这样的商品，问题就在哪里呢，问题在于，他既受到了保守派的抵制。",
+   "s_en": "products supporting the LGBT community, and later, because of public backlash, it pulled those products. The problem is: it got boycotted by conservatives,",
+   "spk": "A"
+  },
+  {
+   "t": 1232.62,
+   "s": "然后LGBT用户又觉得，你并没有真正的被支持，两头不讨好，所以做人啊，如果要想支持，就支持到底，千万不要支持。",
+   "s_en": "and LGBT users felt they weren't truly supported — pleasing no one on either side. So, lesson for life: if you want to support something, support it all the way; don't support it",
+   "spk": "A"
+  },
+  {
+   "t": 1242.36,
+   "s": "后来又撤回，对，非常大的损失，还有一些，比如说他们，在特朗普就职了几天之后，Target就宣布关闭自己公司的种族平等委员会。",
+   "s_en": "and then walk it back. Right, a huge loss. And some others — for instance, a few days after Trump's inauguration, Target announced it was shutting down its racial-equity committee,",
+   "spk": "A"
+  },
+  {
+   "t": 1254.2,
+   "s": "取消少数族裔招聘目标等等，比较有关怀性的政策，也让大家觉得Target是一个墙头草，就是为了讨好当前的政党。",
+   "s_en": "cancelling minority hiring targets and other more caring policies, which made people feel Target was a fence-sitter, just currying favor with the current party in power,",
+   "spk": "A"
+  },
+  {
+   "t": 1265.78,
+   "s": "不坚持更加包容的这种公司政策，在社交媒体上掀起了广泛的对Target的抵制，这个也让Target的口碑下降。",
+   "s_en": "not sticking to more inclusive company policies. It sparked a widespread boycott of Target on social media, which also dragged down Target's reputation.",
+   "spk": "A"
+  },
+  {
+   "t": 1275.72,
+   "s": "甚至Dayton家族，也就是Target背后的一个家族，有两位女儿写公开信，对于Target的这样的举动。",
+   "s_en": "Even the Dayton family — the family behind Target — had two daughters write an open letter about Target's moves,",
+   "spk": "A"
+  },
+  {
+   "t": 1284.08,
+   "s": "表示震惊和沮丧，认为Target在政治表达上退缩，公司破坏了一直坚持的原则，确实是越发荒诞的一些发展。",
+   "s_en": "expressing shock and dismay, arguing that Target had retreated on political expression and that the company had undermined the principles it had long upheld. These really are increasingly absurd developments.",
+   "spk": "A"
+  },
+  {
+   "t": 1293.74,
+   "s": "另外一个就是Target可能衰败的原因，我看到很多一些观察者，觉得Target它是比较封闭的一个内部文化。",
+   "s_en": "Another possible reason for Target's decline: I've seen many observers feel Target has a fairly closed internal culture.",
+   "spk": "A"
+  },
+  {
+   "t": 1301.38,
+   "s": "他进入加拿大的时候，是一个就是从上到下的一个决策，他并没有很好的去想，我们在加拿大哪里开第一家店，开第二家店。",
+   "s_en": "When it entered Canada, it was a top-down decision; it didn't think carefully about where we open our first store in Canada, where the second,",
+   "spk": "A"
+  },
+  {
+   "t": 1311.68,
+   "s": "我们播客的第一期，讲的是大统华，大统华是一个，在加拿大的华人超市，他非常小心翼翼的，进驻美国的时候，是开了一家门店。",
+   "s_en": "In the first episode of our podcast we talked about T&T, a Chinese supermarket in Canada. When it entered the US very cautiously, it opened one store",
+   "spk": "A"
+  },
+  {
+   "t": 1319.76,
+   "s": "然后再开第二家，但对于Target来讲，他进驻加拿大的时候，其实收购了一个，即将崩溃的连锁品牌，大举进军。",
+   "s_en": "and then opened a second. But for Target, when it entered Canada it actually acquired a near-collapse chain and charged in en masse,",
+   "spk": "A"
+  },
+  {
+   "t": 1327.58,
+   "s": "并没有做过很好的调研，你要怎么选址，怎么定价，而导致他的系统崩溃，他在加拿大卖的东西，比美国卖的还要贵。",
+   "s_en": "without doing good research on how to pick sites or set prices, which caused its systems to collapse. The things it sold in Canada were even pricier than in the US,",
+   "spk": "A"
+  },
+  {
+   "t": 1337.48,
+   "s": "所以败坏了加拿大人，对于Target的好感，所以也就是说，他整体做决策的时候，是相对封闭的，除此之外呢，Target的CEO有一个传统。",
+   "s_en": "so it ruined Canadians' goodwill toward Target. In other words, its overall decision-making was relatively closed. Besides that, Target's CEO has a tradition:",
+   "spk": "A"
+  },
+  {
+   "t": 1346.94,
+   "s": "大部分的CEO都是从，Target内部提拔的，有观察者认为，Target长期有一种，自我感觉良好的文化。",
+   "s_en": "most of its CEOs are promoted from within Target. Some observers feel Target has long had a self-satisfied culture.",
+   "spk": "A"
+  },
+  {
+   "t": 1354.84,
+   "s": "其实我们当然没有办法，知道在Target内部，到底是如何做决策的，只是我在做调研的时候，Target的封闭文化。",
+   "s_en": "Of course we have no way to know how decisions are actually made inside Target; it's just that, while I was doing research, Target's closed culture",
+   "spk": "A"
+  },
+  {
+   "t": 1364.32,
+   "s": "在不同的媒体和评论的文章里面，被提起，并不是空穴来风的一个估计，由于各种种种的理由，对于Target客户来讲。",
+   "s_en": "came up in various media and commentary articles — it's not a baseless guess. For various reasons, for Target's customers,",
+   "spk": "A"
+  },
+  {
+   "t": 1373.38,
+   "s": "就是门店体验越来越差，甚至有一些道歉的事件，越来越乱，在产品上也没有当初的，标榜的那种便宜的时髦，缺乏了它的时尚感和创新感。",
+   "s_en": "the in-store experience has gotten worse and worse, with even some apology incidents — messier and messier. On products, it also lacks the affordable trendiness it once touted; it's lost its sense of fashion and innovation,",
+   "spk": "A"
+  },
+  {
+   "t": 1385.74,
+   "s": "让大家在Target，越来越没有寻宝的感觉，体验也越来越差，偏离了Target，最开始创业的初衷，然后造成了客人的流失。",
+   "s_en": "leaving people with less and less of that treasure-hunt feeling at Target, a worse and worse experience, drifting away from Target's original founding intent, which led to customer loss.",
+   "spk": "A"
+  },
+  {
+   "t": 1398.34,
+   "s": "当然我觉得这背后还有更深层次的原因，好那你觉得还有什么更加深层次的原因呢？",
+   "s_en": "Of course I think there are deeper reasons behind this. Okay, so what deeper reasons do you think there are?",
+   "spk": "A"
+  },
+  {
+   "t": 1403.82,
+   "s": "我觉得是Target本身定位。",
+   "s_en": "I think it's Target's own positioning.",
+   "spk": "B"
+  },
+  {
+   "t": 1405.88,
+   "s": "Expect more， Pay less，本质上是一个服务中产的这样一个定位，但客观情况就是在美国现在做中产越来越难了。",
+   "s_en": "'Expect More, Pay Less' is essentially a positioning that serves the middle class. But the objective reality is that being middle class in America is harder and harder.",
+   "spk": "A"
+  },
+  {
+   "t": 1415.92,
+   "s": "尤其是疫情以来大家都知道这个叫K型分化，就是美国的富裕阶层的消费恢复的非常快，现在不断的增长，但是在美国的中产以及收入较低的阶层。",
+   "s_en": "Especially since the pandemic — everyone knows this is called K-shaped divergence: America's affluent class recovered their spending very fast and keep growing, but America's middle and lower-income classes",
+   "spk": "A"
+  },
+  {
+   "t": 1427.78,
+   "s": "其实一直是处在一个相对比较困难的状态，所以我觉得这背后直接就严重影响了，Target核心客群的消费能力。",
+   "s_en": "have actually been in a relatively difficult state all along. So I think this directly and severely hit the spending power of Target's core customer base.",
+   "spk": "A"
+  },
+  {
+   "t": 1437.42,
+   "s": "沃尔玛Costco TJX，他们就承接了这部分的这些消费力，Target它更好的购物体验，代价是什么呢，消费者为此付出了什么。",
+   "s_en": "Walmart, Costco, TJX took over this slice of spending power. And Target's better shopping experience — at what cost? What did consumers pay for it?",
+   "spk": "A"
+  },
+  {
+   "t": 1447.12,
+   "s": "为此付出就是平均的商品的客户价要高，高于沃尔玛高于Costco，那如果消费者在获得更好的购物体验，同时要多付钱。",
+   "s_en": "They paid with a higher average per-item price — higher than Walmart's, higher than Costco's. So if consumers get a better shopping experience but have to pay more,",
+   "spk": "A"
+  },
+  {
+   "t": 1458.78,
+   "s": "当美国经济处于K型分化的时候，通货膨胀，油价高涨，那消费者，其实中产消费者，会选择走一个消费降级的选择。",
+   "s_en": "when the US economy is in K-shaped divergence — inflation, high gas prices — consumers, especially middle-class consumers, will choose to trade down.",
+   "spk": "A"
+  },
+  {
+   "t": 1469.5,
+   "s": "那这时候降级的时候，往往是哪些零售商，能承接这种降级后的购买力呢，我觉得首先第一是沃尔玛，因为沃尔玛是全美国。",
+   "s_en": "And when they trade down, which retailers can absorb that downgraded buying power? I think first is Walmart, because Walmart is the",
+   "spk": "A"
+  },
+  {
+   "t": 1478.72,
+   "s": "其实整体最便宜的零售商了，你要想要省钱，首先咱去沃尔玛，沃尔玛省钱原理，通过高周转，不断的把成本压低来实现的。",
+   "s_en": "cheapest overall retailer in all of America. If you want to save money, you go to Walmart first. Walmart's cost-saving principle is achieved through high turnover, constantly driving costs down.",
+   "spk": "A"
+  },
+  {
+   "t": 1489.86,
+   "s": "Costco的强的地方，其实是非食品类目的商品，其实蛮强的，它价格比较低，另外同时也能看出来说，它有更好的推广政策等等。",
+   "s_en": "Where Costco is strong is actually non-food categories — those are quite strong, with relatively low prices. You can also see it has better promotional policies, and so on.",
+   "spk": "A"
+  },
+  {
+   "t": 1500.78,
+   "s": "Costco在自己的财报里也提到了，是这些非食品类目的增长，其实非常惊人的，所以我觉得在背后，是Target这些用户。",
+   "s_en": "Costco also mentioned in its own financials that the growth of these non-food categories is actually astonishing. So behind this, I think Target's users —",
+   "spk": "A"
+  },
+  {
+   "t": 1509.42,
+   "s": "当如果有一个非必需品的购买需求，比如说我想买一台电视，我想买一台烤箱，他就好好想想说，我愿不愿意在Target吃饭之后逛街。",
+   "s_en": "when there's a non-essential purchase need, like I want to buy a TV, or an oven — they think carefully: am I willing, after eating at Target, to browse",
+   "spk": "A"
+  },
+  {
+   "t": 1521.78,
+   "s": "在这里买，在Target买，为此多付出一百刀两百刀，还是说我省一省到Costco买一台，真的是把这些钱省在用在刀刃上。",
+   "s_en": "and buy it here, at Target, paying an extra one or two hundred dollars for it, or do I save a bit and get one at Costco — really spending that money where it counts.",
+   "spk": "A"
+  },
+  {
+   "t": 1531.9,
+   "s": "另一方面TJX，TJX其实在美国对于是HomeGoods，T.J. Maxx尾货折扣店，尾货折扣店的利润率已经是非常的高。",
+   "s_en": "On the other hand, TJX — in the US that's HomeGoods, T.J. Maxx overstock discount stores — the profit margins of overstock discount stores are already very high.",
+   "spk": "A"
+  },
+  {
+   "t": 1540.82,
+   "s": "其实它是比沃尔玛Costco，都利润率都要高，那对TJX来说，他们其实也是承担了，很大一部分的，这个消费降级的需求。",
+   "s_en": "Actually their margins are higher than Walmart's and Costco's. So TJX has also absorbed a large part of this trade-down demand.",
+   "spk": "A"
+  },
+  {
+   "t": 1549.84,
+   "s": "当大家想升价钱的时候，与其在Target，找到一个很漂亮，但是有点小贵的商品，不如我在TJX，找一个真的便宜的货。",
+   "s_en": "When people want to cut back, instead of finding a pretty but slightly pricey item at Target, I'd rather find something genuinely cheap at TJX.",
+   "spk": "A"
+  },
+  {
+   "t": 1558.48,
+   "s": "所以美国中产消费降级，真的是狠狠地，坑了Target一把，我觉得你刚才说的很好的是。",
+   "s_en": "So the American middle-class trade-down really gave Target a brutal hit. I think what you said earlier is a good point —",
+   "spk": "A"
+  },
+  {
+   "t": 1565.16,
+   "s": "我们要看非需品和必需品，就是两种，它会在购买心态上，带来什么变化吗，对，Target如果是必需品，比如说日常消费品。",
+   "s_en": "we should look at non-essentials and essentials as two types. Does it bring any shift in purchasing mindset? Yeah — for Target, if it's essentials, like daily consumables,",
+   "spk": "B"
+  },
+  {
+   "t": 1575.16,
+   "s": "还有一些生鲜买菜这个方面，它你说便宜，它说到底也不是最便宜的，它也没有沃尔玛便宜，那我要想省钱，我肯定就不去你那了。",
+   "s_en": "and some fresh groceries, you say it's cheap, but ultimately it's not the cheapest — it's not as cheap as Walmart. So if I want to save money, I definitely won't go to you.",
+   "spk": "B"
+  },
+  {
+   "t": 1585.2,
+   "s": "而且我去Costco一下，真的蛮好多呢，另外一个是那种非需品，可能我要买个小装饰，小玩意的时候，又不如那些。",
+   "s_en": "And I just swing by Costco, really plenty good. On the other hand, for non-essentials — maybe when I want to buy a little decoration or trinket — it's not as",
+   "spk": "B"
+  },
+  {
+   "t": 1592.24,
+   "s": "尾货折扣店便宜，就我淘宝，也淘不到那种，真的实惠的东西，在现在这个经济环境下，越来越丧失它的吸引力了。",
+   "s_en": "cheap as those overstock discount stores. Even scouring Taobao I can't find something that's genuinely good value. In today's economic environment, it's losing its appeal more and more.",
+   "spk": "B"
+  },
+  {
+   "t": 1601.66,
+   "s": "除此之外，我觉得也有Target，自己内部的问题，就它现在的，引以为傲的那种，好的体验，有设计感的小商品。",
+   "s_en": "Besides that, I think Target also has its own internal problems — the good experience and design-y small goods it's so proud of",
+   "spk": "B"
+  },
+  {
+   "t": 1609.72,
+   "s": "它是做得越来越差的，就很多大家在，社交媒体上也去抱怨，觉得没有什么，真的吸引我的点，你如果要做到，比如精美。",
+   "s_en": "are being done worse and worse. A lot of people complain on social media that there's nothing that really draws me in. If you could make it, say, exquisite —",
+   "spk": "B"
+  },
+  {
+   "t": 1617.86,
+   "s": "非常精美，真的很有设计感，让大家有，源源不断的理由，去回购去购买，它可能也是一个，创收的点，但是它这部分。",
+   "s_en": "very exquisite, really design-driven, giving people an endless stream of reasons to come back and buy — that could also be a revenue source. But that part,",
+   "spk": "B"
+  },
+  {
+   "t": 1625.6,
+   "s": "在这几年，我们也感觉越来越下滑，我跟一些朋友聊，大家觉得去Target，没有那么好的体验了，买不到那么好玩的东西了。",
+   "s_en": "over these years, we also feel is sliding more and more. I've chatted with some friends, and everyone feels going to Target isn't as good an experience anymore; you can't find such fun stuff anymore.",
+   "spk": "B"
+  },
+  {
+   "t": 1633.52,
+   "s": "那在这个时候Target还剩什么呢？",
+   "s_en": "So at that point, what does Target have left?",
+   "spk": "B"
+  },
+  {
+   "t": 1635.88,
+   "s": "因为它这是一个四面楚歌的公司，我们刚才谈到这么多零售商，都可以在某个意义上，跟它抢一杯羹。",
+   "s_en": "Because it's a company besieged on all sides. We just mentioned so many retailers, all of which can in some sense grab a share from it.",
+   "spk": "A"
+  },
+  {
+   "t": 1643.2,
+   "s": "我觉得是的，首先它是一边，面临的是成本的问题，现在的模式就是，门店即仓库，意味着这个门店更大，存更多的东西。",
+   "s_en": "I think so. First, on one side it faces a cost problem. Its current model is 'store as warehouse,' meaning the store is bigger and stores more stuff,",
+   "spk": "B"
+  },
+  {
+   "t": 1652.28,
+   "s": "但也对供应链，以及周转提出更高要求，所以这些成本都导致说，它的价格不可能像，沃尔玛或Costco那么便宜。",
+   "s_en": "but that places higher demands on the supply chain and turnover. So these costs all mean its prices can't possibly be as cheap as Walmart's or Costco's.",
+   "spk": "B"
+  },
+  {
+   "t": 1658.92,
+   "s": "那另一方面也是，它本身购物体验，我觉得在当下，其实是有一点过于老了，对吧，百货商场，这个概念性，在中国可以看到该关的关。",
+   "s_en": "On the other hand, its shopping experience itself — I think right now it's a bit too old, right? The department-store concept — in China you can see those that should close are closing.",
+   "spk": "B"
+  },
+  {
+   "t": 1668.06,
+   "s": "大家整体的特点，就是不会愿意为了，百货这一个东西齐全，购物钱不错，而多付钱，我觉得你这个讲的很好。",
+   "s_en": "The overall thing is people won't be willing to pay more just for the one thing of a department store having everything. I think that's a great point you made.",
+   "spk": "B"
+  },
+  {
+   "t": 1677.42,
+   "s": "就是Target，它其实什么都卖，我们刚才说，它的品类非常的均匀，你什么都卖，你某个意义上，你是什么都不卖。",
+   "s_en": "That is, Target sells everything. As we said, its categories are very even. When you sell everything, in some sense you sell nothing.",
+   "spk": "A"
+  },
+  {
+   "t": 1683.28,
+   "s": "就你没有一个品类，是做得最好的，那我真的想买，哪一个品类的东西，无论是最便宜的，还是设计感最好的，最精致的最高级的。",
+   "s_en": "There's no single category you do best. So if I really want to buy a particular category — whether the cheapest, or the most design-forward, the most refined, the most high-end —",
+   "spk": "A"
+  },
+  {
+   "t": 1691.84,
+   "s": "那我都不会想到Target，光是全这一个的概念，会被那些越做越细，越做越精的企业，去成为一个很大的威胁。",
+   "s_en": "I won't think of Target. Just the concept of 'having everything' will become a big threat from those companies doing it ever more finely and precisely.",
+   "spk": "A"
+  },
+  {
+   "t": 1700.58,
+   "s": "我觉得其实这部分。",
+   "s_en": "Actually I think this part...",
+   "spk": "A"
+  },
+  {
+   "t": 1701.92,
+   "s": "最核心原因，还是线上零售带来的冲击，不幸的是很多线下零售商，变成了我们amazon，Temu。",
+   "s_en": "The most core reason is still the impact of online retail. Unfortunately, many offline retailers have become the fitting rooms",
+   "spk": "B"
+  },
+  {
+   "t": 1708.32,
+   "s": "线上零售的这个，试衣间和展厅，这个其实是没有办法避免的，我觉得Target，其实要找到自己，就是线上零售。",
+   "s_en": "and showrooms of our Amazon, Temu — the online retailers. That's actually unavoidable. I think Target really needs to find the points online retail",
+   "spk": "B"
+  },
+  {
+   "t": 1716.08,
+   "s": "没有办法替代的一些点，就比如说你的体验感很好，你真的有线下的氛围，你有寻宝的氛围，你有社区的氛围，无论是怎么样。",
+   "s_en": "can't replace — for instance, your experience is great, you really have an offline atmosphere, a treasure-hunt vibe, a community vibe. Whatever it is,",
+   "spk": "B"
+  },
+  {
+   "t": 1724.16,
+   "s": "你要给大家在线上，就是我在亚马逊找一个，类似的东西，然后点击下单，是没有办法带来的一个体验，我才愿意到你线下去。",
+   "s_en": "you have to give people something that online — me finding a similar item on Amazon and clicking to order — can't deliver, so that I'm willing to come to your physical store.",
+   "spk": "B"
+  },
+  {
+   "t": 1732.84,
+   "s": "给我一个去线下的理由，你才能在线下稳住这样的顾客，是的，我觉得传统的零售上面，对线上的一个冲击，真的解决办法。",
+   "s_en": "Give me a reason to go offline, and then you can hold onto these customers offline. Right. I think for traditional retail, when it comes to online's impact, the real solution",
+   "spk": "B"
+  },
+  {
+   "t": 1742.02,
+   "s": "就是你要再体验这方面，多花功夫，其实如果我们看看中国这边的话。",
+   "s_en": "is you have to put much more effort into experience. Actually, if we look at the China side...",
+   "spk": "B"
+  },
+  {
+   "t": 1747.58,
+   "s": "像盒马 山姆，以及美国的Whole Foods，其实确实都有很多新奇的体验，那你也能注意到这些体验，好像都是在生鲜这个类目上发生。",
+   "s_en": "like Hema, Sam's Club, and Whole Foods in the US — they really do have a lot of novel experiences. And you'll notice these experiences all seem to happen in the fresh-food category.",
+   "spk": "A"
+  },
+  {
+   "t": 1756.42,
+   "s": "比如说我们有越来越多的商场，像盒马 河南那家叫，哦 胖东来，胖东来，像Whole Foods 像大统华。",
+   "s_en": "For example, we have more and more stores — like Hema, and that one in Henan called, oh, Pang Dong Lai — Pang Dong Lai, like Whole Foods, like T&T,",
+   "spk": "A"
+  },
+  {
+   "t": 1765.32,
+   "s": "都是在商场这里生鲜类目，做更多的加法，我去做一个厨房，商场做一个餐吧，可以在这里吃东西，你可以在这里喝东西。",
+   "s_en": "all adding more to the fresh-food category in the store. I'll make a kitchen, the store makes a dining bar, you can eat here, you can drink here.",
+   "spk": "A"
+  },
+  {
+   "t": 1774.96,
+   "s": "所以这些都增添了，很多新鲜的体验，但不幸的是。",
+   "s_en": "So all these add a lot of fresh experiences. But unfortunately...",
+   "spk": "A"
+  },
+  {
+   "t": 1778.8,
+   "s": "我们Target在这个，生鲜领域并不是很擅长，很多线下的门店，去主打生鲜这一点，新鲜，这就是线上很难取代的嘛。",
+   "s_en": "we, Target, aren't very good at this fresh-food area. Many offline stores lead with fresh — freshness — and that's exactly what online can hardly replace.",
+   "spk": "B"
+  },
+  {
+   "t": 1788.12,
+   "s": "比如说我要最新鲜的海鲜，你就算给我送过来，你的运输成本很高，你的保鲜，然后冷藏等等，这都会让成本变得很高。",
+   "s_en": "For instance, I want the freshest seafood; even if you ship it to me, your transport cost is high, plus freshness, refrigeration, and so on — all of which make the cost very high.",
+   "spk": "B"
+  },
+  {
+   "t": 1796.32,
+   "s": "你没有办法做到，真正的标准化，但我线下的这种试吃啊，大家比如说在大统华，或者在盒马，你看着一个鱼，在游来游去。",
+   "s_en": "You can't truly standardize it. But my offline tasting — like at T&T or Hema, where you watch a fish swimming around —",
+   "spk": "B"
+  },
+  {
+   "t": 1803.98,
+   "s": "这种体验是很难被剥夺掉的，那就是线上，做不到的一个差异点，它线下就可以把它扩大，对于Target来讲。",
+   "s_en": "that experience is hard to take away; it's a differentiator online can't do. Offline can amplify it. For Target,",
+   "spk": "B"
+  },
+  {
+   "t": 1810.6,
+   "s": "它生鲜本身就不是它的强项，比起其他类目，它的生鲜只是平稳而已，只是在那而已，这个是我作为消费者的感受。",
+   "s_en": "fresh food itself isn't its strength. Compared with other categories, its fresh food is just steady — just there. That's my feeling as a consumer.",
+   "spk": "B"
+  },
+  {
+   "t": 1818.62,
+   "s": "所以它到底用什么东西，去打出这个差异化呢，像你说到山姆Costco，这种仓储会员店，它的逛的体验也很好。",
+   "s_en": "So what exactly does it use to achieve differentiation? Like you mentioned Sam's Club and Costco — these warehouse membership stores — the browsing experience is also great.",
+   "spk": "A"
+  },
+  {
+   "t": 1826.88,
+   "s": "你进去一天，可能跟逛很久，你刚才其实在吐槽，什么Costco的线上，做的一般嘛，这个其实可能对它来讲。",
+   "s_en": "You go in and could browse for a long time. You were just complaining that Costco's online is mediocre, right? That may actually, for it,",
+   "spk": "A"
+  },
+  {
+   "t": 1833.74,
+   "s": "就是一个战略，很低位的一个东西，因为线下的体验，实在是太好了，大家都愿意开车，大老远的就是过来，然后买一大箱东西走。",
+   "s_en": "be a strategically low-priority thing, because the offline experience is just so good. Everyone's willing to drive a long way over, then buy a huge box of stuff and leave.",
+   "spk": "A"
+  },
+  {
+   "t": 1842.38,
+   "s": "这就是，他都没有必要坐线上，他的线下都能满足，他源源不断的需求了，这就是他坐线下的一个优势，Target同时坐线上。",
+   "s_en": "So it doesn't even need to go online — its offline alone can satisfy its endless demand. That's an advantage of its offline. Target, meanwhile, does both online",
+   "spk": "A"
+  },
+  {
+   "t": 1850.26,
+   "s": "也坐线下，但无论是线上，他的体验，他又比不过像Amazon这种，Delivery赶紧到，或者说像沃尔玛。",
+   "s_en": "and offline. But online, its experience can't beat something like Amazon with delivery arriving fast, or like Walmart",
+   "spk": "A"
+  },
+  {
+   "t": 1857.26,
+   "s": "他的生鲜，如果我今天下单，他今晚就能给我送到，沃尔玛就这么快吗？",
+   "s_en": "for fresh food — if I order today, it can deliver tonight. Is Walmart really that fast?",
+   "spk": "A"
+  },
+  {
+   "t": 1861.34,
+   "s": "对啊。",
+   "s_en": "Yeah.",
+   "spk": "B"
+  },
+  {
+   "t": 1863.74,
+   "s": "不要我运费，前期是你有他们家的会员，对对对，坐线上他可能比不过，传统的亚马逊，或者说坐生鲜的沃尔玛，那坐线下他在体验上。",
+   "s_en": "No delivery fee for me — provided you have their membership. Right, right. Online it maybe can't beat traditional Amazon, or Walmart on fresh food. And offline, on experience,",
+   "spk": "A"
+  },
+  {
+   "t": 1874.48,
+   "s": "可能他也没有一家体验好，我周末我都不想去哪是吧，但我有这里有个问题，我觉得Costco本身，线下体验其实不是很好。",
+   "s_en": "it probably also isn't as good as any single one of them. I don't even want to go anywhere on the weekend, right? But I have a question here: I think Costco's own offline experience actually isn't very good.",
+   "spk": "A"
+  },
+  {
+   "t": 1881.98,
+   "s": "除了便宜之外，其他体验不是很好，你觉得呢，我非常讨厌Costco。",
+   "s_en": "Besides cheap, the other experiences aren't great. What do you think? I really hate Costco.",
+   "spk": "A"
+  },
+  {
+   "t": 1886.58,
+   "s": "我觉得他的体验好，不是在于，他像游乐园一样。",
+   "s_en": "I think the reason its experience is good isn't that it's like an amusement park",
+   "spk": "B"
+  },
+  {
+   "t": 1892.28,
+   "s": "给你很好的这种享受式的体验，而是说它给你足够的理由，让你去线下去看，便宜，便宜是一个很重要的，第二个就是。",
+   "s_en": "giving you a great indulgent experience, but that it gives you enough reason to go look offline. Cheap — cheap is a very important one. The second is,",
+   "spk": "A"
+  },
+  {
+   "t": 1901.16,
+   "s": "它还是有比较琳琅满目的东西，消费者还是觉得，一个是我真切的感受到，我赚到了，这是一个很好的体验，对，然后我在一个地方。",
+   "s_en": "it still has a pretty dazzling array of stuff. Consumers still feel — one, I genuinely feel I scored, which is a great experience. Right, and in one place",
+   "spk": "A"
+  },
+  {
+   "t": 1909.96,
+   "s": "可以买我们家好多好多东西，这个厨具类的东西，然后小电器类的东西，食品类的东西，而且我可以带小孩去玩，而且还有试吃的体验。",
+   "s_en": "I can buy lots and lots of things for our household — kitchenware, small appliances, food — and I can bring the kids to play, and there's the tasting experience.",
+   "spk": "A"
+  },
+  {
+   "t": 1919.2,
+   "s": "我的天。",
+   "s_en": "Oh my god.",
+   "spk": "A"
+  },
+  {
+   "t": 1919.7,
+   "s": "带小孩去玩，这就是为什么，我不适合Costco，线下体验的一部分，就是人好多，他们的购物车又好沉，然后停车场好大。",
+   "s_en": "Bring the kids to play — that's exactly why I'm not suited to Costco's offline experience: there are so many people, their carts are so heavy, and the parking lot is huge.",
+   "spk": "B"
+  },
+  {
+   "t": 1928.92,
+   "s": "我就一个小小的人，推着全程的购物车，在停车场一走二走，走到我的车边，这个是Costco。",
+   "s_en": "I'm one tiny person pushing a fully loaded cart, walking and walking across the parking lot to my car. That's Costco's...",
+   "spk": "B"
+  },
+  {
+   "t": 1934.38,
+   "s": "自己做的取舍，如果他要让你体验好的话，他不可能卖这么便宜，没错，是这样的。",
+   "s_en": "own trade-off. If it wanted your experience to be good, it couldn't sell this cheap. Exactly, that's how it is.",
+   "spk": "A"
+  },
+  {
+   "t": 1939.38,
+   "s": "所以我每次去Costco，一方面就觉得，哇，好辛苦呀，但一方面就想，哇，我确实省了一点钱，对。",
+   "s_en": "So every time I go to Costco, on one hand I think, wow, so exhausting, but on the other hand I think, wow, I really did save a bit of money. Yeah.",
+   "spk": "B"
+  },
+  {
+   "t": 1945.82,
+   "s": "所以你还是会去，就他给了你一种出游的感觉，就是他的成功之处，是的，而且作为中国人，就是作为抠门的亚裔文化的群体。",
+   "s_en": "So you still go — it gives you a sense of an outing. That's where it succeeds. Yeah, and as a Chinese person, as part of the thrifty Asian culture,",
+   "spk": "A"
+  },
+  {
+   "t": 1954.26,
+   "s": "我很能理解很多，就是比如说爸爸妈妈来，特别喜欢逛Costco，有一些就是长辈也很喜欢逛Costco，因为他们觉得逛到就赚到。",
+   "s_en": "I really get it — like when parents visit, they especially love browsing Costco. Some elders also love browsing Costco, because they feel browsing is scoring.",
+   "spk": "A"
+  },
+  {
+   "t": 1962.98,
+   "s": "是的，真的是中国家长的圣杯，就是这个Costco，真的是非常神奇，我爸妈来也逛Costco，对对，我妈还吐槽我没有跟他去Costco。",
+   "s_en": "Yeah, it really is the holy grail for Chinese parents — this Costco is truly amazing. My parents browse Costco when they visit too. Yeah, my mom even complained that I didn't go to Costco with her.",
+   "spk": "A"
+  },
+  {
+   "t": 1972.2,
+   "s": "哇大逆不道啊，Costco的人群是怎样，他其实是比较有钱的人，虽然说他卖的很便宜，为什么，它的客单价是。",
+   "s_en": "Wow, how rebellious. What's Costco's crowd like? It's actually fairly wealthy people. Even though it sells cheap — why? Its average order value is",
+   "spk": "A"
+  },
+  {
+   "t": 1979.88,
+   "s": "比如说它每一单，结账的价格是比较高的，200到300美元，然后你买那么多东西，说明你家有这样一个家庭成员去消费。",
+   "s_en": "high. For example, each checkout total is fairly high — $200 to $300. And buying that much stuff means your household has a family member to consume it,",
+   "spk": "A"
+  },
+  {
+   "t": 1986.86,
+   "s": "你家有这么多东西去存储，我在上学的时候，是几乎没有办法买Costco，就我买了一定会坏掉，我也没有钱去买。",
+   "s_en": "and your home has space to store this much. When I was in school, I basically couldn't shop at Costco — whatever I bought would definitely spoil, and I didn't have money to buy",
+   "spk": "A"
+  },
+  {
+   "t": 1994.28,
+   "s": "那么贵的会员卡，对吧，我只能从周围买点小东西，所以它针对的是家庭，那家庭就意味着，可能有两到三口，或者甚至四五六口人。",
+   "s_en": "that expensive a membership, right? I could only buy small things from nearby. So it targets families. And a family means maybe two or three, or even four, five, six people.",
+   "spk": "A"
+  },
+  {
+   "t": 2003.22,
+   "s": "那它的家庭收入是很可观的，它的需求量也是很可观的，Costco它就站在一个，其实非常好的人群和生态位上。",
+   "s_en": "Then its household income is substantial, and its demand volume is substantial too. Costco stands on a really good crowd and ecological niche.",
+   "spk": "A"
+  },
+  {
+   "t": 2010.98,
+   "s": "而且这是刚需啊，你每天都要吃饭对不对，是的，它的复购就很强，这是Target的一个弱点吧，就是比如说沃尔玛。",
+   "s_en": "And it's a necessity — you have to eat every day, right? Yeah, so its repeat purchase is very strong. That's a Target weakness. For example, Walmart,",
+   "spk": "A"
+  },
+  {
+   "t": 2018.74,
+   "s": "Costco，Whole Foods，它是高频需求，你每天都要吃饭，对，但Target不一定是，Target它的食品值。",
+   "s_en": "Costco, Whole Foods — they're high-frequency needs; you have to eat every day. But Target isn't necessarily. Target's food",
+   "spk": "A"
+  },
+  {
+   "t": 2026.24,
+   "s": "占不到四分之一嘛，那它，它不是一个高频需求，大家不会天天想到Target，就算我超喜欢的小商品，我也不会每天每周去买。",
+   "s_en": "accounts for less than a quarter, so it's not a high-frequency need. People don't think of Target every day. Even for the little goods I super love, I won't go buy them every day or every week.",
+   "spk": "A"
+  },
+  {
+   "t": 2034.54,
+   "s": "你的复购率，其实是比较低的，生鲜类目其实很多时候，确实起到一个引流的作用，让你进了超市，你今天要买鸡蛋买牛奶。",
+   "s_en": "Your repeat-purchase rate is actually fairly low. Fresh-food categories often actually serve a traffic-driving role — they get you into the supermarket; today you need eggs and milk,",
+   "spk": "A"
+  },
+  {
+   "t": 2042.84,
+   "s": "那你是不是，买点别的什么东西呢，Target确实的生鲜，这里确实是不太强，它这也不强那也不强，不仅是生鲜的原因。",
+   "s_en": "and then will you buy some other stuff too? Target's fresh food really isn't very strong. It's not strong here, not strong there — and it's not only because of fresh food.",
+   "spk": "A"
+  },
+  {
+   "t": 2050.8,
+   "s": "因为Target，它本身不靠生鲜赚钱，它是需要给大家一个理由，去买那些，它真正高溢价的东西，生鲜对他们来说是防守。",
+   "s_en": "Because Target itself doesn't rely on fresh food to make money; it needs to give people a reason to buy the stuff it really marks up. Fresh food, to them, is defense.",
+   "spk": "A"
+  },
+  {
+   "t": 2057.58,
+   "s": "对，但是它的高溢价东西，又没有玩出花来，现在大家对于，买高溢价的东西，在现在的经济形势下，又更加的保守。",
+   "s_en": "Right, but its high-markup stuff also hasn't been made exciting. And now, buying high-markup things, in the current economy, people are more conservative.",
+   "spk": "A"
+  },
+  {
+   "t": 2064.54,
+   "s": "更需要一个更好的理由，你除非玩出花篮，我才愿意去买，那Target就是，我觉得它并没有说，做的特别差。",
+   "s_en": "They need a better reason — unless you make it exciting, I'm not willing to buy. So Target — I don't think it does particularly badly.",
+   "spk": "A"
+  },
+  {
+   "t": 2071.6,
+   "s": "可能是到处都打80分，但是你面对的对手，是每个类目，它可能都打90分的人，你这样的竞争力就下降了，没错没错。",
+   "s_en": "Maybe it scores 80 everywhere, but the rivals you face each score 90 in their category, so your competitiveness declines. Right, right.",
+   "spk": "A"
+  },
+  {
+   "t": 2079.46,
+   "s": "所以我觉得Target想要，如果有一些，力挽狂澜的话，我觉得它可能核心，要抓紧中产的，消费的购物体验。",
+   "s_en": "So I think if Target wants to turn things around, I think its core is to grab hold of the middle class's consumption and shopping experience —",
+   "spk": "A"
+  },
+  {
+   "t": 2086.96,
+   "s": "怎样能让大家买的开心，但在现在这个时代，想让大家买得开心，蛮难的，开心或者买得划算，这总有一个点答案。",
+   "s_en": "how to let people buy happily. But in this era, making people buy happily is pretty hard. Happy, or buying a good deal — there's usually one of these as the answer.",
+   "spk": "A"
+  },
+  {
+   "t": 2096.3,
+   "s": "蛮难的，我真正的感慨是。",
+   "s_en": "It's pretty hard. What I really feel is...",
+   "spk": "A"
+  },
+  {
+   "t": 2101.74,
+   "s": "其实我在网上看到，很多美国人在讨论说，就是坐飞机，这几年变得越来越糟糕，航空公司越来越愿意，去收各种各样的费用。",
+   "s_en": "Actually I've seen a lot of Americans online discussing how flying has gotten worse and worse in recent years — airlines are more and more willing to charge all sorts of fees.",
+   "spk": "B"
+  },
+  {
+   "t": 2111.1,
+   "s": "对，我有个很难过的事情，就是Southwest，Southwest的，天哪，他之前，他之前就是一个，一个机票价格。",
+   "s_en": "Right. One thing that makes me sad is Southwest. Southwest — oh my god — it used to be a single ticket price",
+   "spk": "B"
+  },
+  {
+   "t": 2119.62,
+   "s": "他可以包你所有东西，也不会额外收你行李费，并且你那个座位是先到先得，其实也很好，我这种标准化的，算是一个廉航。",
+   "s_en": "that covered everything, with no extra baggage fees, and seating was first-come-first-served, which is actually great. For me, standardized, it counts as a budget airline,",
+   "spk": "B"
+  },
+  {
+   "t": 2127.5,
+   "s": "但是他整体是比较安心的，但是他现在也开始，加收各种各样的费用，让你搞得很糟心，每一点点，对于消费者一丁点的价值。",
+   "s_en": "but overall it felt reassuring. Now it's also started charging all kinds of fees, making it really annoying. For every tiny bit of value to the consumer,",
+   "spk": "B"
+  },
+  {
+   "t": 2137.76,
+   "s": "他都要在额外收钱，感觉就变成了一种层层剥削吧，或者很不安心的体验，除非我花超高的价格，不然的话，我就占了几十刀的运费。",
+   "s_en": "it has to charge extra. It feels like it's become layer upon layer of exploitation, or a very uneasy experience. Unless I pay a super high price, otherwise I'm stuck with tens of dollars of shipping,",
+   "spk": "B"
+  },
+  {
+   "t": 2148.76,
+   "s": "几十刀的那个什么手续费那里，去做决策，是的。",
+   "s_en": "tens of dollars of that handling fee, having to make decisions. Yeah.",
+   "spk": "B"
+  },
+  {
+   "t": 2151.96,
+   "s": "其实我想说就是，在这个疫情以来，美国中产的消费和购物体验，是整体在下滑的，背后面就成本在不断上涨，而且同时K型分化带来。",
+   "s_en": "Actually what I want to say is, since the pandemic, the US middle class's consumption and shopping experience has been declining overall, with costs constantly rising behind it, and at the same time K-shaped divergence means",
+   "spk": "A"
+  },
+  {
+   "t": 2163.32,
+   "s": "你的这些资源和精力，如果能投在服务富裕阶层，你能赚到更多的钱，这个你能体现出来，比如说你如果去看了，航空公司财报。",
+   "s_en": "if you can invest your resources and energy in serving the affluent class, you can make more money — you can see this, for example, if you look at airlines' financials.",
+   "spk": "A"
+  },
+  {
+   "t": 2171.9,
+   "s": "他们在说，现在有越来越多的客户，愿意用现金升级到商务舱和头等舱，所以他们航空公司未来计划，就是我们要把机型做调整。",
+   "s_en": "They say there are now more and more customers willing to pay cash to upgrade to business and first class, so their future plan is to adjust the aircraft configuration,",
+   "spk": "A"
+  },
+  {
+   "t": 2181.36,
+   "s": "我要放更多的商务舱和头等舱，因为真的有很多人愿意做，真的有很多人愿意花现金来做，那至于我们这些可怜的经济舱用户呢，他们态度就是。",
+   "s_en": "to put in more business and first class, because there really are a lot of people willing to, really a lot willing to pay cash. As for us poor economy-class users, their attitude is:",
+   "spk": "A"
+  },
+  {
+   "t": 2190.32,
+   "s": "对吧我要给你收更多的费用，从你们身上把最后一点钱榨出来，因为说句实话，你要不愿意做我们的，那你去找别家做吧。",
+   "s_en": "right, I'm going to charge you more fees, squeeze the last bit of money out of you — because, honestly, if you don't want to fly with us, go find someone else,",
+   "spk": "A"
+  },
+  {
+   "t": 2196.72,
+   "s": "我没有你省出来的地方，我服务这个商务舱和头等舱旅客，我可以赚更多，同样的也是你可以看迪士尼，其实迪士尼一直定位。",
+   "s_en": "I have no room to save on you. Serving these business- and first-class travelers, I can make more. Similarly, you can look at Disney — Disney has always positioned itself",
+   "spk": "A"
+  },
+  {
+   "t": 2204.08,
+   "s": "都是属于中产偏上一点点，但其实现在，如果你想要去迪士尼玩的话，成本真的不低，门票钱500刀左右，然后如果你想玩的好。",
+   "s_en": "as slightly upper-middle class. But now, if you want to go play at Disney, the cost really isn't low — tickets are around $500, and if you want to play well,",
+   "spk": "A"
+  },
+  {
+   "t": 2212.96,
+   "s": "你买一个速通fastpass，又是额外的200多刀差不多，然后你在附近住酒店，如果你要去奥兰多的话，你玩好几个月。",
+   "s_en": "you buy a fast pass, which is an extra $200-something, and then you stay at a nearby hotel — if you're going to Orlando, you play for several days.",
+   "spk": "A"
+  },
+  {
+   "t": 2222.66,
+   "s": "额外的这个park hopper，额外的价钱，所以我觉得去一趟迪士尼，其实人均其实已经，逼近2000刀左右这样的成本。",
+   "s_en": "the extra park hopper, an extra price. So I think one Disney trip, per person, is already approaching about $2,000.",
+   "spk": "A"
+  },
+  {
+   "t": 2230.44,
+   "s": "对很多中产商来说，其实是蛮难以接受的，但是迪士尼的客流量，也一直没有下跌，你就能看出来，其实越来越多美国商家。",
+   "s_en": "For a lot of middle-class people, that's pretty hard to accept. But Disney's footfall also hasn't dropped, and you can see from that — more and more American merchants,",
+   "spk": "A"
+  },
+  {
+   "t": 2239.42,
+   "s": "美国公司选择去服务，这些K型分化下，富裕阶层的需求，因为对他们来说，其实是ROI更高，我在商业上可以做理解。",
+   "s_en": "American companies, choose to serve the needs of the affluent class under K-shaped divergence, because for them the ROI is higher. I can understand it on a business level.",
+   "spk": "A"
+  },
+  {
+   "t": 2248.78,
+   "s": "但是作为一个，作为商费者，我觉得好难，就是我也想，以原来的价格享有，应有的这种服务，其实真的这个叫。",
+   "s_en": "But as a consumer, I find it really hard — I also want to enjoy the service I deserve at the original price. This is really called...",
+   "spk": "A"
+  },
+  {
+   "t": 2257.56,
+   "s": "enshittification，一切事情都变得更糟糕了，对吧，你想你坐飞机，你要花更多的钱，获得比之前可能更差的服务。",
+   "s_en": "enshittification — everything is getting worse, right? Think about it: you fly, you pay more money, and get possibly worse service than before.",
+   "spk": "B"
+  },
+  {
+   "t": 2265.44,
+   "s": "做选择也变得更加困难了。",
+   "s_en": "Making choices has also become harder.",
+   "spk": "B"
+  },
+  {
+   "t": 2267.28,
+   "s": "所以我觉得其实这个也能慢慢理解到，说为什么美国正是在这一年变得非常动荡，其实越来越多中产阶级，希望求新求变。",
+   "s_en": "So I think this also gradually helps us understand why America is going through so much turmoil this very year. Actually more and more of the middle class hope for something new and different.",
+   "spk": "A"
+  },
+  {
+   "t": 2275.6,
+   "s": "他们对现状是不是很满意，像你刚才说的这样的状况，其实中产阶级某个意义上就是越来越少，或者说它的处境会越来越艰难。",
+   "s_en": "They're dissatisfied with the status quo — the situation you just described. In some sense the middle class is shrinking, or its situation is getting harder and harder.",
+   "spk": "A"
+  },
+  {
+   "t": 2285.22,
+   "s": "它让同样的价格越来越买不到，之前同等匹配的服务了，好的服务好的体验越来越是只给富人提供，就之前觉得是中产的东西。",
+   "s_en": "The same price increasingly can't buy the matching service it used to. Good service, good experience, is increasingly reserved for the rich. What used to be seen as middle-class stuff",
+   "spk": "A"
+  },
+  {
+   "t": 2294.8,
+   "s": "现在可能都要变成富裕阶层的东西，生活的质量就越来越下降，而且这是一层又一层的收割，如果我想维持同样是好的体验。",
+   "s_en": "may now all turn into affluent-class stuff, and quality of life keeps declining. And this is layer upon layer of being fleeced: if I want to maintain the same good experience,",
+   "spk": "A"
+  },
+  {
+   "t": 2303.34,
+   "s": "我要付出更多的钱，如果我在收入没有增长的情况下，其实对家庭也造成了很大的压力，是这样的，所以我觉得真正把Target干翻的。",
+   "s_en": "I have to pay more money. And if my income hasn't grown, it actually puts a lot of pressure on the household. That's how it is. So I think what really took Target down",
+   "spk": "A"
+  },
+  {
+   "t": 2312.48,
+   "s": "不是Target本身平庸的表现，更多是这个K型分化下，美国中产阶级消费力的下降，而Target本身变得无聊和平庸。",
+   "s_en": "isn't Target's own mediocre performance; it's more the decline in the US middle class's spending power under K-shaped divergence. And Target itself becoming boring and mediocre",
+   "spk": "A"
+  },
+  {
+   "t": 2323.02,
+   "s": "也是它吸引力下降的一方面，就是之前一个比较有趣，比较开心的购物体验，现在越来越少，变得越来越困难，Target如果从很粗糙的角度来讲。",
+   "s_en": "is also one aspect of its declining appeal — a shopping experience that used to be more interesting and fun is now less and less so, getting harder and harder. If we put Target very roughly,",
+   "spk": "A"
+  },
+  {
+   "t": 2334.62,
+   "s": "沃尔玛对标的可能是，比较中低下收入的人，Target对标的用户，会比这个中上一点点，那再上一层，它可能会选择什么Costco、Whole Foods。",
+   "s_en": "Walmart probably benchmarks against lower-middle-income people, and Target's target users are a notch above that. Then one tier up, they might choose Costco or Whole Foods,",
+   "spk": "A"
+  },
+  {
+   "t": 2344.22,
+   "s": "或者是更加稳定的一种，中高端的体验，那Target它这个，它所对标的人群，可能也是在慢慢收窄的，它要么往上流。",
+   "s_en": "or a more stable mid-to-high-end experience. So Target's benchmarked crowd may also be slowly narrowing. It has to either move upstream",
+   "spk": "A"
+  },
+  {
+   "t": 2353.04,
+   "s": "要么往下流，那它这样，我给你一点点好的体验，但是你需要付出，一点点高溢价，这样的模式，在这样的经济形势下。",
+   "s_en": "or downstream. For it, this model of 'I give you a little bit of good experience, but you need to pay a little bit of high markup' — in this economy,",
+   "spk": "A"
+  },
+  {
+   "t": 2362.0,
+   "s": "可能越来越没有办法，打动它之前那个人群了，没错 是这样的。",
+   "s_en": "may be less and less able to win over the crowd it used to. Right, that's how it is.",
+   "spk": "A"
+  },
+  {
+   "t": 2365.84,
+   "s": "中产的消费购物体验，到底该如何重塑呢，挺不容易的，因为哪怕你看，我们大洋对岸的中国，其实盒马也尝试在做中产消费。",
+   "s_en": "How exactly should the middle class's consumption and shopping experience be reshaped? It's not easy, because even if you look across the ocean at China, Hema has also tried to do middle-class consumption,",
+   "spk": "B"
+  },
+  {
+   "t": 2374.86,
+   "s": "也蛮惨的，盒马其实一直就很经常赔钱，而且开了蛮多店，不容易的点，一个是针对，高性价比的中产体验，我觉得这是一点。",
+   "s_en": "and it's pretty miserable too — Hema has actually often lost money, and opened quite a few stores. The hard parts: one is targeting a high-value-for-money middle-class experience, I think that's one.",
+   "spk": "B"
+  },
+  {
+   "t": 2384.36,
+   "s": "其次就是，它要所在的领域，无论是盒马还是Target，都是在超市或零售，这个卷的不能再卷的领域，你在比如说美国境内。",
+   "s_en": "Next, the field it's in — whether Hema or Target — is supermarkets or retail, a field that couldn't be more cutthroat. Within the US,",
+   "spk": "B"
+  },
+  {
+   "t": 2392.74,
+   "s": "你要面临各种对手，你在境外还有像，中国东南亚这种，更加低廉的，一些供应商的冲击，所以就是越来越难，可能真的能抓住。",
+   "s_en": "you face all kinds of rivals; outside, you also face the impact of cheaper suppliers from China and Southeast Asia. So it's getting harder and harder. What can maybe really hold on to,",
+   "spk": "B"
+  },
+  {
+   "t": 2403.04,
+   "s": "源源不断抓住中产人群的，可能是一些更加高溢价的东西，比如说小奢侈品，比如说什么Lululemon，Lululemon可能也下滑了吧。",
+   "s_en": "continuously hold on to, the middle-class crowd may be some more high-markup things, like small luxuries, like, say, Lululemon — Lululemon has probably declined too,",
+   "spk": "A"
+  },
+  {
+   "t": 2413.62,
+   "s": "但是像什么昂跑，就是更加高端化，更加非标化，它还可以讲情怀，讲故事的那些品牌，比起这种日用品类，它的文章可以做得更远一些。",
+   "s_en": "but like On running shoes — more high-end, more non-standard, able to tell stories and sell feelings — those brands can go further than daily-use categories.",
+   "spk": "A"
+  },
+  {
+   "t": 2426.5,
+   "s": "同意。",
+   "s_en": "Agreed.",
+   "spk": "A"
+  },
+  {
+   "t": 2427.14,
+   "s": "我觉得可能大家都在寻找，像口红效应这样的产品，像我觉得泡泡玛特提供的很多价值，也是有点类似，就是不是很贵的价格。",
+   "s_en": "I think maybe everyone is looking for lipstick-effect products. Like, I think a lot of the value Pop Mart provides is somewhat similar — not a very expensive price,",
+   "spk": "B"
+  },
+  {
+   "t": 2435.94,
+   "s": "在美国看起来也不算是不算很贵的价格，你可以一个挺可爱的小东西让你开心几天，所以我希望Target继续努力。",
+   "s_en": "and in the US it doesn't look like a very expensive price either. A cute little thing can make you happy for a few days. So I hope Target keeps trying,",
+   "spk": "B"
+  },
+  {
+   "t": 2442.78,
+   "s": "因为其实我蛮期待说在中产购物体验这边，有没有额外一些新的变化，不知道是Target做不好，还是说市场可能不会再给Target对标这个人群的机会了。",
+   "s_en": "because I'm actually pretty looking forward to whether there are some new changes in the middle-class shopping experience. Not sure if it's that Target can't do it well, or that the market may no longer give Target a chance at the crowd it benchmarks against.",
+   "spk": "B"
+  },
+  {
+   "t": 2453.18,
+   "s": "它最终可能会要么往上走要么往下走，所以其实你看零售方真的很难做。",
+   "s_en": "It may ultimately have to go either up or down. So you see, retail is really hard to do.",
+   "spk": "B"
+  },
+  {
+   "t": 2457.64,
+   "s": "这个生意是真的难做，卷中卷嘛，是的，你像亚马逊你做了这么多年，也不怎么赚钱，其实相比较还是做云服务真赚钱。",
+   "s_en": "This business is truly hard — cutthroat within cutthroat. Yeah. Like Amazon — you've done it so many years and still don't make much money. By comparison, cloud services really make money.",
+   "spk": "A"
+  },
+  {
+   "t": 2465.52,
+   "s": "AWS真赚钱，或者是做广告对吧，收这个收割中国卖家很赚钱，像沃尔玛也想渐渐去做广告，我觉得做零售本身就是一个很难的生意。",
+   "s_en": "AWS really makes money, or doing ads, right — fleecing Chinese sellers makes a lot of money. Walmart too wants to gradually get into ads. I think doing retail itself is a very hard business.",
+   "spk": "A"
+  },
+  {
+   "t": 2476.16,
+   "s": "像Target这种，就现在它定位还是一个99%的零售商，其实要在这其中突破是很难的，那沃尔玛它可能可以慢慢去往平台转型。",
+   "s_en": "Like Target — right now it's still a 99% retailer, and breaking through within that is really hard. Walmart may be able to slowly transform toward a platform,",
+   "spk": "A"
+  },
+  {
+   "t": 2487.18,
+   "s": "往这种线上电商各种去转型，但是对于传统零售商来讲，它的想象力就是比较有限的，而且你自身的规模，可能也会局限了你能做的事情。",
+   "s_en": "transform toward online e-commerce in various ways. But for a traditional retailer, its room to imagine is fairly limited, and your own scale may also limit what you can do.",
+   "spk": "A"
+  },
+  {
+   "t": 2498.22,
+   "s": "我们Target比较小，小而美，这次这个年代越来越困难了，到最后我们可以回顾一下，我们的标题，叫做Target究竟是谁在买。",
+   "s_en": "We, Target, are fairly small — small and beautiful — and this era is getting harder and harder. In the end we can look back at our title: who exactly shops at Target.",
+   "spk": "A"
+  },
+  {
+   "t": 2510.04,
+   "s": "发现没有人在买，一个是我们聊的Target，对标的这个客群，它可能在当前的经济形势下，这个客群其实在收窄。",
+   "s_en": "We find no one shops there. One is the Target-benchmarked customer base we discussed, which may be narrowing in the current economy.",
+   "spk": "A"
+  },
+  {
+   "t": 2520.84,
+   "s": "第二个就是因为Target的内部，他自己在客户定位上也越来越模糊，他新的CEO就承认，我们过去几年越来越丧失。",
+   "s_en": "The second is that internally, Target itself has gotten more and more blurry on customer positioning. Its new CEO admitted we've increasingly lost, over the past few years,",
+   "spk": "A"
+  },
+  {
+   "t": 2530.94,
+   "s": "我们是谁这个标签，所以谜底就在谜面上，Target就是没有讲清楚，谁在买这个事情才造成了，他最近几年越来越丧失客户。",
+   "s_en": "the label of who we are. So the answer is right there in the question: Target just hasn't articulated who shops here, which is why it has increasingly lost customers in recent years",
+   "spk": "A"
+  },
+  {
+   "t": 2542.48,
+   "s": "并且在股价上就是表现不佳，但同时呢，Target也不是完全的一蹶不振，在新CEO上任之后，他也大刀阔斧了。",
+   "s_en": "and performed poorly on its stock price. But at the same time, Target isn't completely down for the count. After the new CEO took office, he also made bold",
+   "spk": "A"
+  },
+  {
+   "t": 2551.3,
+   "s": "做了很多的改进，去重新装饰店面呀，然后去推出自有品牌呀，比如说最近有跟Pokemon去合作，重新尝试用联名的方式。",
+   "s_en": "and sweeping improvements — redecorating stores, launching private-label brands, and for instance recently collaborating with Pokémon, again trying the collaboration approach",
+   "spk": "A"
+  },
+  {
+   "t": 2562.16,
+   "s": "去引起客户的兴趣，其实在25年到26年，无论是财报上还是股价上，我们也能看到，Target其实正在慢慢的抬头和追赶了。",
+   "s_en": "to spark customer interest. Actually from 2025 to 2026, both in financials and stock price, we can also see Target is slowly lifting its head and catching up.",
+   "spk": "A"
+  },
+  {
+   "t": 2571.92,
+   "s": "哇Pokemon。",
+   "s_en": "Wow, Pokémon.",
+   "spk": "A"
+  },
+  {
+   "t": 2573.26,
+   "s": "美国人最爱啊，真是到处，你如果在路上看到一堆人，大概率就是在玩Pokemon，其实这个国民IP，对于Target这样的模式。",
+   "s_en": "Americans love it most — really everywhere. If you see a crowd of people on the street, chances are they're playing Pokémon. Actually this national IP, for a model like Target's...",
+   "spk": "B"
+  },
+  {
+   "t": 2583.1,
+   "s": "其实Target特别像名创优品，或者说泡泡玛特，就某种意义上，如果你是卖这种小商品，那对于它来讲，国民IP或者说大热IP。",
+   "s_en": "Target is actually a lot like Miniso, or Pop Mart — in some sense, if you sell these small goods, then for it, a national IP or a hugely popular IP",
+   "spk": "B"
+  },
+  {
+   "t": 2593.86,
+   "s": "是一个很好的噱头，就像优衣库一样，和一些高端设计师联名，和一些这种有影响力的，文化符号去联名，可以让Target越来越。",
+   "s_en": "is a great hook, just like Uniqlo collaborating with high-end designers and some influential cultural symbols, which can let Target increasingly",
+   "spk": "B"
+  },
+  {
+   "t": 2603.84,
+   "s": "保持它的话题度，也保持它这种新鲜潮玩，有品味，提供情绪价值的这么一个标签，Target。",
+   "s_en": "keep its buzz, and keep this label of fresh, trendy, tasteful, emotional-value-providing — Target.",
+   "spk": "B"
+  },
+  {
+   "t": 2611.88,
+   "s": "祝你好运，好，希望Target能找到自己最终的客户，是的，感谢大家，谢谢。",
+   "s_en": "Good luck. Okay, I hope Target can find its ultimate customer. Yeah, thanks everyone, thank you.",
+   "spk": "A"
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 ---
 layout: page
-title: podcast
+title: 一门生意 Overseas
+description: "很好奇这是一门怎么样的生意 · 一门生意 Overseas 播客"
 permalink: /podcast/
 nav: true
 ---
@@ -10,7 +11,7 @@ nav: true
   <img class="pod-cover" src="{{ site.data.podcast_channel.cover | relative_url }}" alt="{{ site.data.podcast_channel.title }}" />
   <div class="pod-meta">
     <h1>{{ site.data.podcast_channel.title }}</h1>
-    <div class="pod-tagline">{{ site.data.podcast_channel.description }}</div>
+    <div class="pod-tagline"><span class="i18n-zh">{{ site.data.podcast_channel.description }}</span><span class="i18n-en">{{ site.data.podcast_channel.description_en | default: site.data.podcast_channel.description }}</span></div>
     {% include podcast_subscribe.html %}
   </div>
 </div>
@@ -20,11 +21,14 @@ nav: true
   {% for ep in episodes %}
   <li class="pod-ep">
     <a class="pod-ep-link" href="{{ ep.url | relative_url }}">
-      <div class="pod-ep-top">
-        <h3>{{ ep.title }}</h3>
-        <span class="pod-ep-date">{{ ep.date | date: "%Y-%m-%d" }}</span>
+      <img class="pod-ep-thumb" src="{{ ep.image | default: site.data.podcast_channel.cover | relative_url }}" alt="" loading="lazy" />
+      <div class="pod-ep-body">
+        <div class="pod-ep-top">
+          <h3><span class="i18n-zh">{{ ep.title }}</span><span class="i18n-en">{{ ep.title_en | default: ep.title }}</span></h3>
+          <span class="pod-ep-date">{{ ep.date | date: "%Y-%m-%d" }}</span>
+        </div>
+        {% if ep.summary %}<div class="pod-ep-sum"><span class="i18n-zh">{{ ep.summary | truncate: 96 }}</span><span class="i18n-en">{{ ep.summary_en | default: ep.summary | truncate: 110 }}</span></div>{% endif %}
       </div>
-      {% if ep.summary %}<div class="pod-ep-sum">{{ ep.summary | truncate: 96 }}</div>{% endif %}
     </a>
   </li>
   {% endfor %}

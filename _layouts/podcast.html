@@ -3,10 +3,10 @@ layout: default
 ---
 {% include podcast_styles.html %}
 <div class="post">
-  <a class="pod-back" href="{{ '/podcast/' | relative_url }}">← 所有单集 All episodes</a>
+  <a class="pod-back" href="{{ '/podcast/' | relative_url }}"><span class="i18n-zh">← 所有单集</span><span class="i18n-en">← All episodes</span></a>
 
   <header class="post-header">
-    <h1 class="post-title" style="margin-bottom:2px;">{{ page.title }}</h1>
+    <h1 class="post-title" style="margin-bottom:2px;"><span class="i18n-zh">{{ page.title }}</span><span class="i18n-en">{{ page.title_en | default: page.title }}</span></h1>
     <div class="pod-detail-meta">
       {% if page.number %}<span class="pod-badge">EP {{ page.number }}</span>{% endif %}
       {{ page.date | date: "%Y-%m-%d" }}
@@ -15,21 +15,37 @@ layout: default
 
   <audio id="pod-audio" controls preload="metadata" style="width:100%; margin:10px 0 18px;">
     <source src="{{ page.audio }}" />
-    你的浏览器不支持音频播放，请前往 <a href="{{ page.apple_episode | default: site.data.podcast_channel.apple }}">Apple Podcasts</a> 收听。
+    <span class="i18n-zh">你的浏览器不支持音频播放，请前往 <a href="{{ page.apple_episode | default: site.data.podcast_channel.apple }}">Apple Podcasts</a> 收听。</span><span class="i18n-en">Your browser does not support audio playback. Listen on <a href="{{ page.apple_episode | default: site.data.podcast_channel.apple }}">Apple Podcasts</a>.</span>
   </audio>
 
   {% include podcast_subscribe.html apple=page.apple_episode %}
 
   {% if content and content != "" %}
-  <div class="pod-shownotes" style="margin-top:20px; font-size:16px; line-height:1.7; color:#333;">
+  <div class="pod-shownotes i18n-zh" style="margin-top:20px; font-size:16px; line-height:1.8; color:#2b2b2b;">
     {{ content }}
+  </div>
+  {% endif %}
+  {% if page.shownotes_en and page.shownotes_en != "" %}
+  <div class="pod-shownotes i18n-en" style="margin-top:20px; font-size:16px; line-height:1.8; color:#2b2b2b;">
+    {{ page.shownotes_en | markdownify }}
   </div>
   {% endif %}
 
   {% if page.timestamps and page.timestamps.size > 0 %}
-  <div class="pod-section-title">时间轴 Timeline</div>
-  <ul class="pod-timeline">
+  <div class="pod-section-title"><span class="i18n-zh">时间轴</span><span class="i18n-en">Timeline</span></div>
+  <ul class="pod-timeline i18n-zh">
     {% for t in page.timestamps %}
+      {% assign tm = t | split: ' ' | first %}
+      {% assign desc = t | remove_first: tm | strip %}
+      {% assign hms = tm | split: ':' %}
+      {% if hms.size == 3 %}{% assign secs = hms[0] | times: 3600 | plus: hms[1] | times: 1 | plus: hms[2] %}
+      {% else %}{% assign secs = hms[0] | times: 60 | plus: hms[1] %}{% endif %}
+      <li><span class="pod-ts" data-t="{{ secs }}">{{ tm }}</span><span class="pod-ts-desc">{{ desc }}</span></li>
+    {% endfor %}
+  </ul>
+  {% assign ts_en = page.timestamps_en | default: page.timestamps %}
+  <ul class="pod-timeline i18n-en">
+    {% for t in ts_en %}
       {% assign tm = t | split: ' ' | first %}
       {% assign desc = t | remove_first: tm | strip %}
       {% assign hms = tm | split: ':' %}
@@ -45,8 +61,8 @@ layout: default
   {% assign spkmap = site.data.podcast_speakers[page.guid] %}
   <div class="pod-transcript">
     <div class="pod-tr-head">
-      <div class="pod-section-title" style="margin:30px 0 0;">文字稿 Transcript</div>
-      <button id="tr-toggle" class="pod-btn" type="button">收起</button>
+      <div class="pod-section-title" style="margin:30px 0 0;"><span class="i18n-zh">文字稿</span><span class="i18n-en">Transcript</span></div>
+      <button id="tr-toggle" class="pod-btn" type="button"><span class="i18n-zh tr-collapse">收起</span><span class="i18n-en tr-collapse">Collapse</span><span class="i18n-zh tr-expand">展开</span><span class="i18n-en tr-expand">Expand</span></button>
     </div>
     <div id="tr-body" class="pod-tr-body">
       {% assign prev_spk = '' %}
@@ -55,7 +71,7 @@ layout: default
         {% assign spkname = spkmap[spk] | default: spk %}
         <p class="pod-tr-turn spk-{{ spk | downcase }}">
           {% if spk != prev_spk %}<span class="pod-tr-spk">{{ spkname }}</span>{% endif %}
-          <span class="pod-tr-text">{{ seg.s }}</span>
+          <span class="pod-tr-text"><span class="i18n-zh">{{ seg.s }}</span><span class="i18n-en">{{ seg.s_en | default: seg.s }}</span></span>
         </p>
         {% assign prev_spk = spk %}
       {% endfor %}
@@ -95,7 +111,7 @@ layout: default
       if (btn && body) btn.addEventListener('click', function () {
         var hidden = body.style.display === 'none';
         body.style.display = hidden ? '' : 'none';
-        btn.textContent = hidden ? '收起' : '展开';
+        btn.classList.toggle('is-collapsed', !hidden);
       });
     })();
   </script>

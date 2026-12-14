@@ -1,0 +1,640 @@
+{
+ "slug": "ep-04",
+ "number": 4,
+ "guid": "4e300924-05d9-4599-affb-c421dab355a0",
+ "generated": "2026-12-08",
+ "model": "large-v3",
+ "speakers_method": "inferred",
+ "segments": [
+  {
+   "t": 1.0,
+   "s": "大家好，欢迎收听一门生意播客，我是Georgia。一门生意播客呢，想和大家来聊一下海外的品牌和商业，带着好奇心去讨论，诶，这是一门怎样的生意。今天的主题是，Waymo可以代替Uber了吗？Waymo在2009年起源于Google的一个内部项目，到今天它已经成为了自动驾驶行业的引领者。今天播客的嘉宾，我邀请了我的朋友张骁，张骁是Waymo的忠实粉丝，她已经累计做了几百次Waymo了，你相信未来的驾驶，一定是无人驾驶的吗？",
+   "s_en": "Hi everyone, welcome to the podcast It's a Business — I'm Georgia. On this show we like to talk about overseas brands and businesses, and dig into them with curiosity: hey, what kind of business is this? Today's topic is: Can Waymo replace Uber? Waymo started back in 2009 as an internal project at Google, and today it's become the leader in the self-driving industry. For today's guest I've invited my friend Zhang Xiao — Zhang Xiao is a die-hard Waymo fan who's already taken several hundred Waymo rides. So, do you believe the driving of the future is definitely going to be driverless?",
+   "spk": "A"
+  },
+  {
+   "t": 39.2,
+   "s": "我觉得一定这个词说的有点重，我是觉得无人驾驶肯定是一种趋势，我们来猜一个事情，就是世界上第一台无人驾驶，或者说自动自己把自己开起来的车，你猜它是什么时候被做出来的。",
+   "s_en": "I think 'definitely' is a bit strong. I do think driverless is definitely a trend. Let's play a guessing game: the world's first self-driving car — a car that drives itself — when do you think it was first built?",
+   "spk": "B"
+  },
+  {
+   "t": 52.4,
+   "s": "我猜一下，我觉得是2012年左右。",
+   "s_en": "Let me guess — I'd say around 2012.",
+   "spk": "A"
+  },
+  {
+   "t": 57.4,
+   "s": "2012年吗？",
+   "s_en": "2012?",
+   "spk": "B"
+  },
+  {
+   "t": 58.9,
+   "s": "对。",
+   "s_en": "Yeah.",
+   "spk": "A"
+  },
+  {
+   "t": 59.8,
+   "s": "其实应该是1980年，我印象中是CMU的一个，应该是做自动驾驶或者说做机器人的lab，第一次把一个校车还是用大卡车改装成的，反正就是根据wiki，它是说1977年是有一个日本的，这个公司一个日本的lab，去做出来的第一个semi-autonomous car，半自动驾驶，然后在美国是CMU的，第一次做一个半自动的汽车项目，然后他们是84年开始的。",
+   "s_en": "Actually it should be around 1980. As I recall it was a lab at CMU — one that did self-driving, or robotics — that first converted a school bus, or maybe a big truck. Anyway, according to Wikipedia, in 1977 there was a Japanese company, a Japanese lab, that built the first semi-autonomous car — semi-self-driving. And in the US it was CMU that first ran a semi-autonomous car project; they started in '84.",
+   "spk": "B"
+  },
+  {
+   "t": 94.0,
+   "s": "其实你想想，无论它具体时间点是什么时候，我们就说是假设是80年左右，离现在已经有将近50年，40多年快50年了，然后我们才刚刚将将的感觉，无人驾驶这个事情，真的能改变了生活，对，这个时间点，其实比我们想象中长了很多，其实就是车有史以来，有很多不同的革新或战争吧，一开始是马车和汽车，就有汽车的那一个时候，也让大家很震惊，后面有什么手动挡自动挡，然后油车和电车，这是也是一个比较大的战争，然后还有打车这个业务，有牌照的专职司机，和Uber这种更加flexible，或者共享经济式的网约车司机，这种也是一个战争，这么多的迭代，到现在，我觉得下一个节点，一定是无人驾驶，和人类司机的一个革新和战争，现在这个点已经来到了，就今天之所以想谈一下，这个话题呢，是因为最近在街上，越来越能看到Waymo了，在打车的时候，确实在湾区这边是。",
+   "s_en": "Think about it — regardless of the exact date, let's say it was around 1980. That's nearly 50 years ago now, 40-something, almost 50 years. And it's only just now that we're starting to feel like self-driving can really change our lives. Right, this timeline is actually much longer than we'd imagine. Cars have gone through a lot of revolutions, or wars, over history. First it was horse carriages versus cars — when the car appeared it shocked everyone. Later there was manual versus automatic transmission, then gas cars versus electric cars — that was a pretty big war too. Then there's the ride-hailing business: licensed professional drivers versus the more flexible, sharing-economy-style drivers like Uber's — that's another war. With all these iterations, I think the next inflection point has to be the revolution and war between self-driving and human drivers, and that moment has now arrived. The reason we wanted to talk about this topic today is that lately you see more and more Waymos on the streets when you're getting a ride — at least here in the Bay Area.",
+   "spk": "A"
+  },
+  {
+   "t": 159.0,
+   "s": "对对对。",
+   "s_en": "Yeah, exactly.",
+   "spk": "B"
+  },
+  {
+   "t": 159.6,
+   "s": "我们坐标在湾区，但是，但是不得不说。",
+   "s_en": "We're based in the Bay Area. But, but I have to say—",
+   "spk": "A"
+  },
+  {
+   "t": 162.8,
+   "s": "我今天刚看，他说Waymo已经expand到15个，已经拓展到15个美国的城市了，对。",
+   "s_en": "I just saw today that Waymo has already expanded to 15 — expanded to 15 US cities, yeah.",
+   "spk": "B"
+  },
+  {
+   "t": 167.8,
+   "s": "我知道Waymo最近在疯狂，expand在疯狂扩招，就是他团队在扩招，他的城市也在扩张，所以我们这期播客呢，就想讲一下，Waymo他到底能不能代替Uber，从打车上，打车这件事情来讲，Uber现在还是在美国市场，至少是当之无愧的王者，但随着就是路上Waymo越来越多，并且无人驾驶越来越普及，我们就想在这期播客里面，探讨一下Waymo，他到底可以代替Uber吗，然后我们主要会分成两个角度，一个是作为乘客，就是我们自己体验的角度，第二个偏商业的角度，Waymo和Uber的商业模式有什么区别，那我们先进入第一部分，作为乘客的角度，就张骁其实平时经常打Waymo，这也是邀请他，对给大家一个就是背景。",
+   "s_en": "I know Waymo's been expanding like crazy lately — expanding like crazy; the team is growing and its cities are growing too. So in this episode we want to talk about whether Waymo can actually replace Uber. When it comes to ride-hailing, Uber is still, at least in the US market, the undisputed king — mention getting a ride and everyone thinks of Uber. But as there are more and more Waymos on the road and self-driving gets more widespread, we wanted to explore in this episode whether Waymo can really replace Uber. We'll mainly look at it from two angles: first, as passengers — our own experience; second, the more business angle — what's the difference between Waymo's and Uber's business models. Let's start with part one, the passenger angle. Zhang Xiao actually takes Waymo all the time, which is why I invited him — just to give everyone some background.",
+   "spk": "A"
+  },
+  {
+   "t": 217.1,
+   "s": "我一般一周能打到个，一周能做八到十次Waymo，那你是Waymo的这个铁粉。",
+   "s_en": "I usually take about — I can take eight to ten Waymo rides a week. So you're a real Waymo die-hard.",
+   "spk": "B"
+  },
+  {
+   "t": 223.2,
+   "s": "我是对我算是铁粉。",
+   "s_en": "Yeah, I'd say I'm a die-hard.",
+   "spk": "A"
+  },
+  {
+   "t": 225.7,
+   "s": "你一般是从哪里打到哪里？",
+   "s_en": "Where do you usually ride from and to?",
+   "spk": "B"
+  },
+  {
+   "t": 228.1,
+   "s": "我一般就是从家打到公司。",
+   "s_en": "Usually from home to the office.",
+   "spk": "A"
+  },
+  {
+   "t": 230.1,
+   "s": "主要就是通勤，对其实就是通勤。",
+   "s_en": "Mainly commuting — right, basically commuting.",
+   "spk": "B"
+  },
+  {
+   "t": 232.3,
+   "s": "那你这个路程一般是多长时间？",
+   "s_en": "And how long is that trip usually?",
+   "spk": "A"
+  },
+  {
+   "t": 234.9,
+   "s": "20分钟吧，然后时长越长，我觉得越享受，就反而，反而我觉得就是在Waymo上，你多做做的越久，就感觉越舒服，就我反而甚至我会愿意，他在路上多堵一会儿。",
+   "s_en": "About 20 minutes. And the longer it takes, the more I enjoy it — actually, the longer I sit in a Waymo, the more comfortable it feels. I'd even be happy for it to sit in traffic a little longer.",
+   "spk": "B"
+  },
+  {
+   "t": 247.3,
+   "s": "我知道你非常喜欢坐Waymo，然后在Waymo和Uber的选择，你肯定也是无脑选Waymo，所以就想问一下，你喜欢Waymo什么点，让你愿意在Waymo上读，对对对。",
+   "s_en": "I know you love riding Waymo, and between Waymo and Uber you'd obviously pick Waymo without a second thought. So I wanted to ask — what do you like about Waymo that makes you willing to sit in traffic in it? Right.",
+   "spk": "A"
+  },
+  {
+   "t": 259.2,
+   "s": "但大家首先我得说一下，说到无人车，肯定第一个价格是很大的一个因素，Waymo它只有一个在，比如说像上班点，它的价格攀升实在是太大，比如说正常一个一段行程，没有高峰的话，可能也就十六十七块，贵的话甚至都能到四十多块钱。",
+   "s_en": "Well, first I should say — when it comes to driverless cars, the first big factor is definitely price. The thing with Waymo is that at times like the commute rush, its prices surge way too much. For a normal trip with no peak pricing it might be 16 or 17 dollars, but when it's pricey it can even hit 40-something dollars.",
+   "spk": "B"
+  },
+  {
+   "t": 274.8,
+   "s": "你说Waymo吗？",
+   "s_en": "You mean Waymo?",
+   "spk": "A"
+  },
+  {
+   "t": 275.5,
+   "s": "对Waymo主要是必须得错峰，Uber跟Waymo对比，在没有那么离谱的上班高峰期的情况下，那我绝对会选Waymo，我们先来总结一下价格这个事情。",
+   "s_en": "Yeah, with Waymo you basically have to avoid peak times. Comparing Uber and Waymo when it's not that crazy rush hour, I'd absolutely pick Waymo. Let's sum up the price point first.",
+   "spk": "B"
+  },
+  {
+   "t": 285.8,
+   "s": "Waymo在体感上，无论是高峰期还是非高峰期，比Uber都是要贵一些的，就是有一个叫做Obi的机构，它统计了25年年底到26年年初，这么期间段的一个数据，然后对比下来的话，Waymo的平均价格，大概要比Uber贵12.7%，听着也正常。",
+   "s_en": "In terms of how it feels, Waymo is a bit more expensive than Uber whether it's peak or off-peak. There's a firm called Obi that compiled data from late 2025 to early 2026, and comparing the two, Waymo's average price is about 12.7% higher than Uber's — which sounds about right.",
+   "spk": "A"
+  },
+  {
+   "t": 303.1,
+   "s": "对。",
+   "s_en": "Right.",
+   "spk": "B"
+  },
+  {
+   "t": 303.4,
+   "s": "但我觉得从消费者的角度，就我自己，在一些时间段稍微看了一下，我觉得Waymo和Uber整体来讲，可能是贵了20%，那我们先抛开价格不讲，就是聊一下你在坐Waymo的乘坐体验，那我乘坐体验这方面。",
+   "s_en": "But from a consumer's point of view, from what I've seen myself at certain times, I'd say overall Waymo is maybe 20% more expensive than Uber. But let's set price aside for now and talk about your riding experience in a Waymo. On the ride experience—",
+   "spk": "A"
+  },
+  {
+   "t": 319.4,
+   "s": "我必须得疯狂的夸Waymo了，因为就是首先，Waymo给大众用的第一台车是捷豹，那辆车真的坐的好舒服，那辆车就是算是非常高的，也很贵，Waymo的第二代车是它那个极氪（Zeekr），那辆车是专门从我们国内运过来的，它看着有点丑萌丑萌的，挺可爱的这个设计。",
+   "s_en": "I have to gush about Waymo. First of all, the first car Waymo rolled out for the public was the Jaguar, and that car is really comfortable to sit in — it's quite high-end and expensive. Waymo's second-generation car is the Zeekr, which was shipped over specially from China; it looks kind of ugly-cute, and I think the design is pretty adorable.",
+   "spk": "B"
+  },
+  {
+   "t": 339.3,
+   "s": "确实挺可爱的。",
+   "s_en": "It is pretty cute.",
+   "spk": "A"
+  },
+  {
+   "t": 340.2,
+   "s": "而且是专门为了无人驾驶而设计的车，并且它是这种就是滑动门开启，车型来说的话，不得不说Waymo的车确实都是豪华车，比起你uber的车，第二个我觉得是隐私性，你一个人去坐Uber，总感觉要不要跟司机唠两句，我觉得这是一个很大的痛点，我其实不太喜欢跟司机聊天，因为他有可能是一个墨西哥司机，或者说很不一样的司机，我觉得没啥可聊，这个场合下我就不太爱说话，如果他和我聊天的话，我觉得挺困惑的，然后第三点我觉得这个是Waymo它管控的更好，有的时候打车的时候，哇你一进那个车，它司机哇整辆车都是有味儿，舒适度你并没有一个统一，其实我今天也打了一两次Uber，它那个车是座椅一直在响，一直一边开一边响，因为它很老旧，我感觉可能是十年前的车型，然后它的那个真皮座椅，那个皮已经裂开了，或者有些车它就很臭，它很臭，我一玩手机就超级想吐，就是很不舒服的那种感觉，所以Uber有很多车，我觉得质量其实真的很一般，Waymo它每一辆车，是会固定去一个清理站，小细节就是Waymo，它那个安全带，你拉下来会有香味，上车第一件事是安全带，你一上车，马上给你这个香味，就感觉心情舒适，是的，它很注意这些东西，对，我很喜欢Waymo的一个功能，就是你可以在里面，放你的音乐和播客，就是你是整个空间，都可以当成自己的空间，是的，这个真的很酷，它会自动连你的YouTube Music，你可以选择YouTube Music Spotify，你可以自己选择连你的账号，但如果你不想选择连，还想听歌的话，它会有一些提前设定的一些歌单，然后这些歌单很巧妙的，我觉得它真的是比较对大众的口，对对对。",
+   "s_en": "And it's a car designed specifically for self-driving, with sliding doors. In terms of the vehicles, I have to say Waymo's cars really are all luxury cars, compared to Uber's. The second thing for me is privacy. When you take an Uber alone, you always feel this pressure — should I chat with the driver? I think that's a big pain point. I don't really like chatting with the driver, because he might be a Mexican driver, or some very different kind of driver, and I feel like there's nothing to talk about; in that situation I don't like talking, and if he chats with me I feel kind of awkward. The third point is that Waymo controls things better. Sometimes when you get a ride — ugh, you get in and the driver, the whole car smells, and the comfort level isn't consistent. Actually I took an Uber once or twice today too, and the seats kept creaking, creaking the whole drive, because it was really old — probably a model from ten years ago — and the leather seats were cracked. Or some cars just stink, really stink, and the moment I look at my phone I feel super nauseous — a really uncomfortable feeling. So Uber has a lot of cars whose quality is honestly pretty mediocre. Waymo sends every car to a cleaning station on a regular schedule. A small detail: with Waymo, when you pull down the seatbelt it's scented — the first thing you do getting in is the seatbelt, and the moment you get in it gives you this scent, and you just feel relaxed. Yes, it pays attention to these things. Right. One Waymo feature I love is that you can play your own music and podcasts inside — the whole space can be treated as your own. Yes, that's really cool. It'll automatically connect to your YouTube Music; you can choose YouTube Music or Spotify, connect your own account. But if you don't want to connect and still want music, it has some preset playlists, and those playlists are cleverly done — I think they really suit mainstream tastes. Right.",
+   "spk": "B"
+  },
+  {
+   "t": 442.4,
+   "s": "我觉得Uber有时候，你会被迫听司机的摇滚音乐，那就会难受，或者就是我在国内坐网约车的话，有时候司机就会当着你的面，跟他的亲戚打电话，他要用那个方言，然后非常的大声，那体验就会很差，Uber可能你确实也可以。",
+   "s_en": "I feel like with Uber you're sometimes forced to listen to the driver's rock music, which is uncomfortable. Or back in China taking a ride-hail, sometimes the driver will make a phone call to a relative right in front of you, in a dialect, really loudly, and the experience is terrible. With Uber you can, I suppose—",
+   "spk": "A"
+  },
+  {
+   "t": 461.0,
+   "s": "向司机去投诉啊什么什么的，但我觉得大部分人，你也不是特别想，怎么样给他留个差评什么的，毕竟大家也都是出来混，这个都是，他有一个人的因素，对，但是Waymo，我但凡我觉得，这辆车上哪里有问题，我随时可以给他，在车内跟他客服打个电话，我觉得这辆车，这里不舒服，那里不舒服，可能有的时候，我会觉得车里空气差了，我就跟他客服说，他还送我代金券。",
+   "s_en": "—complain to the driver and all that, but I think most people don't really want to leave him a bad review or whatever — after all, everyone's just out there making a living, there's a human factor. Right. But with Waymo, the moment I feel something's wrong with the car, I can call their customer service from inside the car anytime. I'll say this part of the car isn't comfortable, that part isn't — sometimes I'll feel the air in the car is bad — and I just tell their customer service, and they even send me a voucher.",
+   "spk": "B"
+  },
+  {
+   "t": 485.7,
+   "s": "其实你刚才说的那些，私人化的服务，传统的一种定制式的司机，或者说有专门，受过统一化训练的司机，他可能是可以提供这样的服务的，但是Uber之所以做这么大，大家都有车，大家随时都可以来，是的。",
+   "s_en": "Actually those personalized services you mentioned — a traditional custom-style driver, or drivers who've had standardized training — could probably provide that. But the reason Uber got so big is that everyone has a car and can come anytime. Yes.",
+   "spk": "A"
+  },
+  {
+   "t": 500.2,
+   "s": "他就没有办法每个司机都。",
+   "s_en": "It has no way to make every driver—",
+   "spk": "B"
+  },
+  {
+   "t": 502.3,
+   "s": "比如说统一培训，因为司机不算是Uber真正的员工，他就是一个，可能是second job，可能是一个兼职，就打卡上班，灵活就业，他有没有做到规范化合同，是的是的是的。",
+   "s_en": "—go through standardized training, for instance, because drivers aren't really Uber's employees. It's a second job for them, maybe a side gig — clock in, flexible work — whether or not they follow a standardized contract. Right, right, right.",
+   "spk": "A"
+  },
+  {
+   "t": 514.2,
+   "s": "我觉得还有一点，刚才你说不同的车型，新的车型，乘客的体验真的很好，确实。",
+   "s_en": "I think there's another point — the different car models you mentioned. The new model really gives passengers a great experience, for sure.",
+   "spk": "B"
+  },
+  {
+   "t": 519.7,
+   "s": "我觉得捷豹那一款。",
+   "s_en": "I think the Jaguar one—",
+   "spk": "A"
+  },
+  {
+   "t": 520.6,
+   "s": "因为我有几次都坐前面，我觉得有点挤，新的极氪那辆车的空间太大了，对 这是太省了。",
+   "s_en": "Because I've sat up front a few times and felt a bit cramped. The new Zeekr has so much space — yeah, it's so roomy.",
+   "spk": "B"
+  },
+  {
+   "t": 527.4,
+   "s": "你是在一个普通的车上，不可能看到，那么舒适的一个空间，几乎就是坐高铁，我给大家举个例子，就是坐在后排的时候，你可以完完全全的，把一个最大的那种行李，整个行李箱平着放，对 所以它的一个优点，就是它可以做到为乘客设计，对，其实这样的体验，我知道有一些超级豪华车，它可能是为老板设计的，就是老板一般是坐后排的，它的后排体验是很舒适的，司机体验可能不好，然后有另外一种豪华车呢，它是驾驶体验，比如说飙车呀，跑车呀，它是为司机而设计的，Waymo都是统一车型，它就是可以真正做到，用户你只要花个几十块钱，就能做到老总的舒适体验，嗯 确实确实。",
+   "s_en": "In an ordinary car you'd never get such a comfortable space — it's almost like riding the high-speed rail. Let me give an example: when you sit in the back, you can lay a full-size suitcase completely flat. Right, so one of its advantages is that it can be designed for the passenger. Right. Actually, I know some super-luxury cars that are designed for the boss — the boss usually sits in the back, so the back seat is very comfortable but the driver's experience might not be great. And there's another kind of luxury car built around the driving experience — like for speeding, sports cars — designed for the driver. Waymo uses one standard model, so it can truly deliver: as a user, you just spend a few tens of dollars and get the comfort of a CEO. Yeah, exactly, exactly.",
+   "spk": "A"
+  },
+  {
+   "t": 569.6,
+   "s": "还有一点我印象很深刻的，就是它的私人化，就是刚才其实说到，音乐可以播你的音乐，除此之外呢，我留意到两个点，一个是那个，新的那个车，它上面可以打你的名字，的缩写，对。",
+   "s_en": "There's another thing that really stuck with me — the personalization. I mentioned music, that you can play your own music. Besides that, I noticed two things. One is that the new car can display the initials of your name, right.",
+   "spk": "B"
+  },
+  {
+   "t": 581.0,
+   "s": "而且你一进车。",
+   "s_en": "And the moment you get in—",
+   "spk": "A"
+  },
+  {
+   "t": 581.9,
+   "s": "它也会说，哈喽，叉叉叉，而且我有个朋友，他的Waymo app是中文，他进去，其实就是显示的是中文，对，他可以支持多语言，多语众，有个小彩蛋啊，如果你周五的话，他会跟你说，Happy Friday，还有个小彩蛋，然后，对，在世界无人车日，他还会跟你，有一个特殊小彩蛋，让我想的是Google Search，它每天，对我就说这个很Google，对。",
+   "s_en": "—it'll say 'Hello, so-and-so.' And I have a friend whose Waymo app is in Chinese, so when he gets in it actually displays in Chinese. Right, it supports multiple languages. There's a little easter egg — on Fridays it says 'Happy Friday' to you. And another easter egg — on World Autonomous Vehicle Day it gives you a special little easter egg. It reminds me of Google Search, which every day — right, I just think it's very Google. Yeah.",
+   "spk": "B"
+  },
+  {
+   "t": 605.8,
+   "s": "但是同时呢，这个也是你Uber是没有办法做的，它但凡要做一个个性化的东西，它就像所有的Uber司机去传达，就非常的难，对我来讲。",
+   "s_en": "But at the same time, this is something Uber can't do. The moment it wants to do something personalized, it's like it has to convey it through every single Uber driver, which is really hard. To me—",
+   "spk": "A"
+  },
+  {
+   "t": 615.3,
+   "s": "它做一个这样的东西就非常的简单，而且我觉得很开心，就感觉我买了这个时间段的这个车，我的乘车体验，可以完全根据我个人的喜好，我是一个贵宾的那种感觉，就很确实，除了个性化之后。",
+   "s_en": "For it, doing something like this is really simple. And I feel happy — like I bought this car for this block of time, and my ride experience can be fully tailored to my personal preferences; I feel like a VIP. Yeah, for real. Beyond personalization—",
+   "spk": "B"
+  },
+  {
+   "t": 629.0,
+   "s": "还有几点我想，谈一个是等待时间的事情，对。",
+   "s_en": "There are a few more things I want to bring up — one is the matter of wait time. Right.",
+   "spk": "A"
+  },
+  {
+   "t": 633.8,
+   "s": "等待时间，我觉得这一方面，确实Waymo没有Uber做的好，可能也是为什么，我九成打车的次数的里面，我应该都是提前预约，我自己的体验是，Uber一般能三五分钟，就能到家门口，然后Waymo的话，可能要七八九十分钟，等待时长，本质上就是。",
+   "s_en": "Wait time — in this respect Waymo really isn't as good as Uber, which is probably why 90% of my rides are booked in advance. In my own experience, Uber can usually get to my door in three to five minutes, whereas Waymo might take seven, eight, nine, ten minutes. Wait time fundamentally comes down to—",
+   "spk": "B"
+  },
+  {
+   "t": 653.3,
+   "s": "一个是看它调度能力，第二个就是它到底有多少车，这个在车辆数量上，Waymo现在肯定没办法跟Uber比，但足够多的车，也会带来新的问题，就它的空驶怎么控制，这是一个很好的问题。",
+   "s_en": "—one, its dispatching ability, and two, how many cars it actually has. In terms of fleet size, Waymo definitely can't compare to Uber right now. But having enough cars brings new problems too — like how to manage the empty cruising. That's a great question.",
+   "spk": "A"
+  },
+  {
+   "t": 665.5,
+   "s": "因为我个人觉得，Waymo现在其实，有挺高的空驶率，对具体看时段，但是确实，你不是高峰期的时候，空驶率应该是非常高的，还有一个点，是上下车的体验，Waymo的上下车，其实做的没有Uber好，因为它没有办法，点到一个，就是如果你点那个点，它有一点冷门的话，它可能只能去到大街上，或者某一个点，然后或者你下车的点，它也没有办法，就那个拐角给我停，就这个我个人，它的上下车，就是到某一个特定点的体验，还没有Uber强，从自动驾驶的角度，这也是技术上比较难实现的一点，你坐Waymo这么久。",
+   "s_en": "Because personally I think Waymo actually has a pretty high empty-cruise rate right now — well, it depends on the time slot, but off-peak the empty-cruise rate should be very high. There's another point — the pickup and drop-off experience. Waymo's pickup and drop-off actually isn't as good as Uber's, because it can't pull right up to a spot — if the spot you pick is a bit out of the way, it might only be able to go to the main street, or some particular point. And your drop-off point — it can't just stop for you right at that corner. Personally, its pickup/drop-off experience at a specific point still isn't as strong as Uber's. From a self-driving standpoint, that's also one of the harder things to achieve technically. You've ridden Waymo for so long—",
+   "spk": "B"
+  },
+  {
+   "t": 703.7,
+   "s": "有什么比较有意思的，小故事可以分享，这个当时跟你打网球的时候。",
+   "s_en": "—do you have any interesting little stories to share? Like that time when we were going to play tennis—",
+   "spk": "A"
+  },
+  {
+   "t": 707.2,
+   "s": "那辆Waymo车，我不知道它是程序出了啥问题，反正就从我家面前，直接开过去，然后让我挑了辆新车，我们可以讲一下那个情景，就是我们在一个，比较窄的一个路里面吧，他从外面那个大路经过了之后，他理应是要掉头，转进来接我们的，但是他没有掉头，直接开过去了，如果是人类司机的话，他可能自己转个头就过来，可能就延迟一两分钟，但是我们看到那辆车是，自己首先兜了好久之后，他的那个等待时长，从一分钟两分钟，变到十分钟二十分钟，到后面之后，他就干脆系统就放弃了，就给我们派了台新车，所以整体还等了好一会儿，等了十几二十分钟，当然那次应该是，我打了一百多次，仅有一次，我比较有意思的一个故事，就是上次我在下车之后，才发现我把外套落在车里了，然后当时就很着急，就想车已经被开走了，我这个要到下一个乘客怎么办，然后就想customer service什么什么的，然后后面就发现，从那个app上看，车还在原地等，所以我们就折回去去拿，然后那个车还在那里，外套也还在那里，这个其实我听了一个，就是他们CEO的播客，好像他们的确是有一些模型去检测，你到底，肯定是有的，落东西的，如果落了它可能，如果落了其实它是这样的，如果你落的话，你关门的那一瞬间，它反而会给你个车外语音播报，它会跟你说，你已经落了什么东西了，对。",
+   "s_en": "That Waymo — I don't know what went wrong with its program, but it just drove right past the front of my house, and then had me pick a new car. Let me describe the scene: we were on a fairly narrow road. After it came off the big road outside, it was supposed to make a U-turn and come in to pick us up, but it didn't U-turn — it just drove straight past. If it were a human driver, he'd probably just turn around and come, maybe a one- or two-minute delay. But the car we saw first circled around for a long time, and its wait time went from one or two minutes to ten, twenty minutes, and eventually the system just gave up and dispatched a new car for us, so overall we still waited quite a while — ten or twenty minutes. Of course, out of the hundred-plus rides I've taken, that was the only time. Another interesting story: last time, after I got out, I realized I'd left my jacket in the car. I panicked — the car had already driven off, and I thought, what happens when it goes to the next passenger? I was thinking customer service and all that. But then I saw on the app that the car was still waiting in place, so we went back to get it, and the car was still there and the jacket was still there. Actually I listened to their CEO's podcast, and apparently they do have some models to detect whether you've left something behind — they definitely do. If you leave something — actually it's like this: if you leave something, the moment you close the door it gives you an exterior voice announcement, saying, 'Hey, you've left something behind.' Yeah.",
+   "spk": "B"
+  },
+  {
+   "t": 786.8,
+   "s": "我们刚才讲了很多，就是Waymo好的点，其实我们也可以想一下，Waymo有什么不太好的点，不一定会选择高速。",
+   "s_en": "We've talked a lot about Waymo's good points — let's also think about what's not so good about Waymo. It won't necessarily take the highway.",
+   "spk": "A"
+  },
+  {
+   "t": 793.3,
+   "s": "这个事先是有个事情，之前是可以在高速上的，然后在高速上，好像出了一个小意外之后，就不让它上高速，所以好像最近都不太能上高速，如果Uber有一个司机。",
+   "s_en": "There was this thing — before, it could go on the highway, but then after some small incident on the highway they stopped letting it on, so lately it mostly can't take the highway. If an Uber driver—",
+   "spk": "B"
+  },
+  {
+   "t": 803.5,
+   "s": "出了一些小事故的话，那对整个Uber的影响不会特别大，但Waymo就是如果有一个自动驾驶的Waymo车辆，出了一个事故，它就是牵一发而动全身，可能监管就会介入，然后有新的规定，会有新的召回，新的在技术上要做一些调整，那它可能就暂时的去封闭，所以它的灵活性会差一些，这有一次比较有趣的新闻，就是去年年底的时候停电，Waymo就停在路口动不了了，它的服务就中断了18个小时，后面Waymo自己解释的原因呢，是因为系统出问题，是因为它用完了，可以用于远程协调车辆的工作人员，对对对，所有车就瞬间瘫痪了，这也就是刚才我们讲的，就是他如果有个小事情，他可能一个是对Waymo，整个公司形象，或者说监管方面是牵一发而动全身，而同时在他的服务方面，如果是断网了断电了，或者是一下子有个，有个技术上的故障，牵一发而动全身，所以Waymo可能就全程瘫痪，Waymo和Uber还有一个差距，就是我们刚才说到没有司机，它其实会带来一些坏处，比如有很多小孩，你就老人，有非常多的行李，他对于一些服务，把东西搬上去，或者说，我可能需要你帮我扶一把，或者有一些紧急情况，需要人类更加灵活地处理的时候，Waymo他能做的东西，可能只有远程，远水解不了近渴嘛，就所以对于一个司机，他承担不仅是开车，也承担了，就是传统的，还会帮你上下行李啊，而且你讲到，你坐Waymo上下班的行李，你的行李还是相对轻量的，但有时候你可能要带巨多东西，或者说要带好多小孩，就有一个他需要人类司机，来提供一个服务点的时候，那一个车他能提供的东西是有限的，我找了一些比较有趣，就大家对于无人驾驶，和对于Waymo的一个认知，比如说你愿不愿意用无人车，去接送你的孩子，我是知道我有很多同事，非常愿意的，我看了调研里面，他说30岁到44岁之间的人，62%甚至更多的人是愿意的，但是60岁以上的人，就只有13%，就是对于老年人来讲，无人驾驶不是一个，立马就很能接受的事情。",
+   "s_en": "—gets into a minor accident, it won't have a huge impact on Uber as a whole. But with Waymo, if one self-driving Waymo vehicle has an accident, it's a case of pull-one-hair-and-the-whole-body-moves — regulators might step in, there'd be new rules, maybe new recalls, new technical adjustments, and it might temporarily shut down, so its flexibility is worse. There was an interesting news story — late last year there was a power outage, and a Waymo just stopped at an intersection and couldn't move; its service was down for 18 hours. Waymo's own explanation was that the system failed because it had run out of the staff available to remotely coordinate the vehicles. Right, so all the cars were instantly paralyzed. That's exactly what we were just saying — if there's one small problem, for Waymo's company image and for regulation it's one hair pulling the whole body. And on the service side too, if the network goes down, the power goes out, or there's suddenly a technical glitch — one thing affects everything, so Waymo could be paralyzed across the board. There's another gap between Waymo and Uber — as we said, having no driver actually brings some downsides. For example, if there are lots of kids, or elderly passengers, or a lot of luggage — for services like carrying things up, or 'I might need you to give me a hand,' or some emergency that needs a human to handle more flexibly — all Waymo can do is remote support, and distant water can't put out a nearby fire. So a driver bears not just the driving but also, traditionally, helping you with your luggage. And like you said, when you take Waymo to and from work your luggage is relatively light, but sometimes you might be carrying a ton of stuff, or a bunch of kids — when you need a human driver to provide a service, what a single car can offer is limited. I found some interesting data on how people perceive self-driving and Waymo. For example, would you be willing to use a driverless car to pick up and drop off your kids? I know a lot of my coworkers are very willing. In the survey, among people aged 30 to 44, 62% or even more are willing, but among those over 60, only 13%. So for older people, self-driving isn't something they immediately accept.",
+   "spk": "A"
+  },
+  {
+   "t": 928.5,
+   "s": "这个你人类司机吧，用双眼来开车，那你Waymo，这不仅有这个视觉，你还有这个LIDAR什么的，你还能测距，那你说这个，你不管怎么样，人家能够监测到的数据，就是比你人类要多，那我应该还是更相信他的，对。",
+   "s_en": "Well, a human driver drives with just two eyes, but a Waymo not only has vision, it also has LIDAR and so on — it can measure distances. So no matter what, the amount of data it can monitor is more than you as a human, so I'd be inclined to trust it more. Yeah.",
+   "spk": "B"
+  },
+  {
+   "t": 945.5,
+   "s": "但我觉得这是两个层面，一个是技术层面，你可以说，所有的这些自动驾驶模型，都可以接近，或逼近，或者比真人更加好，但第二个是，大众信任的层面，就大众教育，以及接受他要需要的时间，先会更加长，确实，另外关于有没有司机，还有一点就是，小费的事情，其实Uber上，大概只有28%左右的trip，才有，给小费，小费呢，占司机可能10%左右的收入，60%的Uber user，是从来都不给小费的，可能只有1%的人，每次都给，而且现在其实是Uber，你做完了之后，然后我下次打开那个app，它就会提醒，能不能给上一次给小费，对对对，其实Uber很早期的时候，其实非常抵制小费这个功能，这样子啊。",
+   "s_en": "But I think there are two levels. One is the technical level — you can say all these self-driving models can approach, or get close to, or even be better than a real person. The second is the level of public trust — educating the public and getting them to accept it will take a longer timeline. True. Also, on the whole driver-or-not thing, there's the matter of tips. On Uber only about 28% of trips actually get a tip, and tips make up maybe 10% of a driver's income. 60% of Uber users never tip, and maybe only 1% tip every time. And now with Uber, after you finish a ride, the next time I open the app it reminds me — can you tip for last time? Right. Actually in Uber's early days it strongly resisted the tipping feature. Huh, is that so.",
+   "spk": "A"
+  },
+  {
+   "t": 985.4,
+   "s": "其实我作为乘客，我是不喜欢给小费的，我觉得我坐车，已经给了你一次钱了，为什么我还再给，有小费这东西，其实有的时候，你也会觉得，毕竟司机也是个人，对吧，你总觉得，那我要不要给他点小费，但说实话，对Waymo就完全没有这种感觉了，对。",
+   "s_en": "Actually as a passenger I don't like tipping — I feel like I already paid once for the ride, so why would I pay more? With tips, sometimes you also feel, well, the driver is a person too, right, and you keep thinking, should I give him a little tip? But honestly, with Waymo there's none of that feeling at all. Right.",
+   "spk": "B"
+  },
+  {
+   "t": 1003.2,
+   "s": "Waymo说你不需要去思考这个事，对。",
+   "s_en": "With Waymo you don't need to think about it. Right.",
+   "spk": "A"
+  },
+  {
+   "t": 1005.3,
+   "s": "完全不用思考，其实这个还是挺开心的，还有一个就是，我在Waymo上，我可以随时打开电脑，然后继续上班，Waymo它却开得非常平缓，其实在Uber上坐车，感觉是很累的，很累的，坐车那个时候，我觉得我不能思考太多东西，我只能听一下音乐，这样子，对。",
+   "s_en": "No need to think at all, which is actually pretty nice. One more thing — in a Waymo I can open my laptop anytime and keep working. Waymo drives very smoothly, whereas riding in an Uber feels exhausting — really exhausting. When riding I feel like I can't think too much, I can only listen to some music. Right.",
+   "spk": "B"
+  },
+  {
+   "t": 1021.7,
+   "s": "所以总结一下，从乘客的角度，这种规范化的，更加像乘客的这种，舒适的体验，并且他可能大人的名字，或者有听自己的音乐，私密的空间，吸引到了很多，比较愿意尝鲜的用户，虽然说Waymo的价格稍微高一些，我们都还是愿意为它付费，我问了所有的朋友，他们都说，如果Waymo和Uber，是一个价格的话，他们一定会，毫不犹豫地选择Waymo，所以从乘客的体验上，我们觉得Waymo，已经可以代替Uber了，只是我觉得价格。",
+   "s_en": "So to sum up, from the passenger angle: this standardized, more passenger-centric, comfortable experience — plus displaying your name maybe, or listening to your own music, a private space — has attracted a lot of early-adopter users. Even though Waymo is a bit more expensive, we're still willing to pay for it. I asked all my friends, and they all said if Waymo and Uber were the same price, they'd pick Waymo without hesitation. So on the passenger experience, we think Waymo can already replace Uber. It's just that price—",
+   "spk": "A"
+  },
+  {
+   "t": 1052.6,
+   "s": "是大家，大部分人所的concern，以及它的车辆的数量，的确没有那么多，所以在所有，更广泛的一些使用场景，比如说更高峰期的时候，Waymo还没有那么好，但是我们相信一个，更加灵活的，这无人驾驶的未来，对 确实。",
+   "s_en": "—is most people's concern, and the number of vehicles really isn't that large, so in all the broader use cases — say during busier peak times — Waymo isn't quite there yet. But we believe in a more flexible, driverless future. Yeah, for sure.",
+   "spk": "B"
+  },
+  {
+   "t": 1070.4,
+   "s": "那我们就进入到第二部分，就是商业的角度，Waymo到底能不能代替Uber，我们先想第一个点，就是Uber和Waymo，从商业的角度，他们最本质上的区别是什么，他们都是打车业务。",
+   "s_en": "So let's move into part two, the business angle — can Waymo really replace Uber? Let's think about the first point: from a business perspective, what's the most fundamental difference between Uber and Waymo? They're both ride-hailing businesses.",
+   "spk": "A"
+  },
+  {
+   "t": 1084.5,
+   "s": "更传统一点形态，就是那种的士的业务，有没有一个人在开车这事，只是一个技术上的区别，而不是他business上的区别。",
+   "s_en": "In a more traditional form, it's the taxi business. Whether or not there's a person driving is just a technical difference, not a difference in their business.",
+   "spk": "B"
+  },
+  {
+   "t": 1093.4,
+   "s": "就他商业上最本质的区别，就是谁拥有这个车，Uber它是一个平台，他本质上不拥有任何的车，所以这些Uber司机，只是相当于来这个平台上接单，并且用自己的车和时间去载客，然后平台通过抽成来赚钱，和所有的这种，类似平台型的企业一样，它的边际成本，其实是非常低的，也就是说平台搭好了之后，他来的司机越多，然后大家乘客越多，他就越赚钱，对于Uber来讲，我看了他最新的财报，他一单的流水，平均下来是15块钱，就每个trip，乘客可能要给15块，这15块里面呢，有11块钱给了司机或者餐厅，Uber还有自己的这个送餐业务，但是Uber自己确认的收入是3块7，但是在3块7里面，他同时还要支付像保险呀，什么payment的手续费，研发营销等等管理这些，最后平均下来，落到Uber口袋里面只有5毛钱，也就是说一单15块钱的生意，Uber最后只能赚5毛钱，这真的吗？",
+   "s_en": "The most fundamental business difference is who owns the car. Uber is a platform — it essentially doesn't own any cars, so Uber drivers are basically just coming onto the platform to take orders, using their own cars and time to carry passengers, and the platform makes money by taking a cut. Like all platform-type businesses, its marginal cost is very low — once the platform is built, the more drivers come and the more passengers come, the more it earns. For Uber, I looked at its latest earnings: the average gross per order is about 15 dollars — per trip, the passenger might pay 15 dollars. Of that 15, about 11 goes to the driver or the restaurant — Uber also has its own food delivery business — but Uber's own recognized revenue is 3.7 dollars. And out of that 3.7 it still has to pay for things like insurance, payment processing fees, R&D, marketing, management and so on, and in the end what lands in Uber's pocket on average is just 50 cents. In other words, on a 15-dollar order, Uber only makes 50 cents. Really?",
+   "spk": "A"
+  },
+  {
+   "t": 1154.8,
+   "s": "真的。",
+   "s_en": "Really.",
+   "spk": "B"
+  },
+  {
+   "t": 1155.2,
+   "s": "这我还真没想到。",
+   "s_en": "I honestly wouldn't have guessed that.",
+   "spk": "A"
+  },
+  {
+   "t": 1157.0,
+   "s": "但Uber它其实是一个非常非常赚钱的公司。",
+   "s_en": "But Uber is actually an extremely profitable company.",
+   "spk": "B"
+  },
+  {
+   "t": 1160.6,
+   "s": "它就是靠这五毛钱，就靠它规模，它的现金流其实很大的，所以这就是Uber赚钱的一个整体逻辑，对于Uber来讲，它要赚更多钱，它的目标就是有更多的trip，更多trip就需要更大的网络，然后更多的司机，而在网络在扩大的时候，司机是承担了所有的车辆的维护成本，折旧成本，服务成本，以及空置闲置的成本，另外就是Uber，我们刚才说了，Uber司机不算是Uber就是员工，Uber他现在，如果你把所有Uber司机都当成Uber员工，Uber会变成一个巨无霸公司，他现在平台可能有1000万的活跃的司机，就非常的可怕，但是他在，那他自己的员工其实很少，少到什么程度呢，就是他有3万多个员工，但是他有1万多个城市，也就是说一个城市凝聚下来的话，就有3个Uber员工在管，其实理论上你，你 scale 到其他城市，倒也不是什么难事，对所以对于Uber来讲，它的边际成本很低，对对对，然后Waymo相反，它的运营逻辑是，它拥有所有的车辆，也就是说它每一单的钱，它百分之百都可以拿到，像Uber我们算了一下，15块钱只能拿3块，但是Waymo可以拿到所有，并且它还贵20%，它不需要给任何人抽成，但它的问题就是，它的成本非常非常的高，刚才讲了，首先你要购买这个车，我们说捷豹的那个车，可能是17万5美元一台，其中车可能是七八万，然后你加上传感器，加上各种，对对对，传感器贵，然后可能要十万，这就是十几万美金，这可能算下来，就是一百多万人民币了，然后最近换到，这个第六代的极氪，它外界的估算，在五万到八万美元之间，首先买一辆车就很麻烦，买完车你还要计算，自动驾驶，这个技术研发的成本，你想想，从十年前到现在，就是自动驾驶，这个可能是十年，十年新起的，到现在它要投入的，所有的科研的成本，然后卡的成本等等等等，然后要到现在，它是海量的，这些所有的成本，都要Waymo本身去承担，Waymo的每一单收入高20%，但它的成本可能高了无数倍，就相比起Uber来讲，就它要现在，afford它一个trip，它的成本是非常非常不一样，同时除了它早期的这些研发，买车的成本等等，Waymo还要承担折旧的成本，比如说车坏了老了维修了，要更新换代，这个其实在商业上，是蛮常见的一个逻辑，假设我们是一家，拥有冰淇淋店的公司，那所有的设备，它是会折旧的，比如说五年十年一个时间段，那每年其实你可以算出来，它要折旧的那个钱有多少，那在Uber端的话，这个车肯定全部是个人承担，而且你太破的话，大家不满意。",
+   "s_en": "It relies on that 50 cents, and on its scale — its cash flow is actually huge. So this is Uber's overall logic for making money: for Uber to earn more, its goal is to have more trips, and more trips need a bigger network and more drivers. And as the network expands, the drivers bear all the vehicle maintenance costs, depreciation, service costs, and idle/vacancy costs. Also, as we said, Uber drivers aren't Uber employees. If Uber counted all its drivers as employees, it would become a behemoth — it might have 10 million active drivers on the platform now, which is terrifying. But its actual headcount is very small. How small? It has about 30,000-plus employees but over 10,000 cities, which means per city it works out to about three Uber employees managing it. In theory, scaling to another city isn't really that hard. So for Uber, its marginal cost is very low. Right, right. Waymo is the opposite — its operating logic is that it owns all the vehicles, so it keeps 100% of the money from every order. With Uber we figured a 15-dollar order only nets 3, but Waymo gets all of it, and it's 20% more expensive on top, and it doesn't have to give anyone a cut. But its problem is that its costs are extremely high. As I said, first you have to buy the car — the Jaguar might be 175,000 dollars each, of which the car itself is maybe 70,000-80,000, and then you add sensors and all kinds of hardware — right, sensors are expensive — maybe another 100,000, so that's 100-something-thousand dollars, which works out to over a million RMB. And recently switching to the sixth-generation Zeekr, outside estimates put it at between 50,000 and 80,000 dollars. First, just buying a car is a hassle. After buying the car you still have to account for the R&D cost of the self-driving technology. Think about it — from ten years ago to now, self-driving has maybe risen over roughly ten years, and all the research costs it's had to pour in up to now, plus the cost of the chips and so on — by now it's enormous, and all of these costs have to be borne by Waymo itself. Waymo's revenue per order is 20% higher, but its costs might be countless times higher. Compared to Uber, the cost for it to afford a single trip right now is vastly different. Besides its early R&D and the cost of buying cars, Waymo also has to bear depreciation — like when a car breaks down, ages, needs repair, needs replacing. This is actually a pretty common logic in business. Say we're a company that owns an ice-cream shop — all the equipment depreciates, say over a five- or ten-year span, so each year you can calculate how much depreciation costs. On the Uber side, the car is of course entirely borne by the individual, and if it's too beat-up people won't be happy.",
+   "spk": "A"
+  },
+  {
+   "t": 1320.8,
+   "s": "我还挺好奇Waymo，你有数字吗，没有。",
+   "s_en": "I'm actually curious about Waymo — do you have numbers? No.",
+   "spk": "B"
+  },
+  {
+   "t": 1323.8,
+   "s": "因为Waymo，也没有公开，并入了谷歌里面，它在财报上面比较隐晦，所以我没有查到什么数据，所以Waymo，你要想象一下，无论是折旧还有它运营，是我们刚才说到，它要给安全带喷香水，它给你清理的非常的干净，而我们说的所有统一化的东西，它肯定还是有巨大的人力去支持的，除此之外，还有那种远程操控的那些人，所以这些所有一台车平均下来，就配备的服务团队也是非常庞大的。",
+   "s_en": "Because Waymo doesn't disclose them — it's folded into Google, and it's pretty vague in the earnings reports, so I couldn't find much data. So with Waymo you have to imagine — whether it's depreciation or operations. As we said, it sprays perfume on the seatbelts, cleans the car spotless, and all the standardized things we mentioned definitely still require huge amounts of labor to support. On top of that there are the people doing remote operation, so on average, per car, the service team it's equipped with is also very large.",
+   "spk": "A"
+  },
+  {
+   "t": 1352.2,
+   "s": "我觉得还有一点你没有说到的，就是Waymo在路上的空驶率，我搜到一个数据，Waymo的空驶率大概是44%，说如果Waymo的车很多的话，对于乘客来讲会很方便，你一下就可以打了很多的车，并且调度会很好，是的。",
+   "s_en": "I think there's another point you didn't mention — Waymo's empty-cruise rate on the road. I found a figure: Waymo's empty-cruise rate is about 44%. If Waymo has lots of cars, it's convenient for passengers — you can get a ride right away, and dispatching works well. Yes.",
+   "spk": "B"
+  },
+  {
+   "t": 1365.1,
+   "s": "但是同时这个成本对于Waymo来讲是巨大的，比如说他要把现在车翻一倍，他买车就要翻一倍的钱，他运营可能要翻一倍的人，然后在这个情况下，他还要总有那么一些时间段，他是接不到人的，就非高峰期，比如大晚上大家是开还是不开呢，如果你停的话停在哪里，停到一个停车场，这整体的运营又是一笔支出，这里所有支出，任何一毛钱都是Waymo在承担，也就是说它scale up来讲，它是非常花钱的，Waymo它本身可能更多像是，大家对于physical intelligence的一种期待，所以它本身这个公司，本身这个业务就已经是很大的噱头了，但这个其实是我想讲的第二个点，就是Waymo和Uber，它们本质上是同一个生意，就是打车这一件事情，那打车这个市场，假设这个蛋糕是不变的情况下，大家的需求是相对稳定的情况下，它的想象空间其实并不是无限的，记得我是听过他们CEO是有说的，就是Waymo最终的愿景可能还是说，大家都能有无人车，它可能之后为比如说个人的私家车，去做一些自动驾驶的这种功能，也是挺合理的，OK 我觉得要限定一下了，我刚才的说法是在打车这个市场，不是说针对Waymo这个公司，就是说Waymo这种车，或者说这个平台的运营模式，现在来讲如果它不卖车，或者不卖它的这个自动驾驶技术的话，从打车这件事情来讲，打车市场的需求应该是有个上限的，其实可以对比一下国内，国内现在跑网约车司机非常非常多，就是各个平台加起来，而且我回国的体验是，我只要随便在一个地方站着，然后我点车，它一分钟两分钟就到了，而且它的价格非常的低廉，我觉得是因为它网约车司机的供给，已经饱和到了一定程度了，然后大家的需求，已经不会就是出现一个非常显著的增长了，在这个情况下，把网约车变成纯无人驾驶，它不一定能把这个蛋糕，能翻多少倍，那本质上，他们其实还是在竞争，同一个市场，或者同一批人的出行的需求，另外一个。",
+   "s_en": "But at the same time, that cost is enormous for Waymo. For example, if it wants to double its current fleet, buying cars costs double, operating it might take double the people, and in that case there are still bound to be certain time slots when it can't find passengers — off-peak. Like late at night, do people drive or not? If you park, where do you park? In a parking lot — and that whole operation is another expense. Every expense here, every penny, is borne by Waymo. In other words, when it comes to scaling up, it's extremely expensive. Waymo itself is maybe more like everyone's expectation for physical intelligence, so the company and this business are already a big selling point. But this is actually my second point: Waymo and Uber are fundamentally the same business — ride-hailing. And in that market, assuming the pie stays constant and demand is relatively stable, its room for imagination isn't actually infinite. I remember hearing their CEO say that Waymo's ultimate vision might still be that everyone can have a driverless car — later it might build self-driving features for personal private cars, which is pretty reasonable. OK, I need to qualify this: what I just said is about the ride-hailing market, not about Waymo the company. I mean, with Waymo's kind of car, or this platform's operating model — as it is now, if it doesn't sell cars or sell its self-driving technology, then just in terms of ride-hailing, there should be a ceiling on ride-hailing demand. You can compare it to China: there are tons of ride-hail drivers now, across all the platforms combined. And my experience going back is that I can just stand somewhere, request a car, and it arrives in a minute or two, and the price is very cheap. I think that's because the supply of ride-hail drivers is already saturated to a certain degree, and demand isn't going to grow very significantly anymore. In that situation, turning ride-hailing fully driverless won't necessarily multiply the pie by much. So fundamentally they're still competing for the same market, or the travel demand of the same group of people. Another—",
+   "spk": "A"
+  },
+  {
+   "t": 1486.6,
+   "s": "我觉得很有趣的角度，因为我们其实还是在讲，网约车嘛，就是打车这个场景，有没有什么其他地方，可以创收，Uber比较有意思，因为我们看到它的财报，除了它每个trip本身，它有些其他创收的方式，比如说送外卖，Uber Eats，是一个，确实。",
+   "s_en": "I think another interesting angle — since we're still talking about ride-hailing, the ride scene — is whether there are other places to generate revenue. Uber is interesting here, because looking at its earnings, beyond each trip itself it has other ways to make money, like food delivery, Uber Eats — that's one. True.",
+   "spk": "B"
+  },
+  {
+   "t": 1506.4,
+   "s": "对，打车一个季度流水，大概是290亿美元，外卖是275亿美元，其实打车和送外卖，对于Uber来讲，它已经是相对，差不多一样大的，确实，一个业务了，其实还有，Uber蛮有意思的一块业务，我觉得非常值得注意，就是广告，对，广告现在业务，大概是25亿，Uber是怎么广告的。",
+   "s_en": "Right. Ride-hailing gross per quarter is about 29 billion dollars, and delivery is 27.5 billion. So for Uber, ride-hailing and food delivery are already roughly the same size — true — as businesses. And there's another Uber business that's really interesting and worth noting: advertising. Right, the ad business is now about 2.5 billion. How does Uber advertise?",
+   "spk": "A"
+  },
+  {
+   "t": 1527.1,
+   "s": "就是它手机端，可能会有些广告，可能是作为一种，就是Uber Eats上面的，给你就是花点钱，你可以让你的这个餐厅，有更大的这种曝光率，就是一个是像你说的这种，然后另外一个就是乘客端，可以感受到的一些广告，因为Uber有这样的优势，其实我们可以探讨一下，Waymo有没有这样的优势，Waymo先说做外卖吧，Waymo好像在亚利桑那，还是在哪里，就是送过一些外卖，但是他自己做，没有什么特别大的优势，因为他每一单的，我猜测他现在每一单的成本，是非常高的，然后他的价格也非常高，那送外卖，如果你的外卖费用，已经可能比你吃饭还要贵，或者差不多贵，这就实在是太离谱了，外卖是一个薄利多销的东西，所以像DoorDash，还是那种送外卖小机器人，对，Coco机器人，那个它很便宜嘛，你想想它这么小一个，它的技术或者需要的也很少，我觉得那种，而且外卖本身这个，也不会非常长途，你可能就在五英里之内，就是它可能更加适合，小型轻量的机器人，但是Waymo的话，它实在是太贵太贵了，然后你是整车等等，Waymo成本也很高，然后你想想这么豪华的一个体验，你送那个小小的车，这看Waymo你没有人，怎么去送外卖，我还挺好奇的，他会通过app，然后自己去拿，这样子，对对对，他已经做过了，好像在凤凰城试点了，挺有意思的，但是我个人的理解，是送外卖这件事情，Waymo长期以来，应该是不太赚钱的，除非他开发一个，更加适合送外卖的机器，或者这种小车，但第二是广告，他应该没有做，但我觉得他的广告优势，非常非常的大，因为uber最大的问题是，它的广告入口端，最多在手机端，怎么怎么样，但是，Waymo它拥有一个整个空间，它可以规范化的，在它整个空间里面，插播一些小小的广告，或者是它去做一些其他的利用，你想想，如果你要看一个，比如像你看YouTube广告，你看是十秒钟，你就可以跳过去，它给你的attention，就只有那十秒，如果Waymo选择，在车里面去放广告，一个人他可能在车里面，待二十分钟，他physically，在那个空间里，大体没有办法逃脱，比如说对于广告主来讲，它的付费意愿就会很高，而且对于Waymo来讲，我如果知道了你的，比如说YouTube的一些，看视频的品位，我知道你Google的search，那我完全可以给你，customize一个，非常让你心动的广告，但我就感觉你说。",
+   "s_en": "On the phone side there might be some ads, maybe as a kind of Uber Eats thing where you spend a little money to give your restaurant more exposure. So one is the kind you mentioned, and the other is ads the passenger side can perceive. Since Uber has this advantage, we can actually explore whether Waymo has it too. Let's talk about delivery first. Waymo apparently delivered some food in Arizona or somewhere, but doing it itself doesn't have any big advantage, because its cost per order — I'd guess its cost per order right now is very high, and its price is very high too. For delivery, if the delivery fee is already more expensive than, or about as expensive as, the meal itself, that's just absurd — delivery is a thin-margin, high-volume thing. So companies like DoorDash are developing those little delivery robots — right, the Coco robots — which are cheap. Think about it, they're so small, and the tech, or what they need, is minimal. And delivery itself isn't very long-distance; it might be within five miles, so it's better suited to small, lightweight robots. But Waymo is just way, way too expensive — you've got the whole car and so on, Waymo's costs are also very high — and think about it, with such a luxurious experience, sending that tiny thing... with Waymo there's no person, so how does it even deliver? I was curious. It would go through the app and you'd go get it yourself. Oh, like that. Right, it's already done it — apparently piloted in Phoenix. Interesting. But my personal take is that for delivery, Waymo long-term probably won't make much money, unless it develops a machine better suited to delivery, or a small car like that. The second thing is advertising, which it probably hasn't done yet — but I think its advertising advantage is huge. Because Uber's biggest problem is that its ad entry point is at most on the phone screen. But Waymo owns a whole space — it can insert little ads throughout that space in a standardized way, or put it to other uses. Think about it, if you watch a YouTube ad, after ten seconds you can skip it, so the attention it gets is just those ten seconds. If Waymo chooses to run ads in the car, a person might sit in the car for twenty minutes, physically in that space, basically unable to escape. So for advertisers, their willingness to pay would be high. And for Waymo, if I know your YouTube viewing taste, your Google searches, I could totally customize an ad you'd find irresistible. But I just feel like, if you—",
+   "spk": "B"
+  },
+  {
+   "t": 1664.7,
+   "s": "像那种YouTube，直接给你来一个，10秒的那种插播广告，那我觉得这有点，损伤乘客体验了，我觉得这个是有。",
+   "s_en": "—like that YouTube thing, hitting you with a ten-second skippable ad, I think that hurts the passenger experience a bit. I think this has—",
+   "spk": "A"
+  },
+  {
+   "t": 1670.7,
+   "s": "很大的可玩性的，它可能完全不需要损失，太多体验，它可以做得更丝滑。",
+   "s_en": "—a lot of potential to play with. It doesn't necessarily have to sacrifice too much of the experience; it can be done more seamlessly.",
+   "spk": "B"
+  },
+  {
+   "t": 1675.5,
+   "s": "对。",
+   "s_en": "Right.",
+   "spk": "A"
+  },
+  {
+   "t": 1675.8,
+   "s": "除了广告之外，最大的一个价值，是空间的价值，广告只是一种方式，我可以给你，给广告主一些价值，那空间是什么价值，因为它拥有整个空间，和整个时间段，那你想想可以做什么，而且它可以就是，做任何的改造，比如说它是一个，移动办公的场所，这一个小时里面，比如说你是一个小长途，你要打电话，你要在这个 screen 前面开个小会，或者说你要跟别人FaceTime，或者你想，比如说孩子想玩游戏，看视频，然后做些数学题，或者跟你的，比如说Gmail，我一下Gmail，有更好的 screen 的体验，或者一个 voice assistant，就whatever，那确实，那确实，空间是可以改造的，其他一些想法，比如说宠物，如果我想跟我的狗狗interact，比如说我带着宠物出行，我可以比Uber，现在做得更好，甚至比如说滑雪，然后你要带那种，特别的一些器械，其实Waymo，我觉得可以做很多东西，甚至比如说唱K，包括录播客，专门录播客的一个场所，那确实也可以，甚至它可以做成，一个移动的办公场所，我们今天的播客就应该在Waymo上面录，真可以，打车到三藩再回来，给Google交点钱，我觉得它可以可做的东西很多，它甚至把它变成一个移动空间，如果它有足够好，足够封闭性，足够友好的体验，我甚至不觉得我在坐车，它完全可以变成一个移动的办公场所，移动的一个电话亭，移动的K歌电话亭，就是我在国内见过的一人K歌亭，所以我觉得它的想象力很大，不一定是在打车这件事情上，它本质上是一个，把你从点A到点B的一个移动空间，确实确实。",
+   "s_en": "Beyond ads, the biggest value is the value of the space. Ads are just one way I can provide value to advertisers. So what's the value of the space? Because it owns the whole space and the whole time block, think about what you could do — it can be remodeled into anything. Say it's a mobile office: in that one hour, if you're on a short longer-distance trip, you want to make a call, hold a small meeting in front of this screen, or FaceTime someone. Or if your kid wants to play games, watch videos, do some math problems. Or your Gmail — get a better screen experience for Gmail, or a voice assistant — whatever. For sure, the space can be remodeled. Some other ideas — like pets: if I want to interact with my dog, say I'm traveling with my pet, I could do it better than Uber does now. Or even skiing, where you have to bring special gear. I think Waymo could do a lot of things — even karaoke, including recording podcasts, a dedicated space for recording podcasts, that works too. It could even become a mobile office. We should record today's podcast in a Waymo — we really could, take a Waymo to San Francisco and back, pay Google a bit. I think there's a lot it could do — it could even turn into a mobile space. If it's good enough, private enough, friendly enough an experience, I wouldn't even feel like I'm in a car. It could totally become a mobile office, a mobile phone booth, a mobile karaoke booth — like the solo karaoke booths I've seen in China. So I think its room for imagination is huge — it's not necessarily about ride-hailing. Fundamentally it's a mobile space that takes you from point A to point B. True, true.",
+   "spk": "B"
+  },
+  {
+   "t": 1773.9,
+   "s": "这也是Uber做不了的，对 是的，所以我觉得它至少，打车或者说乘车体验，它有非常大的文章可做，它的未来的营收方式，可能不仅仅是在于你打一个车，这一个trip的钱，也可能是给你一些额外服务的钱，我们刚才讲Uber和Waymo，然后很大的一个区别，是谁在拥有这些成本，然后Uber最大的一个优势是没有成本，对。",
+   "s_en": "This is also something Uber can't do. Right, yes. So I think at least for ride-hailing, or the riding experience, there's a lot it can work with. Its future revenue model might not just be the money from one trip, but also money for some extra services. We just talked about how a big difference between Uber and Waymo is who owns these costs, and Uber's biggest advantage is having no costs. Right.",
+   "spk": "A"
+  },
+  {
+   "t": 1799.1,
+   "s": "然后Waymo最大的一个劣势。",
+   "s_en": "And Waymo's biggest disadvantage—",
+   "spk": "B"
+  },
+  {
+   "t": 1800.5,
+   "s": "或者说对于他来讲，没有办法一下scale up的，其中一很重要的一点，就是成本非常的高，其实我就发现。",
+   "s_en": "—or for it, the fact that it can't just scale up easily, a very important part of that is the very high cost. Actually, I realized—",
+   "spk": "A"
+  },
+  {
+   "t": 1806.8,
+   "s": "这就是Robotaxi，特斯拉的这个愿景，非常精明的一点，他一开始推出的理念，是私家车，想你自己这个用完车，然后车可以给自己赚钱，对。",
+   "s_en": "—this is Robotaxi, Tesla's vision, which is very shrewd in one respect: the idea it first pitched was the private car — the idea that after you're done using your car, the car can earn money for you. Right.",
+   "spk": "B"
+  },
+  {
+   "t": 1817.6,
+   "s": "它是这么想的。",
+   "s_en": "That's what it's thinking.",
+   "spk": "A"
+  },
+  {
+   "t": 1818.5,
+   "s": "它这么做的一个好处，相比Waymo的这个business的模式，他最大的区别就是，把这些车辆持有、运营等等的成本，转移到了消费者身上，就是买车那个人身上，而特斯拉本身，它不需要拥有一个非常庞大的车队，就通过那些私家车，就能实现跟Uber一样的规模，之类可能就可能，比Waymo更好的scale，并且它资产侧不需要付出太多的费用，确实。",
+   "s_en": "The benefit of doing it this way — the biggest difference versus Waymo's business model — is that it shifts the costs of owning, operating and so on of these vehicles onto the consumer, onto the person who buys the car. Tesla itself doesn't need to own a huge fleet; through those private cars it can achieve the same scale as Uber — and could maybe scale better than Waymo — and on the asset side it doesn't have to pay out too much. True.",
+   "spk": "B"
+  },
+  {
+   "t": 1845.6,
+   "s": "我觉得特斯拉的规模，确实也是挺吓人的，说实话，从商业的角度来讲，特斯拉就是吃了两头的优势，第一头是Uber的优势，它不需要承担，所有车的成本和运营的费用，以及折旧等等，但他也吃了Waymo的优势，就是自动驾驶的优势，马一龙就是一个铁血资本家。",
+   "s_en": "I think Tesla's scale is honestly pretty scary. From a business standpoint, Tesla gets the best of both worlds. The first is Uber's advantage — it doesn't have to bear all the car costs, operating expenses, depreciation and so on. But it also gets Waymo's advantage — the self-driving advantage. Musk really is a cold-blooded capitalist.",
+   "spk": "A"
+  },
+  {
+   "t": 1863.4,
+   "s": "走到这一步才觉得，原来你当初的设想是这么的妙，对于你的公司来讲，他就是纯纯的获利，对吧，他还可以，他可能每一个trip，在他的平台上，他可以再扣一笔钱，然后你买了他的车，买FSD subscription，他还要每个月给你扣钱，而且他不需要拥有特别大的资产，它的软件就是它最大的资产，以及它如果后面想做平台的话，这么多的特斯拉车主，或者说海量的一个网络，也是它的一个资产，如果特斯拉真的走向这个未来的话，我觉得它比Uber和Waymo的天花板，就是想象力都更加大，Uber现在其实对于Waymo。",
+   "s_en": "Getting to this point, you realize — oh, your original idea was so clever. For your company it's pure profit, right. It can also — on every trip on its platform, it can take another cut, and after you buy its car and buy an FSD subscription, it charges you every month. And it doesn't need to own huge assets — its software is its biggest asset. And if it later wants to build a platform, all those Tesla owners, a massive network, are also an asset. If Tesla really heads toward this future, I think its ceiling — its room for imagination — is bigger than both Uber's and Waymo's. Right now Uber, versus Waymo—",
+   "spk": "B"
+  },
+  {
+   "t": 1900.3,
+   "s": "或者对于所有想做这种自动驾驶、加打车市场的公司来讲，它目前以来最大的优势，还是平台的优势，以及海量的车的司机和网络，但它最害怕的事情就是，未来走在路上的车，都是无人驾驶的，那Uber如何去做出一个响应，因为它现在所有的车，都是依靠人去实现的，它现在所谓的这个网络，十年二十年之后，可能就不值钱了，人驾驶的车，就会逐渐被淘汰，Uber最担心的一点就是，它自己在自动驾驶的未来里面，是没有一个立足之地的，因为大家越来越用Waymo。",
+   "s_en": "—or versus any company trying to do this self-driving-plus-ride-hailing market, its biggest advantage so far is still the platform advantage, plus the massive network of cars and drivers. But the thing it fears most is a future where all the cars on the road are driverless — how does Uber respond to that? Because right now all its cars rely on people. Its so-called network might be worthless in ten or twenty years as human-driven cars get phased out. Uber's biggest worry is that it has no foothold in the driverless future, because people increasingly use Waymo.",
+   "spk": "A"
+  },
+  {
+   "t": 1937.5,
+   "s": "Waymo能提供这样的体验，特斯拉或者其他一些私家车，它可能也要慢慢的，拥有自动驾驶的能力了，这样司机这个网络，就会变得越来越不重要，前提是Uber自己。",
+   "s_en": "Waymo can provide this experience, and Tesla or other private cars might gradually gain self-driving capability too, so this driver network becomes less and less important. The premise is that Uber itself—",
+   "spk": "B"
+  },
+  {
+   "t": 1947.5,
+   "s": "之前有个自动驾驶部门，然后被解散了。",
+   "s_en": "—previously had a self-driving division, which was then disbanded.",
+   "spk": "A"
+  },
+  {
+   "t": 1950.2,
+   "s": "对对对。",
+   "s_en": "Right, right.",
+   "spk": "B"
+  },
+  {
+   "t": 1951.1,
+   "s": "它在自动驾驶上自己造血，这个押注是失败了的，然后第二个事情是，Uber现在现金流很好，赚很多钱，很多很多trip，是dominate了整个市场，但是很有意思的事情是，Uber的股价，已经几年没有特别大的变动，Uber的股价，在2025年左右达到一个峰值，大概是90多块，甚至逼近100块，但是来到了2026年，股价就一直在70多块，甚至跌到60多块，这一两年以来，Uber股价的趋势都是缓慢向下走的，你看一下Meta，Google这种科技公司，它在AI这个浪潮下，无论是有些娱乐影响和波动，但它整体是增长是非常巨大的，就在过去两三年。股票就是看想象力嘛，对 但是Uber没有。",
+   "s_en": "Its bet on doing its own self-driving in-house failed. And the second thing is, Uber now has great cash flow, makes a lot of money, tons of trips, dominates the whole market. But the interesting thing is that Uber's stock price hasn't moved much in years — it peaked around 2025 at 90-something dollars, even approaching 100, but coming into 2026 it's been stuck in the 70s, even dropping into the 60s. Over the past year or two the trend in Uber's stock has been a slow decline. Look at tech companies like Meta and Google — in this AI wave, despite some noise and volatility, overall their growth has been enormous, just in the past two or three years. Stocks are about imagination, right. Yeah, but Uber doesn't have that.",
+   "spk": "A"
+  },
+  {
+   "t": 1995.3,
+   "s": "大家对于Uber的未来，其实并不认为有特别高的增长空间了，然后有新的玩家像Waymo，其他的像Zoox，或者以及其他自动驾驶的企业，做得越来越好之后，大家对于Uber的想象力，反而会觉得，我不知道你还能突破到什么层面，确实。",
+   "s_en": "People don't really think Uber's future has much room for high growth. And with new players like Waymo, others like Zoox, and other self-driving companies getting better and better, people's imagination for Uber instead becomes — I don't know what else you can break through to. True.",
+   "spk": "B"
+  },
+  {
+   "t": 2013.2,
+   "s": "对这个事情，其实Uber自己也非常的着急，我看到一个趋势，就是Uber，它自己投了二十几家自动驾驶公司，或者说不同方面，有些是可能是研究车的，有些是研究技术的，有些是和什么什么合作的，就是Uber它意识到，自己没有办法自身造血，在自动驾驶这个赛道下面，给市场太大的想象力，他就不停的用资本去下注，保证无论是哪一家存活，或哪一家公司先做出来，我都可以比较好的，保持我这个平台的优势，大家在打车这件事情上，还是第一步想到Uber，但是有一个未知的事情，就是假设他用，更多自动驾驶的车去合作，或者和B端合作的话，他能拿到的take rate，就是现在他的抽成，会不会更高或者更低，他的成本会不会更高或更低，那对于Uber整个业务来讲，未来的风险是未知的，我觉得这也是他不停的用资本押注的一个原因，很多Waymo刚开始可以在uber上面去订。",
+   "s_en": "Uber itself is actually very anxious about this. I saw a trend — Uber has invested in twenty-something self-driving companies, across different areas: some researching cars, some researching tech, some partnering with various players. Uber realized it can't generate its own blood in the self-driving space and give the market a big enough story, so it keeps placing bets with capital to ensure that no matter which one survives, or which company builds it first, it can still fairly well maintain its platform advantage. When it comes to ride-hailing, people still think of Uber first. But there's an unknown: if it uses more self-driving cars to partner, or partners on the B-side, then the take rate it can get — its cut right now — will it be higher or lower, and will its costs be higher or lower? For Uber's whole business, the future risk is unknown. I think that's also why it keeps placing bets with capital. For a while, you could book Waymos on Uber at first.",
+   "spk": "A"
+  },
+  {
+   "t": 2065.9,
+   "s": "对吧，就是在一个城市做试点，就uber发现大家都非常喜欢，想用Waymo的车，虽然Waymo的车不多，这样子吗？",
+   "s_en": "Right, piloted in one city — Uber found everyone loved it and wanted to use Waymo's cars, even though Waymo's fleet is small. Is that so?",
+   "spk": "B"
+  },
+  {
+   "t": 2072.2,
+   "s": "对对对。",
+   "s_en": "Right, right.",
+   "spk": "A"
+  },
+  {
+   "t": 2072.7,
+   "s": "后面呢，他们相当于这个合作在慢慢的，已经没了，对对对。",
+   "s_en": "Later, that partnership gradually ended. Right, right.",
+   "spk": "B"
+  },
+  {
+   "t": 2078.5,
+   "s": "已经新的地方。",
+   "s_en": "In new places it already—",
+   "spk": "A"
+  },
+  {
+   "t": 2079.6,
+   "s": "已经没有跟Uber合作了，Waymo和uber现在就是有点暗暗的在较劲。",
+   "s_en": "—no longer partners with Uber. Waymo and Uber are now quietly in a bit of a standoff.",
+   "spk": "B"
+  },
+  {
+   "t": 2084.5,
+   "s": "有一个竞争关系吧，就是我觉得Waymo意识到了，他要做品牌的这个作用，比如说Waymo它现在接自己的车，那它也可以接其他家的车，如果大家对Waymo的平台越来越认可的话，Waymo可以成为那个最主要的流量入口，无论是Waymo和Uber，他们其实都更想占到对方的优势，Waymo想占到平台的优势，而Uber想占到自动驾驶的优势，还有很有意思的点，就是市值的一点，Waymo在2026年，就是今年，有融了，融资之后的估值是1200亿美元，而Uber现在的市值大概是1600亿，哈。",
+   "s_en": "There's a competitive relationship. I think Waymo realized it wants to play the brand role — for example, right now Waymo serves its own cars, but it could also serve other companies' cars. If people increasingly recognize Waymo's platform, Waymo can become the main traffic entry point. Both Waymo and Uber actually want to grab the other's advantage — Waymo wants the platform advantage, and Uber wants the self-driving advantage. There's another interesting point — valuation. Waymo in 2026, this year, did a raise, and after the funding its valuation is 120 billion dollars, while Uber's current market cap is about 160 billion. Ha.",
+   "spk": "A"
+  },
+  {
+   "t": 2117.6,
+   "s": "Waymo的估值已经和uber的市值，来到了一个数量级了，都是千亿美元的水平，Waymo的1200多亿和uber的1600多亿，甚至在往往往下滑变到1400多亿，他们中间的这个相差的百分比，30%20%10%，就是趋势是变得越来越小的，你想想他们的。",
+   "s_en": "Waymo's valuation has already reached the same order of magnitude as Uber's market cap — both at the hundred-billion-dollar level, Waymo's 120-something billion and Uber's 160-something billion, which has even been sliding down toward 140-something billion. The percentage gap between them — 30%, 20%, 10% — the trend is getting smaller and smaller. Think about their—",
+   "spk": "B"
+  },
+  {
+   "t": 2140.0,
+   "s": "他们现在体量其实是天差地别的，所以uber可能每周跑三亿单，但Waymo每周可能是50万单，就是他们的单量相差了近600倍，这就是一个Uber焦虑的点，你Waymo背后并不是一个打车软件本身，所以Waymo的想象力是无限的，就是打车市场是一部分的想象，在商业化上并且用户非常愿意买单，并且在技术上总在前列，这个的确让它在大众的心目中就是未来的象征，Uber在未来的位置又在哪里呢，这就是一个大问号的事情，总结一下，我们今天讲了两个部分，一个是从乘客的角度，Waymo的确给到了特别舒适的体验，虽然说价格比较高昂，但是在消费者，我们是非常愿意去尝鲜，或者说体验，甚至只要它价格打下来，就愿意每天都打Waymo。",
+   "s_en": "—their sizes right now are actually worlds apart. Uber might run 300 million trips a week, while Waymo might do 500,000 a week, so their order volumes differ by nearly 600 times. Yet their valuation or market cap differs by less than 30 times. That's exactly a point of Uber's anxiety — behind Waymo isn't just a ride-hailing app, so Waymo's room for imagination is infinite. Ride-hailing is just one part of the imagination; commercially users are very willing to pay, and technically it's always at the forefront, which really makes it, in the public's mind, a symbol of the future. And where does Uber stand in the future? That's a big question mark. To sum up, today we covered two parts. One is the passenger angle — Waymo really does deliver an especially comfortable experience; although the price is fairly high, as consumers we're very willing to try it, or experience it, and if the price comes down we'd even be willing to take Waymo every day.",
+   "spk": "A"
+  },
+  {
+   "t": 2186.5,
+   "s": "对。",
+   "s_en": "Right.",
+   "spk": "B"
+  },
+  {
+   "t": 2187.0,
+   "s": "但我觉得从商业的角度来讲，Waymo其实还在一个初步的阶段，而Uber现在一定是平台的霸主，但是在未来的想象力的这件事情上，Waymo给大众一个科技感无限，然后非常安全的一个未来，但是Uber的话，它可能更实在，它就要做更多的创新，然后去适应新的时代，是的。",
+   "s_en": "But from a business standpoint, Waymo is actually still at an early stage, while Uber is definitely the platform king right now. But on the matter of future imagination, Waymo gives the public a future full of a sense of technology and very safe. Uber, on the other hand, is maybe more down-to-earth — it needs to do more innovation to adapt to the new era. Yes.",
+   "spk": "A"
+  },
+  {
+   "t": 2209.5,
+   "s": "另外一个更广阔的问题。",
+   "s_en": "Another broader question—",
+   "spk": "B"
+  },
+  {
+   "t": 2211.4,
+   "s": "就是在以后的打车体验，或打车的商业模式下，到底是Uber，或者说Waymo，占一席之地，还是说出现一种，更加新型的模式，这种重资产，转移到用户端，或者更多的B端公司，一起结合来做一个分发平台，这个也是未知的，对。",
+   "s_en": "—is in the future ride experience, or ride-hailing business model, whether it'll be Uber or Waymo that holds a place, or whether a newer model emerges where this heavy asset is shifted onto the user side, or more B-side companies combine to build a distribution platform. That's also unknown. Right.",
+   "spk": "A"
+  },
+  {
+   "t": 2231.9,
+   "s": "我们今天的标题是。",
+   "s_en": "Our title today is—",
+   "spk": "B"
+  },
+  {
+   "t": 2233.6,
+   "s": "Waymo会不会去取代Uber，最后觉得这个打车的未来，或者说自动驾驶的未来，一定是既有平台又有技术，在资本市场上，或在它的成本和收入上，是相对平衡的一个状态，他们某个意义上，既想成为彼此，也想取代彼此，感谢大家。",
+   "s_en": "—Will Waymo replace Uber. In the end I think the future of ride-hailing, or the future of self-driving, must have both platform and technology, in a relatively balanced state in the capital markets, or in its costs and revenue. In a sense, they both want to become each other and to replace each other. Thanks everyone.",
+   "spk": "A"
+  }
+ ]
+}

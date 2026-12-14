@@ -1,0 +1,502 @@
+{
+ "slug": "ep-07",
+ "number": 7,
+ "guid": "8d806207-06ab-4b4f-85d2-0a3e195bfd4f",
+ "generated": "2026-12-08",
+ "model": "large-v3",
+ "speakers_method": "inferred",
+ "segments": [
+  {
+   "t": 0.0,
+   "s": "由于众所周知的原因，2016年之后韩国的无论是偶像团体还是音乐人在中国的发展其实比较受限。但是2023年的一张专辑里面有60%的购买量是来自于中国的粉丝。在10年之间韩国唱片对华的出口量翻了10倍。所以这一期播客就想来讨论一下，在所谓的限韩令之后，中国粉丝是怎么给韩国偶像经济持续输血，并且形成有趣的中输经济的。",
+   "s_en": "For reasons everyone knows, after 2016 Korean idol groups and musicians faced real restrictions developing in China. But in 2023, one album had 60% of its purchases come from Chinese fans, and over ten years Korea's record exports to China grew tenfold. So this episode we want to discuss how, after the so-called \"Korean ban\" (限韩令), Chinese fans keep pumping money into the Korean idol economy, forming the fascinating \"zhongshu\" (Chinese fan purchasing) economy.",
+   "spk": "A"
+  },
+  {
+   "t": 29.58,
+   "s": "大家好，欢迎收听一门生意播客，我是Georgia。一门生意播客呢，想和大家来聊一下海外的品牌和商业。带着好奇心去讨论，诶，这是一门怎样的生意。这期播客，我邀请我的好朋友Nancy。Nancy是一个十年韩娱追星粉，你可以给大家打一个招呼。",
+   "s_en": "Hi everyone, welcome to A Kind of Business — I'm Georgia. On this podcast we like to talk about overseas brands and business, exploring with curiosity what kind of business something really is. This episode I've invited my good friend Nancy. Nancy has been a K-pop fan for ten years — say hi to everyone.",
+   "spk": "A"
+  },
+  {
+   "t": 49.78,
+   "s": "Hello，Hello，大家好。",
+   "s_en": "Hello, hello, everyone.",
+   "spk": "B"
+  },
+  {
+   "t": 51.06,
+   "s": "刚才我们用到一个词叫做中输，对于不了解韩娱的朋友解释一下。",
+   "s_en": "We just used the term \"zhongshu\" — for friends who don't follow K-pop, could you explain it?",
+   "spk": "A"
+  },
+  {
+   "t": 56.5,
+   "s": "中是中国的中，输是输入的输。然后它的意思是，韩星的专辑周边在中国，就是在华的销量，尤其是指专辑的销量。是的，是的。中输对于韩娱来讲，是非常重要的一部分。",
+   "s_en": "\"Zhong\" as in China, \"shu\" as in input/import. It refers to the China sales of Korean stars' albums and merch — especially album sales. Yes. Zhongshu is a really important part of the K-pop business.",
+   "spk": "B"
+  },
+  {
+   "t": 69.92,
+   "s": "我有几个特别好奇的地方，一个是现在中国的粉丝还可以用怎样的方式来支持自己喜欢的韩国明星？韩流在中国发展受限了之后，为什么对华专辑的销售量不降反增？所谓的限韩令，有没有给韩娱带来一些负面的或者正面的一些影响？",
+   "s_en": "I'm curious about a few things. One: what ways can Chinese fans still use to support the Korean stars they love? Two: after K-pop's development in China was restricted, why did album sales to China rise instead of fall? And three: has the so-called Korean ban had negative — or positive — effects on the K-pop business?",
+   "spk": "A"
+  },
+  {
+   "t": 92.71,
+   "s": "关于中国粉丝，可以怎么支持自己家的idol，其实我做一些功课，有几种形式嘛，比如说参加签售会呀，参加他们的线下演唱会，或者是购买他的专辑小卡。",
+   "s_en": "On how Chinese fans can support their idols — I did some homework, and there are several forms: attending fansigns, going to their offline concerts, or buying their albums and photocards.",
+   "spk": "B"
+  },
+  {
+   "t": 104.43,
+   "s": "其实我想先讨论一下签售会，因为虽然说有限韩令，但是韩国的艺人，还是可以来到国内线下签售的，只是没有办法办演唱会，还有通过官方的渠道去售卖专辑。",
+   "s_en": "Actually I want to start with fansigns. Even with the Korean ban, Korean artists can still come to China for offline fansigns — they just can't hold concerts or sell albums through official channels.",
+   "spk": "A"
+  },
+  {
+   "t": 117.03,
+   "s": "对他们应该这么说，他们不可以唱跳，但是是可以来进行一些，谈话和商业机会。",
+   "s_en": "Right — to put it precisely, they can't sing or dance, but they can do talk-based events and commercial activities.",
+   "spk": "B"
+  },
+  {
+   "t": 125.19,
+   "s": "对然后无论是线上还是线下，就是这种签售活动，本身就是粉丝福利的一部分，可以说是最高级和消费力，需求门槛最高的一部分，那比如说你追的团，如果我想和某一个idol，去线上和线下签售的话。",
+   "s_en": "Right. So whether online or offline, a fansign is itself a kind of fan perk — you could say it's the most premium, highest-spending, highest-barrier part. So say for the group you follow, if I wanted to do an online or offline fansign with one of the idols...",
+   "spk": "A"
+  },
+  {
+   "t": 143.37,
+   "s": "要花多少钱，假设如果他线上一分钟，是5000人民币的话，线下可能就是，1万甚至更多，如果全团都签的话，那可能又是翻倍，很多时候你还要通过，拉表去买，相当于是像竞拍一样，就是这个东西不是你，有钱就一定能买到的，就是他的购买渠道，也是不透明的，就是竞拍。",
+   "s_en": "...how much would it cost? Say an online minute is 5,000 RMB; offline might be 10,000 or more. Sign with the whole group and it could double again. Often you also have to buy in through a \"bid sheet\" — it's like an auction. It's not something you can definitely get just by having money; the purchasing channel isn't transparent — it's bidding.",
+   "spk": "B"
+  },
+  {
+   "t": 168.15,
+   "s": "就是bidding，对，就价高者得。",
+   "s_en": "It's bidding — right, highest bidder wins.",
+   "spk": "A"
+  },
+  {
+   "t": 170.47,
+   "s": "那有的时候又会有，比如说这个团很多人要入伍了，那这相当于是很难得的一次机会，能够签到大多数的成员，那这一次的bidding，就会非常的competitive，你之前比如说，我五万能够签到所有人，但这次可能你要十万以上，或者是更夸张，这个东西它完全就是，可以说就是赌博，就是赌博一样的，上不封顶。",
+   "s_en": "And sometimes, say, many members of a group are about to enlist in the military — that's a rare chance to sign with most of the members, so that round of bidding gets really competitive. Before, maybe 50,000 would get you everyone; this time it might take over 100,000, or even more extreme. It's completely — you could say it's gambling, just like gambling, with no ceiling.",
+   "spk": "B"
+  },
+  {
+   "t": 196.67,
+   "s": "这是太夸张了，粉丝真的好有钱，很多人还会产生。",
+   "s_en": "That's wild — fans are seriously rich. And a lot of people also end up...",
+   "spk": "A"
+  },
+  {
+   "t": 202.19,
+   "s": "签售后的内耗，就是花了很多的钱，可能没有得到，他想要得到的情绪价值，这个又产生了一条，我当时了解了之后，也很震惊的一个生意[待核对]，签售后抑郁的心理咨询，就是，[剪辑接缝待听校]签售后你花这个钱，你觉得很不开心，需要找人去talk about it，然后有一些有经验的，就是签售姐，就会告诉你，怎么安抚你，就是给你进行一些疏导，这个也是一门生意，正儿八经的，就是我要花这个五万十万，先去和我的哥哥去签售，就拿到他们的签名，和他们说上话，然后我还要专门的，去花时间和钱，做这个签售后的疗愈，对，这可能是个题外话[待核对]，但是都是有这些东西的存在的，你刚才说。",
+   "s_en": "...with post-fansign burnout — you spent all this money and maybe didn't get the emotional payoff you wanted. That even spawned another business — when I learned about it I was pretty shocked [to verify] — post-fansign depression counseling. [edit seam, needs audio check] After the fansign you've spent this money and you feel unhappy and need someone to talk about it with, and some experienced people — \"fansign sisters\" — will tell you how to soothe yourself, give you some counseling. That's a legit business too. So I spend 50,000 or 100,000 to go sign with my \"oppa\" first, get their autograph, say a few words, and then separately spend time and money on post-fansign healing. Yeah — this might be a tangent [to verify], but all these things do exist. You were saying...",
+   "spk": "B"
+  },
+  {
+   "t": 247.52,
+   "s": "就是如何购买签售，都是bidding吗，还是有其他的一些方式，正统的正式的渠道。",
+   "s_en": "...about how you buy fansign spots — is it all bidding, or are there other ways? The orthodox, official channel?",
+   "spk": "A"
+  },
+  {
+   "t": 254.28,
+   "s": "是根据你买专辑来下单，你买的越多，中签的概率越大，像我们刚刚说的，有可能这一次机会，很千载难逢，你不知道你要买多少本，所以它就变成一个赌博，对，然后这是第一种方式，第二种方式叫买名额，现在也比较盛行，就是在商家，或者说平台下单，比如小红书啊，闲鱼啊，在这些平台，你就是买名额，相当于多了一个保险，它可能会进行一些多退少补，像商业保险一样，对，因为我刚刚说第一种方式，买专辑，就是完全投进去了，你是收不回来任何东西的，但是通过平台下单买名额，有些可能会跟你说，不中的话就给你退款，就真的很像那个商业保险，就是如果你买飞机票，他飞不了的话，他会给你退费，逻辑是相似的，对我们一般来讲的共识，就是如果你是真心抱着，就是一定要就是得到这个机会，大多数还是会通过买名额，对因为专辑这个东西，很多时候只是撞一撞运气而已，就像买彩票一样，我可能就试一试，签售本质上，它是卖专辑的时候，一个附属的粉丝福利，签售签售嘛，还是在专辑上签名。",
+   "s_en": "It's based on how many albums you buy — the more you buy, the higher your odds of being drawn. Like we said, a chance might be once-in-a-lifetime, and you don't know how many copies you need to buy, so it becomes gambling. That's the first way. The second way is called \"buying a spot,\" which is pretty common now: you order from a seller or platform — like Xiaohongshu or Xianyu — and buy a spot, which is like having insurance; they might do a refund-the-difference thing, like commercial insurance. Because with the first way — buying albums — you're all in, you can't get anything back. But ordering a spot through a platform, some will tell you they'll refund you if you aren't drawn — really like travel insurance: if your flight can't fly, they refund you; same logic. Our general consensus is that if you're truly set on getting the chance, most people go through \"buying a spot,\" because buying albums is often just a shot in the dark, like a lottery ticket — I'll just give it a try. A fansign is essentially an add-on fan perk that comes with buying albums — \"fansign\" literally means signing on the album.",
+   "spk": "B"
+  },
+  {
+   "t": 328.16,
+   "s": "我现在才明白，它是为什么有这个名字，对的明白了，所以它本质上是。",
+   "s_en": "I only now understand why it's called that. Right, got it. So essentially it's...",
+   "spk": "A"
+  },
+  {
+   "t": 336.82,
+   "s": "和一张专辑捆绑在一起的福利，但是因为它极度的稀缺，你要么就是买很多，就像买盲盒，要买非常多泡泡玛特，能得到一个名额，会像爱马仕一样配货，要么就是通过一些，就是中间的商家平台，去做一个，类似商业保险一样的保障，然后可能更容易，能达到这个签售的机会，但是在所有的形式里面，它应该是价格最高，然后富婆粉专属的，就是签售你说有线上和线下。",
+   "s_en": "...a perk bundled with an album. But because it's extremely scarce, you either buy a lot — like buying blind boxes, buying tons of Pop Mart to get one spot, getting \"allocated\" like with Hermès — or you go through a middleman seller/platform for something like insurance, which might make it easier to land a fansign slot. But among all the forms, it should be the priciest — exclusive to the \"rich auntie\" fans. So you said fansigns have online and offline...",
+   "spk": "B"
+  },
+  {
+   "t": 367.31,
+   "s": "线下的我的理解，还是能在国内的一些城市，就非港澳的大陆城市，也可以展开，所以大家对这个，还是比较欢迎的，那线上的话，它是会有，针对中国粉丝的签售吗，有有有。",
+   "s_en": "...offline, my understanding is they can still happen in some mainland Chinese cities — non-Hong Kong/Macau mainland cities — so people quite welcome that. And online — are there fansigns aimed at Chinese fans? Yes, there are.",
+   "spk": "A"
+  },
+  {
+   "t": 380.88,
+   "s": "线上的话，疫情的时候，就是通过中国，有一个叫一直娱，当时推行的线上签售，就是相当于通过一直娱，把韩国爱豆，跟中国粉丝进行一个连接，就是在这种特殊时候，也可以见得到，现在的话，这个线上线下签售，还继续延续下来，也是通过一直娱，把韩国爱豆，快速地带到中国的一些城市，以你喜欢的团为例吧。",
+   "s_en": "Online — during the pandemic, through a Chinese platform called Withfans (一直娱), online fansigns were rolled out, basically connecting Korean idols with Chinese fans through Withfans so you could still meet them even in those special times. Now online and offline fansigns have continued, also through Withfans, quickly bringing Korean idols to some Chinese cities. Take the group you like as an example...",
+   "spk": "B"
+  },
+  {
+   "t": 409.46,
+   "s": "它会巡回中国多少个城市，做签售呢，一般来讲一次回归。",
+   "s_en": "...how many Chinese cities does it tour for fansigns? Generally one comeback...",
+   "spk": "A"
+  },
+  {
+   "t": 414.79,
+   "s": "可能就是一个城市，但是比如说火的团，或者是说正当打的团，一年可能回归两三次，签售这个东西也不是中国特有的，韩国也有签售，就是如果中国粉丝想的话，现在也还可以到韩国去进行，线下签售，所以签售这个事情。",
+   "s_en": "...might be just one city. But a hot group, or one in its prime, might come back two or three times a year. And fansigns aren't unique to China either — Korea has them too. So if Chinese fans want, they can still go to Korea for offline fansigns. So fansigns, for a given album...",
+   "spk": "B"
+  },
+  {
+   "t": 435.25,
+   "s": "对于一张专辑来讲，在一个地区还是相对独特的，对，然后我有一个好奇，因为他们很多韩国的idol，是只讲韩文的嘛，那我怎么和他们沟通呢，在那一分钟里面。",
+   "s_en": "...in a given region are relatively unique. Right. And I have a curiosity: a lot of these Korean idols only speak Korean, so how do I communicate with them in that one minute?",
+   "spk": "A"
+  },
+  {
+   "t": 447.56,
+   "s": "线上签售的话，是有工作人员在旁边实时翻译，线下的话其实也是有的，但是很多人就是自己准备好，要么就是写下来，要么就是可能会自己练一些韩语，或者说英语，那签售的过程。",
+   "s_en": "For online fansigns, there's staff right there doing real-time translation. Offline there's actually that too, but a lot of people prepare themselves — either write it down, or practice some Korean, or English. And the fansign itself...",
+   "spk": "B"
+  },
+  {
+   "t": 465.12,
+   "s": "我可以录影录像，可以可以。",
+   "s_en": "...can I film and record it? Yes, you can.",
+   "spk": "A"
+  },
+  {
+   "t": 467.25,
+   "s": "然后再发到网上，就是你签售当天的，这个最新鲜的图视频，因为这个相当于是，最一手的exclusive的资料，是可以马上进行一些，站姐的行动，就是，什么行动，就是这些图是可以出出来的，拍摄本身是摄影师的[待核对]，然后你之后，你还可以拿这些照片，做你的制品，做你的周边，这些可以说是你的所有权，因为你花了钱，去买了这个签售。",
+   "s_en": "And then post it online — the freshest photos and video from your fansign day. Because it's basically the most first-hand, exclusive material, you can immediately do some fansite-master (站姐) work — well, what work? These photos can be released. The shooting itself is the photographer's [to verify], and afterwards you can take these photos and make your own goods, your own merch. These are, you could say, your property, because you paid to buy this fansign.",
+   "spk": "B"
+  },
+  {
+   "t": 495.52,
+   "s": "明白明白，就是它在，成为你的知识产权，对对对。",
+   "s_en": "Got it, got it — so it becomes your intellectual property. Right, right.",
+   "spk": "A"
+  },
+  {
+   "t": 498.99,
+   "s": "它可以成为一个新的产品，再被销售，所以粉丝的周边，不仅有官方的周边，还有站姐，或者说私人做的周边，嗯嗯嗯。",
+   "s_en": "It can become a new product and be sold again. So fan merch isn't just official merch — there's also fansite-master or privately made merch. Mm-hmm.",
+   "spk": "B"
+  },
+  {
+   "t": 505.79,
+   "s": "可以，那我们等会聊周边的时候，可以再聊聊，有怎样的周边形式，那看来这个签售会，真的很有意思，并且它如此的盈利，像我刚刚偷偷算了一下，你说如果五千块钱，买它一分钟的话，是你说的比较低的一个价位了，一个偶像团体，它签一个人，在两个小时内，能赚60万人民币，如果他们有好几个人，可能就是上百万人民币的，一个收入，但他可能只是在这里，仅仅两个小时而已，从时间成本来讲，投入回报比是非常高的，最高回报，最高回报，除了签售会以外，我们就不得不提到，专辑和小卡了，当我们讲到中输的时候，大多数情况下，也是特指专辑和小卡，中国粉丝，为什么这么喜欢买专辑呢。",
+   "s_en": "Sure. We can talk more about merch later — what forms it takes. But this fansign thing is really interesting, and it's so profitable. I just did some quick math: you said 5,000 RMB for one minute, which is on the lower end you mentioned. One idol group signing with one person can make 600,000 RMB in two hours; with several members, it could be over a million RMB in income — and they're only here for two hours. In terms of time cost, the return on investment is extremely high. The highest return. The highest return. Besides fansigns, we have to mention albums and photocards. When we talk about zhongshu, most of the time it specifically means albums and photocards. Why do Chinese fans love buying albums so much?",
+   "spk": "A"
+  },
+  {
+   "t": 553.71,
+   "s": "现在我们在美国生活，一个最直接了当的对比，就是美国粉丝追K-pop，他们线下，比如说在K-pop，NARA，hello82[店名待核对]，就这些地方买的专辑，是可以直接算入，Billboard 的榜单的，但是在中国，你没有这样子的，一个唱片店，或者是说任何官方的渠道，能够直接去帮你的idol，进行做数据和打投，再加上中国粉丝，我们数量这么的大，所以才产生了这种，每次回归，他可以买几十本，或者上百本，这个就慢慢变成了，一个有组织性的，基本上是有各家的大吧，进行的一种，支持爱豆的一种行为。",
+   "s_en": "Now that we live in the US, the most direct comparison is American fans who follow K-pop — the albums they buy offline, at places like KPOP NARA or hello82 [store name to verify], can count directly toward the Billboard charts. But in China, you don't have a record store like that, or any official channel that can directly do \"data\" and chart-voting for your idol. On top of that, Chinese fans are so numerous, which is why you get this phenomenon where each comeback someone buys dozens or hundreds of copies. This gradually became an organized behavior, basically run by each group's \"big bar\" (大吧) fan hub as a way of supporting the idol.",
+   "spk": "B"
+  },
+  {
+   "t": 591.21,
+   "s": "所以你是说，除了专辑以外，中国粉丝，其实没有其他额外的渠道，可以帮他们的爱豆去做数据，对，那小卡又是什么呢，小卡本身就是。",
+   "s_en": "So you're saying, apart from albums, Chinese fans basically have no other extra channel to do data for their idols. Right. And what exactly is a photocard? A photocard is basically...",
+   "spk": "A"
+  },
+  {
+   "t": 601.95,
+   "s": "专辑里面的一个组合，其实作为一个非粉丝。",
+   "s_en": "...one component inside an album. Actually, as a non-fan...",
+   "spk": "B"
+  },
+  {
+   "t": 605.52,
+   "s": "我不是很理解的一点是，像小卡的盛行，它本身是一个照片嘛，就像是一个爱豆的照片，然后大概在扑克牌大小的，一个卡上面，但是如果我很想这个idol的话，我是不是可以用打印机打出来，为什么我要花成百上千的，真金白银去购买一个，网上这个图，到处都能找到的一个卡片。",
+   "s_en": "...there's a point I don't really get: the popularity of photocards. It's just a photo, right — like a photo of an idol, roughly playing-card size. But if I really love this idol, can't I just print one out? Why would I spend hundreds or thousands of real money to buy a card whose image is all over the internet?",
+   "spk": "A"
+  },
+  {
+   "t": 626.11,
+   "s": "完全可以，没有什么打印店是，印不出来，但是一是就是说，商标和使用权的问题，二就是文化和这个圈子内的一种，大家相信的东西，这个它毕竟也是，专辑里面的东西，它不仅是一个收藏，也是代表你对于，爱豆的一份喜爱和支持，就相当于像支持正版，是一样的道理。",
+   "s_en": "You totally can — there's no print shop that can't print it. But one, there's the trademark and usage-rights issue; two, it's a culture, something people inside the circle believe in. After all, it's something from the album — not just a collectible, but also a representation of your love and support for the idol. It's the same logic as supporting the official, legit version.",
+   "spk": "B"
+  },
+  {
+   "t": 650.18,
+   "s": "明白了，就是这个价值不在于，我能看过你这个好看的照片，而是在于，我真金白银给你打榜和支持，所以这一个很重要的落脚点，是专辑的购买量。",
+   "s_en": "Got it. So the value isn't in me getting to look at your pretty photo — it's in me putting real money down to chart-vote and support you. So the key landing point here is album purchase volume.",
+   "spk": "A"
+  },
+  {
+   "t": 660.71,
+   "s": "没错。",
+   "s_en": "Exactly.",
+   "spk": "B"
+  },
+  {
+   "t": 661.12,
+   "s": "关于小卡的话，我搜到一些新闻，大家其实会出现炒卡的行为，因为它有一个稀缺性，就特别像那个宝可梦卡，甚至有些人他会倒买倒卖，如果他看涨一个艺人，没错。",
+   "s_en": "On photocards, I found some news — people actually flip cards, because there's scarcity, a lot like Pokémon cards. Some people even buy and resell: if they're bullish on an artist... right.",
+   "spk": "A"
+  },
+  {
+   "t": 673.12,
+   "s": "他就会先低价收入他的小卡，在他红了的时候，再转卖出去，在K-pop里面，它就是一个很简单的，就是物以稀为贵，以前只有专辑小卡的时候，一张小卡，你想出掉它，可能100块钱人民币，但是现在因为出现了，各种衍生的版本，比如说不仅有专辑的卡，还有一直娱平台的卡，还有C平台，还有D平台的卡，其实很有可能，都是在同一天拍的，只是角度，就穿同一件衣服，妆容也很相似，当然不能太一模一样，但是也绝对不是两模两样，所以，就是因为各种各样的卡，出的太多了，所以现在大家对于卡的，这个购买和贩卖和收藏，也都没有那么热情了，最普通的专卡，你想出掉它，就十块钱人民币，十块钱，但是你买专辑，当时肯定是不止十块钱，不买小卡。",
+   "s_en": "...they'll buy their photocards cheap first, then resell when the artist blows up. In K-pop it's a simple case of scarcity driving value. Back when there were only album photocards, a card you wanted to offload might go for 100 RMB. But now, because all sorts of spin-off versions have appeared — not just the album card, but also the Withfans platform card, a C-platform card, a D-platform card — and they're very likely all shot the same day, just different angles, same outfit, similar makeup; obviously not identical, but definitely not totally different either. So because there are so many kinds of cards, people now aren't as enthusiastic about buying, selling, and collecting them. The most ordinary album card, if you want to offload it, goes for just 10 RMB. Ten RMB. But when you bought the album it was definitely more than ten. Not buying photocards...",
+   "spk": "B"
+  },
+  {
+   "t": 730.5,
+   "s": "现在去买什么了。",
+   "s_en": "...so what are people buying now?",
+   "spk": "A"
+  },
+  {
+   "t": 731.68,
+   "s": "买娃娃了呀，就是，好像，有新的，出现了新的词汇，对，现在基本上，所有的大火团，都有自己的，卡通人物形象，这个卡通人物是，属于公司，独有的IP，一个卡通人物，他就可以出，春夏秋冬版本，他可以出，这个瘦的胖的，而且还可以做，很多联名，比如说，泡泡玛特的联名，MINISO，三丽鸥，这些东西，粉丝也是会买单，除此之外，每一次演唱会，或者是说专辑回归，还会有一系列的周边，现在很火的就是大扇子，真正的扇子，对大扇子，你可以拿着扇子，idol 看得到你，然后周边，比如说T恤的衣服，可以说跟我们在美国演唱会，看那些merch是一样的道理，只是它的种类，多了两倍三倍四倍，所以这种韩国的娱乐公司。",
+   "s_en": "Dolls (娃娃). It's like — there's a new word that's appeared. Now basically every big hot group has its own cartoon-character mascot, and that character is the company's exclusive IP. One mascot can come in spring/summer/fall/winter versions, thin and fat versions, and do lots of collabs — like Pop Mart collabs, MINISO, Sanrio — and fans will buy those too. On top of that, every concert or album comeback has a whole series of merch. What's really hot now are big hand fans — actual fans — right, big fans you can hold up so the idol can see you. And merch like T-shirts — same idea as the merch we see at concerts in the US, just with two, three, four times as many kinds. So these Korean entertainment companies...",
+   "spk": "B"
+  },
+  {
+   "t": 787.5,
+   "s": "他非常的聪明，他发现小卡赚到的钱，是有限的，你再赚一个单一产品的钱，所以它就转向了，更加多元化的周边，对。",
+   "s_en": "...are very smart. They realized the money from photocards is limited — you're only making money on one single product — so they pivoted to more diversified merch. Right.",
+   "spk": "A"
+  },
+  {
+   "t": 795.92,
+   "s": "有点像迪士尼，或者像泡泡玛特，一开始的，比如说我们说，一代二代idol，是卖专辑和这个演唱会赚钱，现在的话，公司意识到，IP才是握在手里的东西，对，你有了这个IP，后面任公司自由发挥了，那是不是有一天。",
+   "s_en": "It's a bit like Disney, or like Pop Mart. At the start — say the first and second generation of idols — they made money from albums and concerts. Now companies realize IP is the thing you hold in your hand; once you have the IP, the company can riff on it freely afterward. So could there come a day...",
+   "spk": "B"
+  },
+  {
+   "t": 816.71,
+   "s": "这个韩国的娱乐公司，他可以做一个，韩娱主题的乐园，前天有看到这个新闻。",
+   "s_en": "...when a Korean entertainment company builds a K-pop theme park? I saw this news the other day.",
+   "spk": "A"
+  },
+  {
+   "t": 823.11,
+   "s": "好像是JYP还是谁，就有放出豪言说，我们应该做一个，K-pop版的Coachella，或者是说，甚至是直接做一个，这种主题乐园。",
+   "s_en": "I think it was JYP or someone who made a bold claim that they should build a K-pop version of Coachella, or even go straight for a theme park like that.",
+   "spk": "B"
+  },
+  {
+   "t": 834.37,
+   "s": "所以我有一个，不成熟的猜测，就是这种文化影响，比较强的，无论是，像是宫崎骏的一些动漫，还是迪士尼的电影，还是他最后的一个归宿，都是主题乐园，就是一次又一次，各种各样的形式，各种各样的产品，来收割观众的一些关注，对没错。",
+   "s_en": "So I have a half-baked guess: things with strong cultural influence — whether Miyazaki's anime or Disney's films — their final destination is all a theme park. Again and again, in all sorts of forms and products, to harvest the audience's attention. Yeah, exactly.",
+   "spk": "A"
+  },
+  {
+   "t": 854.28,
+   "s": "持续的能够进行生产和销售，才是他们想要抓在手里的东西。",
+   "s_en": "Being able to keep producing and selling continuously is the thing they want to hold in their hands.",
+   "spk": "B"
+  },
+  {
+   "t": 863.57,
+   "s": "然后另外一个我了解到的是，无论是这种周边，还是专辑小卡，在中国的粉丝，他其实不是直接购买的，就像你刚才说，有一些渠道，也反复提到一个概念，就是大吧，这个其实是指的是百度贴吧，所以开始是以贴吧为主要阵地，现在大多数都转移到微博上了，那我好奇的是，比如说一张新的专辑出来，粉丝圈的领军人物，他们会如何参与到，专辑周边的销售当中，在中国的话。",
+   "s_en": "Another thing I learned: whether it's merch or albums and photocards, Chinese fans actually don't buy directly. Like you said, there are certain channels, and you kept mentioning this concept, the \"big bar\" (大吧) — which actually refers to Baidu Tieba. So it started with Tieba as the main base, and now most have moved to Weibo. What I'm curious about is: when a new album comes out, how do the fandom's leading figures get involved in selling the album and merch? In China...",
+   "spk": "A"
+  },
+  {
+   "t": 893.97,
+   "s": "你的站子或者说你的这个大吧，就是你的官方，打引号的官方，就尤其是所谓的限韩令之后，idol和他的公司，没有办法以很官方的渠道，跟中国粉丝直接接触，所以这个吧主，微博上的领头的站姐，成为了粉丝和，更加官方销售渠道的一个桥梁，所以他们的渠道，其实就是中国粉丝的渠道，那他的力量和影响力，就是在爱豆之下，其他人之上。",
+   "s_en": "...your fansite or your big bar is your \"official\" — official in quotes. Especially after the so-called Korean ban, idols and their companies can't contact Chinese fans through very official channels, so the bar owners and the leading fansite masters on Weibo became the bridge between fans and the more official sales channels. So their channel is effectively Chinese fans' channel, and their power and influence sits just below the idol and above everyone else.",
+   "spk": "B"
+  },
+  {
+   "t": 922.21,
+   "s": "因为听上去的话，他们虽然是粉丝群体的一个代言人，然后受到了很多粉丝的监管，那事实真的是这样的吗。",
+   "s_en": "Because it sounds like — even though they're spokespeople for the fan community and are under a lot of scrutiny from fans — is that really how it is?",
+   "spk": "A"
+  },
+  {
+   "t": 928.83,
+   "s": "这个真的有点难说，真的是case by case，其实是同一个团，不同的成员，他的站子的构成，你都是不知道的，很多时候，比如说我是粉丝，我跟了这一次回归，我跟了这一次，站子的一系列的行为，你才会了解到，他们靠不靠谱，有没有组织性，他们数据漂不漂亮，以及有没有偷工减料[待核对]，那就是说站子的能力。",
+   "s_en": "This is honestly hard to say — it's really case by case. Even within the same group, for different members, you don't know the makeup of their fansites. A lot of the time, say I'm a fan and I followed this comeback — only after following this round of the fansite's actions do you learn whether they're reliable, whether they're organized, whether their \"data\" looks good, and whether they cut corners [to verify]. So the fansite's capability...",
+   "spk": "B"
+  },
+  {
+   "t": 952.75,
+   "s": "其实也是在限韩令之后，越发考验，他们在粉丝和偶像之间的连接，越发重要，对，我可以跟你分享一下，我做研究的时候，看到这个李泰容吧[名称待核对]，也是一个idol的吧，然后他为了让这个专辑大卖，他专辑捆绑了很多额外的福利，比如说三只松鼠呀，什么辛拉面三得利等等，就是你相当于用一个很便宜的价格，不仅能买到这个专辑，你还能买到一大堆福利的产品，因为他价格低，连还引起一些路人粉丝的围观，然后去真正的下单购买，但这个或许也引出了一些问题，比如说他花了很久的时间，都没有去真正的发货，然后还有一些什么逃票呀，诈骗的一些嫌疑，其实我觉得就是因为，没有一个真正的官方的渠道，大吧本身他们不透明，没有办法受到监管，就很容易催生这样的诈骗行为。",
+   "s_en": "...is actually something the Korean ban tests even more — their role connecting fans and idols became even more important. Right. Let me share something: when I was doing research, I saw this Lee Taeyong bar [name to verify] — also an idol's bar — and to make an album sell big, they bundled lots of extra perks with the album, like Three Squirrels, Shin Ramyun, Suntory and so on. Basically for a cheap price you not only get the album, you also get a whole pile of perk products. Because it's cheap, it even draws casual bystander fans to watch and actually place orders. But this maybe also raised some problems — like they took a long time and never actually shipped, plus some suspicions of fare-dodging and fraud. I think it's precisely because there's no truly official channel: the big bars themselves aren't transparent and can't be regulated, so it easily breeds this kind of fraud.",
+   "spk": "A"
+  },
+  {
+   "t": 1009.41,
+   "s": "[剪辑接缝待听校]那粉丝就是很被动。",
+   "s_en": "[edit seam, needs audio check] So fans are really passive.",
+   "spk": "B"
+  },
+  {
+   "t": 1011.43,
+   "s": "然后你说这个，做数据这个事情，无论是买专辑买周边，某个意义上都是为了这个idol，有一个更好的数据榜单嘛。",
+   "s_en": "And this \"doing data\" thing you mentioned — whether buying albums or merch, in some sense it's all so the idol gets a better chart ranking, right?",
+   "spk": "A"
+  },
+  {
+   "t": 1019.79,
+   "s": "其实这个是我觉得韩娱粉丝，非常突出的一个特点，因为作为一个路人粉，我可能会去随便的去消费，一些什么blackpink的音乐，但是我并不在意他们的榜单，就对我而言，我花钱了，我爽了，我开心了，这是一个我个人的一个消费行为，但是真正的核心的韩娱粉丝的眼里，消费行为其实是一个支持idol的行为，我要为idol发电，然后这个钱要花到实处，他们的榜单要显示出来，我不仅仅是在为自己情绪价值花钱，真的在为数据花钱，为idol自己的商业价值去花钱，对kpop idol，粉丝与他们真的是衣食父母，[此句开头未辨清]都是粉丝把你，让你来到这个位置，就是你一票我一票，我家哥哥才可以出道，没错。",
+   "s_en": "Actually, I think this is a very distinctive trait of K-pop fans. As a casual fan, I might randomly stream some Blackpink music, but I don't care about their charts — for me, I spent money, I enjoyed it, I'm happy, it's a personal consumption act. But in the eyes of truly core K-pop fans, consuming is an act of supporting the idol: I want to \"generate power\" for my idol, the money has to go somewhere real, their charts have to show it. I'm not just spending for my own emotional value — I'm really spending for the data, for the idol's own commercial value. For a K-pop idol, fans truly are the ones who feed and clothe them. [start of sentence unclear] It's all fans who put you here — your vote and my vote, that's how my \"oppa\" gets to debut. Exactly.",
+   "spk": "B"
+  },
+  {
+   "t": 1064.89,
+   "s": "这其实就回答了，我们一开始的一个疑问，为什么韩流在中国发展受限之后，韩国专辑的销量不降反增，其实就是因为韩娱粉丝，他有一个特殊的需求，就是打榜做数据，在其他的一些渠道，更加受限的情况下，韩娱粉丝其实主流的，打榜做数据的渠道，就是买专辑，就算他这个专辑，并不是正统的官方渠道售卖的，但也是唯一的途径，我觉得这个其实也，很好的解释了，为什么在这十年之间，韩国专辑在华的销量，不降反增，翻了十倍，我们刚才聊到，非官方渠道，比如说站子呀，大吧呀，可能会对粉丝，有一个不透明的运作，那韩国的明星公司，会不会又一些，不透明的操作。",
+   "s_en": "This actually answers the question we had at the start: why, after K-pop's development in China was restricted, did Korean album sales rise instead of fall? It's precisely because K-pop fans have a special need — chart-voting and doing data. With other channels more restricted, the mainstream channel for K-pop fans to chart-vote and do data is buying albums; even if the album isn't sold through an orthodox official channel, it's still the only path. I think this nicely explains why, over these ten years, Korean album sales to China rose instead of fell — tenfold. We just talked about how unofficial channels, like fansites and big bars, can run opaquely for fans. So do the Korean star companies also have some opaque maneuvers?",
+   "spk": "A"
+  },
+  {
+   "t": 1115.88,
+   "s": "可以说近一两年，越来越的不透明，粉丝常用的一个词，就是注水，大家都能知道，比如说以 HYBE 为，现在注水注的，最多的一个大公司，就是比如说他们推一个新团，大家所有人都心知肚明，不可能有这么高的专辑，或者是说这个音乐榜单的销量，但是因为公司财大气粗，无论是这个数据造假，或者是说什么各种方法也好，也要让这个数据和榜单上好看，现在粉丝还是会进行一些，就是支持和打投的行为，但是很多时候，它并不是一个完全的透明和公正，因为在韩娱大公司，它确实是有很大的话语权。",
+   "s_en": "You could say that in the last year or two it's gotten more and more opaque. A word fans often use is \"water-injecting\" (注水, inflating). Everyone knows, for example, that HYBE is now the big company that inflates the most — like when they push a new group, everyone knows full well there's no way the album or music-chart sales could be that high. But because the company is loaded, whether through faking data or various other methods, they make the data and charts look good. Fans still do some supporting and chart-voting, but a lot of the time it isn't fully transparent or fair, because the big K-pop companies really do hold a lot of power.",
+   "spk": "B"
+  },
+  {
+   "t": 1159.02,
+   "s": "你说的这个很像一个，不透明不公开市场里面的，一些暗箱操作。",
+   "s_en": "What you're describing sounds a lot like behind-the-scenes manipulation in an opaque, non-public market.",
+   "spk": "A"
+  },
+  {
+   "t": 1163.69,
+   "s": "[剪辑接缝待听校]这个当然它也不是一个新鲜事了，我记得我以前粉二代idol的时候，其实也有明明就是，粉丝一票票投出来的是这个团，结果奖项又给了另外一个团，但是现在这个东西，它有点潜规则，越来越浮出水面的感觉，所以我觉得大趋势来讲。",
+   "s_en": "[edit seam, needs audio check] This is of course nothing new. I remember when I stanned second-generation idols, there were cases where fans clearly voted this group in vote by vote, but the award went to another group. But now this thing — it's kind of an open secret, and it feels like it's surfacing more and more. So in terms of the big trend...",
+   "spk": "B"
+  },
+  {
+   "t": 1183.34,
+   "s": "可能真的愿意去，真的为爱发电啊，打投啊，跟着组织去进行，买很多消费行为的，我觉得应该是有所下跌的，因为大家都越来越发现，无论你买还是不买，有些事情是粉丝很难，就是说真的明确去支持，你想要支持的爱豆了，就像国内的一些选秀节目，大家说就很想回到，李宇春，就是当年那个快乐女声，短信一票一票投出来，而不是现在，可能有一些选秀节目，大家会质疑，这个出道的某某某，其实是某一个公司，内定的一些成员，对的。",
+   "s_en": "...the number of people truly willing to \"generate power for love\" — chart-vote, follow the organization, do lots of consuming — I think it's probably declined. Because people increasingly find that whether you buy or not, there are some things fans find it really hard to clearly support the idol they want. It's like some domestic talent shows — people say they really want to go back to Li Yuchun, the old Super Girl days, votes cast one text message at a time — rather than now, where with some shows people question whether so-and-so who debuted was actually pre-decided by some company. Right.",
+   "spk": "A"
+  },
+  {
+   "t": 1218.92,
+   "s": "我觉得粉丝的消费，现在也慢慢地变成了，就是花钱买开心，更多的还是，回归到了购买的本质，对。",
+   "s_en": "I think fans' spending is now also gradually becoming spending money to be happy — more of a return to the essence of purchasing. Right.",
+   "spk": "B"
+  },
+  {
+   "t": 1226.04,
+   "s": "我觉得首先是自我的满足，然后才是去花钱给你的idol，对，我有另外一个感触就是，其实这里面，真正能赚到的明星公司本身，因为就是如果你是一个赌场的话，你不可能比庄家更加赚钱，他其实就是做了一个局，让粉丝去购买他的商品，用赚到的钱来培养他的idol，然后再去他的idol身上去，获取他的商业回报，而粉丝在一个情况中，是非常的被动的，也可能是成为他们，商业play的一部分。",
+   "s_en": "I think first it's self-satisfaction, and only then spending money for your idol. Right. I have another thought: the one who truly makes money here is the star company itself. Because if you're a casino, you can't out-earn the house. They've basically set up a game: get fans to buy their products, use the money earned to cultivate the idol, then extract commercial returns from the idol. And the fan, in all this, is very passive — and may even become part of their commercial play.",
+   "spk": "A"
+  },
+  {
+   "t": 1257.2,
+   "s": "对 所以我们粉丝经常会自称，就是又来割韭菜，又来薅羊毛了，大多数的粉丝都知道，最后的绝大多数钱，都会进入他们的口袋，但是我们有的时候，也会戏称就是，这次真的是我很想要花钱，就是我的钱包已经准备好了，你就拿去吧，或者是说你把专辑，直接印成这个收款二维码，我也会扫。",
+   "s_en": "Right. So we fans often call ourselves \"getting harvested like leeks\" again, \"getting our wool plucked\" again. Most fans know the vast majority of the money ends up in their pockets. But sometimes we also joke, \"This time I really do want to spend — my wallet's ready, just take it,\" or \"If you printed the album straight into a payment QR code, I'd still scan it.\"",
+   "spk": "B"
+  },
+  {
+   "t": 1281.26,
+   "s": "还有粉丝还是太博爱，太包容了。",
+   "s_en": "Also, fans are just too loving, too forgiving.",
+   "spk": "A"
+  },
+  {
+   "t": 1285.2,
+   "s": "对 这确实是一个为爱发电，也可以说是一个纯粹的事情，是的 是的。",
+   "s_en": "Right. This really is a \"generate power for love\" thing — you could say it's something pure. Yes, yes.",
+   "spk": "B"
+  },
+  {
+   "t": 1291.05,
+   "s": "就感受到粉丝，在陷入两层的被动当中，一层是你跟大吧之间的被动，就是他这个中间人和偶像[短句经过剪辑，待听校]，万粉之上一人之下，这个中间人之间，他是不透明的，然后第二层不透明，是公司的不透明，当你想获得一个卡，获得一个签售的权益的时候，他需要通过类似赌博，或者盲盒的方式才能获得，然后你也不知道，这些所谓的做出来的数据，回馈到你的爱豆身上的时候，他有多少缩水，还是只是一个纯粹的收割行为，好看的数据并没有给idol，带来更多的商业的机会。",
+   "s_en": "So you feel fans are caught in two layers of passivity. One layer is the passivity between you and the big bar — this middleman between you and the idol [short clip edited, needs audio check], above ten thousand fans and below one person — this middleman is opaque. The second layer of opacity is the company's opacity. When you want to get a card or a fansign benefit, you have to go through something like gambling or a blind box to get it. And then you also don't know how much the so-called manufactured data shrinks by the time it feeds back to your idol — or whether it's just pure harvesting, where good-looking data didn't actually bring the idol more commercial opportunities.",
+   "spk": "A"
+  },
+  {
+   "t": 1324.88,
+   "s": "你说的这个其实总结的非常好，中国的kpop粉丝，他们很多可能还是学生，出于自己一腔的这个热爱心[待核对]，但是结果不一定这个东西，就是会被用到，他们想要看到的事情上，对 我觉得你点出了。",
+   "s_en": "You summed that up really well. A lot of Chinese K-pop fans are probably still students, acting out of their own wholehearted love [to verify], but the result isn't necessarily used on the things they want to see. Right — I think you pointed out...",
+   "spk": "B"
+  },
+  {
+   "t": 1340.6,
+   "s": "第三个有点灰色的一点，就很多人他其实是未成年人，如此大金额的一些消费，然后包括还没有成熟的，一些识别能力，就更容易催生一些，诈骗或者操控的事情，刚才听下来，我觉得在韩娱追，购买一些周边，或者小卡这件事情本身，具备了非常大的金融属性了，它不是一个简单的购买，其中有赌博，有竞价，拍卖，bidding，然后也有一些不透明的，一层两层，还有黄牛平台，然后层层的抽成和剥削，所以在这样一个，鱼龙混杂的市场里面，又因为限韩令之后，没有官方渠道的保护，就是未成年女性的粉丝，可能又占了非常大的一个数量，这个市场其实是非常不同的，也是对粉丝是非常不公平的，我们谈到很多就是，就是爱豆的渠道，除了专辑售卖周边小卡等等，其实还有一个就是，直接去看演唱会，但没有办法在大陆里面看，你就可能要去港澳台，或者去东南亚，去到韩国，甚至在美国看他们的演唱会，对。",
+   "s_en": "...a third, somewhat gray point: a lot of these people are actually minors, making such large purchases, and with not-yet-mature discernment, it more easily breeds fraud or manipulation. Listening to all this, I feel that following K-pop — buying merch or photocards — itself carries a very large financial dimension. It's not a simple purchase: there's gambling, competitive bidding, auctions, bidding; there's also opacity, one or two layers; and there are scalper platforms, with layer upon layer of cuts and exploitation. So in such a mixed, chaotic market, and because after the Korean ban there's no official-channel protection — where underage female fans probably make up a very large share — this market is really quite different, and really quite unfair to fans. We've talked a lot about idol channels — besides selling albums, merch, photocards and so on, there's actually one more: going to concerts directly. But you can't watch in mainland China, so you might have to go to Hong Kong/Macau/Taiwan, or Southeast Asia, Korea, even the US to see their concerts. Right.",
+   "spk": "A"
+  },
+  {
+   "t": 1404.01,
+   "s": "那这个其实对于粉丝来讲。",
+   "s_en": "So this, for fans, is...",
+   "spk": "B"
+  },
+  {
+   "t": 1405.74,
+   "s": "是一层更高的付出了，因为你要，对，专门去计划一场旅行，然后可能是要办签证，对，就是说实话，有多少人能够，从自己的城市，去到港澳台东南亚，本身的，已经设立好的门槛了，对，所以大多数的人。",
+   "s_en": "...an even higher level of commitment, because you have to specifically plan a trip and maybe get a visa. Right. Honestly, how many people can go from their own city to Hong Kong/Macau/Taiwan or Southeast Asia — that itself is an already-set barrier. Right. So most people...",
+   "spk": "A"
+  },
+  {
+   "t": 1423.05,
+   "s": "他们可能还是，购买专辑周边娃娃，或者是说更有钱的签售，演唱会，我记得你当时。",
+   "s_en": "...probably still buy albums, merch, dolls, or — for the wealthier — fansigns and concerts. I remember you once...",
+   "spk": "B"
+  },
+  {
+   "t": 1431.09,
+   "s": "和我讲一个很有意思的，现象是，韩国偶像在台上，用韩文打招呼的，回应的声量，没有用中文，给中国粉丝，回应的声量更大，其实可以看出，在非中国地区，你举办一场韩娱的演唱会，中国粉丝的数量，也是压倒性的，至少不是一个小数，所以也可见中输，对于韩流的经济的影响，还是巨大的，这个非常的有意思。",
+   "s_en": "...told me a really interesting phenomenon: when a Korean idol greets the crowd in Korean on stage, the response isn't as loud as when they respond to Chinese fans in Chinese. It actually shows that in non-China regions, when you hold a K-pop concert, the number of Chinese fans is also overwhelming — at the very least not a small number. So you can see zhongshu still has a huge impact on the K-pop economy. That's really interesting.",
+   "spk": "A"
+  },
+  {
+   "t": 1457.79,
+   "s": "你想爱豆本人，自己肯定是清楚，他们在哪个地区是火，并不是所有的韩团，都在韩国本土火，我们经常会说，有些团是韩红，就是韩国红，有些团是欧美红，有些团是中国，是它的大本营，还有一个有趣的点是。",
+   "s_en": "Think about it — the idols themselves surely know which regions they're popular in. Not every Korean group is popular in Korea itself. We often say some groups are \"Korea-hot,\" popular in Korea; some are \"West-hot,\" popular in the US and Europe; and some have China as their home base. And there's another interesting point...",
+   "spk": "B"
+  },
+  {
+   "t": 1474.24,
+   "s": "在中国市场的限制，也阻碍了一些韩流的发展，但是对韩流反而就是促使，他们必须，要么就是往欧美走，或者往东南亚去走，就是走出东亚，走向世界，所以限韩令本身，可能也催生了韩流的全球化，绝对是有关联的。",
+   "s_en": "...the restrictions in the China market also held back some of K-pop's development, but in return it pushed K-pop to necessarily go either to the West or to Southeast Asia — out of East Asia, toward the world. So the Korean ban itself may also have catalyzed K-pop's globalization. Definitely related.",
+   "spk": "A"
+  },
+  {
+   "t": 1492.2,
+   "s": "我觉得韩国娱乐的本质是，它毕竟是一个比较小的国家，它的本身的，本土市场有限，对消费力还是很有限的，所以它不得不要寻求一些海外的粉丝，就相当于出海嘛，韩流出海，然后早期可能是中国日本，可能亚洲的一些国家，但是现在它已经就是慢慢的蔓延到全世界，我也觉得这是韩国文化做的很厉害的一个地方。",
+   "s_en": "I think the essence of Korean entertainment is that, after all, it's a relatively small country with a limited home market and limited spending power, so it has no choice but to seek overseas fans — basically going global. K-pop going overseas: early on it was maybe China, Japan, some Asian countries, but now it's gradually spread to the whole world. I also think this is something Korean culture has done really impressively.",
+   "spk": "B"
+  },
+  {
+   "t": 1514.87,
+   "s": "[句首待听校]周围也有越来越多美国人，美国青少年对于韩流的喜爱和向往，而且K-pop带动的不仅是，idol和娱乐产业，包括还有K-drama，电影K-beauty，对于韩国文化脱离，小众亚文化，都是起到了很大的作用，[句首待听校]其实主要是在美国追星。",
+   "s_en": "[sentence start needs audio check] Around me there are also more and more Americans, American teens, who love and aspire to K-pop. And K-pop drives not just idols and the entertainment industry but also K-dramas, films, K-beauty — it's played a big role in moving Korean culture out of being a niche subculture. [sentence start needs audio check] Actually, mostly about stanning in the US...",
+   "spk": "A"
+  },
+  {
+   "t": 1538.57,
+   "s": "我们经常会戏称，就是说K-pop有多么的爱洋妞，比如说同样是开演唱会，来到国外下台，跟粉丝牵手拥抱，就是很谄媚，在中国人的眼里，对可以这么说，甚至是说，你在亚洲，这个距离是很远的，但是来到欧美，他们可能就在街边给你跳舞，不像中国粉丝，确实是太有限了，其实确实是一个，有点憋屈的事情，其实对于这种韩国娱乐公司来讲。",
+   "s_en": "...we often joke about how much K-pop \"loves Western girls.\" Like, for the same concert, when they come abroad they step off stage and hold hands and hug with fans — it's very fawning, in Chinese people's eyes. Yeah, you could say that. Even — in Asia the distance feels very far, but when they come to the West they might dance for you right on the street — unlike with Chinese fans, which really is too limited. It really is kind of a stifling thing. Actually, for these Korean entertainment companies...",
+   "spk": "B"
+  },
+  {
+   "t": 1569.18,
+   "s": "在欧美发展，它的营销逻辑，或者说赚钱逻辑，可能又不太一样，这里我的理解是，大家不太会去做数据，打榜单。",
+   "s_en": "...developing in the West, the marketing logic — or the money-making logic — is maybe a bit different. My understanding is that people there don't really do data or chart-voting.",
+   "spk": "A"
+  },
+  {
+   "t": 1578.44,
+   "s": "不会的，可能更加看重的是，你的商业价值，你的歌好不好听，能不能反复地被传播，演唱会啊，等等的一些形式，去联动。",
+   "s_en": "No, they don't. What matters more is maybe your commercial value — whether your songs are good, whether they can be spread repeatedly — concerts and other forms, doing collabs.",
+   "spk": "B"
+  },
+  {
+   "t": 1586.88,
+   "s": "其实对于韩国的公司，也是一个比较大的挑战，它既要去适应这种，东亚已经成熟的，追星打榜的市场，然后也要让自己，在欧美这样更加灵活开放，并且竞争更加大的市场里，占据一席之地。",
+   "s_en": "Actually, for Korean companies this is also a fairly big challenge: they have to both adapt to East Asia's already-mature stan-and-chart-voting market, and also carve out a place for themselves in a more flexible, open, and more competitive market like the West.",
+   "spk": "A"
+  },
+  {
+   "t": 1602.79,
+   "s": "对的。",
+   "s_en": "Exactly.",
+   "spk": "B"
+  },
+  {
+   "t": 1603.38,
+   "s": "那就感谢Nancy的分享，谢谢大家，谢谢。",
+   "s_en": "Well, thanks to Nancy for sharing. Thank you everyone, thanks.",
+   "spk": "A"
+  }
+ ]
+}

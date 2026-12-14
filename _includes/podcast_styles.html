@@ -5,82 +5,94 @@
     --pod-green-dark: #000000;  /* strong ink */
     --pod-cream: #f6f6f6;       /* light grey surface */
     --pod-grey: #8a8a8a;        /* secondary grey */
-    --pod-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    --pod-serif-cn: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
-    --pod-serif: "Lora", Georgia, "Noto Serif SC", serif;
+    --pod-line: rgba(0, 0, 0, 0.09);        /* hairline divider */
+    --pod-line-soft: rgba(0, 0, 0, 0.055);  /* softer hairline */
+    --pod-hover: rgba(0, 0, 0, 0.025);      /* subtle hover surface */
+    /* One unified font everywhere (see --site-font in head.html) */
+    --pod-sans: var(--site-font);
+    --pod-serif-cn: var(--site-font);
+    --pod-serif: var(--site-font);
   }
 
   /* ---------- hero ---------- */
   .pod-hero {
-    display: flex; gap: 24px; align-items: center; flex-wrap: wrap;
-    background: var(--pod-cream); border-radius: 18px; padding: 24px 26px; margin-bottom: 22px;
+    display: flex; gap: 30px; align-items: center; flex-wrap: wrap;
+    padding: 8px 0 34px; margin-bottom: 20px; border-bottom: 1px solid var(--pod-line);
   }
-  .pod-hero img.pod-cover { width: 132px; height: 132px; border-radius: 16px; box-shadow: 0 6px 18px rgba(0,0,0,.12); flex-shrink: 0; }
-  .pod-hero .pod-meta h1 { margin: 0 0 4px; font-weight: 700; color: var(--pod-green-dark); font-family: var(--pod-sans); }
-  .pod-hero .pod-tagline { color: #7a7a5e; font-size: 16px; margin-bottom: 14px; font-family: var(--pod-sans); }
+  .pod-hero img.pod-cover { width: 124px; height: 124px; border-radius: 14px; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1); flex-shrink: 0; }
+  .pod-hero .pod-meta h1 { margin: 0 0 8px; font-weight: 700; font-size: 30px; letter-spacing: -0.015em; color: var(--pod-green-dark); font-family: var(--pod-sans); }
+  .pod-hero .pod-tagline { color: var(--pod-grey); font-size: 16px; margin-bottom: 18px; font-family: var(--pod-sans); }
 
   /* ---------- subscribe buttons ---------- */
-  .pod-subscribe { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pod-subscribe { display: flex; flex-wrap: wrap; gap: 9px; }
   .pod-btn {
     display: inline-flex; align-items: center; gap: 7px;
-    padding: 6px 14px; border-radius: 999px; font-size: 14px; font-weight: 500;
-    border: 1px solid #e2e2e2; color: #444 !important; background: #fff;
-    text-decoration: none !important; transition: all .15s ease; font-family: var(--pod-sans);
+    padding: 7px 15px; border-radius: 999px; font-size: 13.5px; font-weight: 500;
+    border: 1px solid var(--pod-line); color: #555 !important; background: #fff;
+    text-decoration: none !important; transition: all 0.15s ease; font-family: var(--pod-sans);
   }
-  .pod-btn:hover { border-color: var(--pod-green); color: var(--pod-green-dark) !important; transform: translateY(-1px); }
+  .pod-btn:hover { border-color: var(--pod-green-dark); color: var(--pod-green-dark) !important; }
   .pod-ic { width: 16px; height: 16px; display: block; }
 
   /* ---------- episode list (whole row clickable) ---------- */
-  .pod-list { list-style: none; padding: 0; margin: 22px 0 0; }
-  .pod-ep { border-top: 1px solid #eee; }
-  .pod-ep:last-child { border-bottom: 1px solid #eee; }
+  .pod-list { list-style: none; padding: 0; margin: 30px 0 0; }
+  .pod-ep { border-top: 1px solid var(--pod-line-soft); }
+  .pod-ep:last-child { border-bottom: 1px solid var(--pod-line-soft); }
   .pod-ep .pod-ep-link {
-    display: block; padding: 20px 14px; text-decoration: none !important; color: inherit !important;
-    border-radius: 10px; transition: background .12s ease;
+    display: flex; gap: 18px; align-items: center; padding: 22px 16px;
+    text-decoration: none !important; color: inherit !important;
+    border-radius: 12px; transition: background 0.12s ease;
   }
-  .pod-ep a.pod-ep-link:hover { background: var(--pod-cream); }
+  .pod-ep a.pod-ep-link:hover { background: var(--pod-hover); }
+  .pod-ep .pod-ep-thumb {
+    width: 76px; height: 76px; flex-shrink: 0; object-fit: cover;
+    border-radius: 10px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+  .pod-ep .pod-ep-body { flex: 1 1 auto; min-width: 0; }
   .pod-ep .pod-ep-soon { cursor: default; }
-  .pod-ep .pod-ep-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
-  .pod-ep h3 { margin: 0; font-size: 19px; font-weight: 600; color: #222; font-family: var(--pod-sans); }
+  .pod-ep .pod-ep-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+  .pod-ep h3 { margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.01em; color: #1a1a1a; font-family: var(--pod-sans); }
   .pod-ep a.pod-ep-link:hover h3 { color: var(--pod-green-dark); }
-  .pod-ep .pod-ep-date { color: #999; font-size: 13px; white-space: nowrap; font-family: var(--pod-sans); }
-  .pod-ep .pod-ep-sum { color: #555; font-size: 15px; margin: 8px 0 0; line-height: 1.6; }
+  .pod-ep .pod-ep-date { color: var(--pod-grey); font-size: 13px; white-space: nowrap; font-variant-numeric: tabular-nums; font-family: var(--pod-sans); }
+  .pod-ep .pod-ep-sum { color: #6b6b6b; font-size: 15px; margin: 10px 0 0; line-height: 1.65; }
 
   /* ---------- episode detail ---------- */
-  .pod-back { font-size: 14px; display: inline-block; margin-bottom: 14px; color: var(--pod-green-dark) !important; font-family: var(--pod-sans); }
-  .pod-badge { display:inline-block; font-size:12px; color:var(--pod-green-dark); border:1px solid #dddddd; background:var(--pod-cream); border-radius:6px; padding:1px 8px; margin-right:8px; }
-  .pod-detail-meta { color:#999; font-size:14px; margin: 4px 0 18px; font-family: var(--pod-sans); }
-  .pod-section-title { font-size: 18px; font-weight: 600; margin: 30px 0 12px; color: #222; font-family: var(--pod-sans); }
+  .pod-back { font-size: 14px; display: inline-block; margin-bottom: 20px; color: var(--pod-grey) !important; font-family: var(--pod-sans); transition: color 0.15s ease; }
+  .pod-back:hover { color: var(--pod-green-dark) !important; }
+  .pod-badge { display: inline-block; font-size: 12px; color: var(--pod-grey); border: 1px solid var(--pod-line); border-radius: 6px; padding: 1px 8px; margin-right: 8px; font-variant-numeric: tabular-nums; }
+  .pod-detail-meta { color: var(--pod-grey); font-size: 14px; margin: 6px 0 24px; font-family: var(--pod-sans); }
+  .pod-section-title { font-size: 17px; font-weight: 600; letter-spacing: -0.005em; margin: 48px 0 16px; color: #1a1a1a; font-family: var(--pod-sans); }
 
   /* timeline (separate section) */
   .pod-timeline { list-style: none; padding: 0; margin: 0; }
-  .pod-timeline li { display: flex; gap: 12px; align-items: baseline; margin-bottom: 7px; line-height: 1.6; }
+  .pod-timeline li { display: flex; gap: 16px; align-items: baseline; margin-bottom: 11px; line-height: 1.6; }
   .pod-ts {
-    flex-shrink: 0; cursor: pointer; font-variant-numeric: tabular-nums; min-width: 46px;
-    font-size: 13px; color: var(--pod-green); user-select: none; font-family: var(--pod-sans);
+    flex-shrink: 0; cursor: pointer; font-variant-numeric: tabular-nums; min-width: 48px;
+    font-size: 13px; color: var(--pod-grey); user-select: none; font-family: var(--pod-sans); transition: color 0.15s ease;
   }
-  .pod-ts:hover { text-decoration: underline; }
-  .pod-ts-desc { color: #333; }
+  .pod-ts:hover { color: var(--pod-green-dark); }
+  .pod-ts-desc { color: #3a3a3a; }
 
   /* transcript */
-  .pod-transcript { margin-top: 30px; }
+  .pod-transcript { margin-top: 48px; }
   .pod-tr-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .pod-tr-head .pod-section-title { margin: 0; }
   .pod-tr-body {
-    border-top: 1px solid #eee; padding-top: 16px; margin-top: 12px;
-    font-family: var(--pod-serif-cn); font-size: 16px; line-height: 1.95; color: #2b2b2b;
+    border-top: 1px solid var(--pod-line); padding-top: 22px; margin-top: 14px;
+    font-family: var(--pod-serif-cn); font-size: 16px; line-height: 1.85; color: #2b2b2b;
   }
-  .pod-tr-turn { margin: 0 0 16px; }
+  .pod-tr-turn { margin: 0 0 22px; }
   .pod-tr-spk {
-    display: block; font-size: 13.5px; font-weight: 600; margin: 10px 0 2px;
+    display: block; font-size: 13px; font-weight: 600; letter-spacing: 0.02em; margin: 0 0 4px;
     font-family: var(--pod-sans);
   }
   .pod-tr-text { display: block; }
-  /* Speaker colours: host = green, guest = grey (no blue/pink, no timestamps) */
+  /* Speaker colours: host = ink, guest = grey (no blue/pink, no timestamps) */
   .pod-tr-turn.spk-a .pod-tr-spk { color: var(--pod-green-dark); }
   .pod-tr-turn.spk-b .pod-tr-spk { color: var(--pod-grey); }
 
   .pod-transcript-box {
-    margin-top: 30px; padding: 18px 20px; border: 1px dashed #ddd;
-    border-radius: 12px; background: #fafafa; color: #888; font-size: 15px; font-family: var(--pod-sans);
+    margin-top: 30px; padding: 20px 22px; border: 1px solid var(--pod-line);
+    border-radius: 14px; background: #fafafa; color: #888; font-size: 15px; font-family: var(--pod-sans);
   }
 </style>
