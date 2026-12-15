@@ -2,7 +2,6 @@
 # title / description / cover come from RSS; apple/spotify/xiaoyuzhou are manual.
 title: "一门生意 Overseas"
 description: "很好奇这是一门怎么样的生意"
-description_en: "Curious what kind of business this really is"
 cover: /assets/img/podcast/cover.jpg
 rss: "https://anchor.fm/s/fb64b404/podcast/rss"
 apple: "https://podcasts.apple.com/us/podcast/%E5%92%8Cgeorgia%E8%81%8A%E5%A4%A9/id1773696192"
